@@ -1,0 +1,25 @@
+{
+  "repository": "https://github.com/pallets/itsdangerous/tree/main",
+  "analysis_path": "C:\\Users\\ShreyasRaut\\AppData\\Local\\Temp\\code-understanding-clone-ks8nqin3\\itsdangerous",
+  "source_url": "https://github.com/pallets/itsdangerous/tree/main",
+  "source_branch": "main",
+  "database": "ladybugdb",
+  "integration": "CodeGraphContext MCP stdio",
+  "index_job_id": "1ac4d586-538c-4b06-9f0b-9288e2b5a164",
+  "index_status": "completed",
+  "edge_count": 459,
+  "total_edge_count": 459,
+  "graph_truncated": false,
+  "call_edge_count": 25,
+  "total_call_edge_count": 25,
+  "call_graph_truncated": false,
+  "edge_limit": 2000,
+  "artifacts": {
+    "knowledge_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\github-itsdangerous\\knowledge_graph.mmd",
+    "call_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\github-itsdangerous\\call_graph.mmd",
+    "knowledge_graph_html": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\github-itsdangerous\\knowledge_graph.html",
+    "call_graph_html": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\github-itsdangerous\\call_graph.html",
+    "graph_data": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\github-itsdangerous\\knowledge_graph.json",
+    "report": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\github-itsdangerous\\CGC_REPORT.md"
+  }
+}

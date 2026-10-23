@@ -1,0 +1,114 @@
+{
+  "repository": "C:\\Users\\ShreyasRaut\\AppData\\Local\\Temp\\code-understanding-clone-16qyj9d_\\Jarvis-Desktop-Voice-Assistant",
+  "analysis_path": "C:\\Users\\ShreyasRaut\\AppData\\Local\\Temp\\code-understanding-clone-16qyj9d_\\Jarvis-Desktop-Voice-Assistant",
+  "source_url": "https://github.com/kishanrajput23/Jarvis-Desktop-Voice-Assistant",
+  "source_branch": null,
+  "database": "ladybugdb",
+  "integration": "CodeGraphContext + Graphify shared graph",
+  "index_job_id": "6dba9b77-85be-4b1f-9054-991faa547b72",
+  "index_status": "completed",
+  "edge_count": 11,
+  "total_edge_count": 11,
+  "graph_truncated": false,
+  "call_edge_count": 0,
+  "total_call_edge_count": 0,
+  "call_graph_truncated": false,
+  "node_count": 12,
+  "edge_limit": 2000,
+  "artifacts": {
+    "knowledge_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\knowledge_graph.mmd",
+    "call_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\call_graph.mmd",
+    "knowledge_graph_html": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\knowledge_graph.html",
+    "call_graph_html": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\call_graph.html",
+    "graph_data": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\knowledge_graph.json",
+    "native_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\codegraphcontext_graph.json",
+    "report": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\CGC_REPORT.md",
+    "shared_graph_visualization": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\shared_graph.html",
+    "index": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\index.html"
+  },
+  "tool_status": {
+    "CodeGraphContext": {
+      "success": true,
+      "raw_node_count": 12,
+      "raw_edge_count": 11,
+      "exported_edge_count": 11,
+      "truncated": false,
+      "normalization_success": true
+    },
+    "Graphify": {
+      "success": true,
+      "raw_node_count": 24,
+      "raw_edge_count": 38,
+      "graph_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\graphify-out\\graph.json",
+      "analysis_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\graphify-out\\.graphify_analysis.json",
+      "normalization_success": true
+    },
+    "LSP:python:pyright": {
+      "success": true,
+      "server": "pyright",
+      "file_count": 1,
+      "node_count": 50,
+      "edge_count": 172,
+      "diagnostic_count": 5,
+      "capabilities": {
+        "document_symbols": true,
+        "definitions": true,
+        "references": true,
+        "diagnostics": true,
+        "call_hierarchy": true
+      },
+      "feature_errors": [],
+      "unreadable_files": [],
+      "unsupported_capabilities": [],
+      "partial": false,
+      "normalization_success": true
+    }
+  },
+  "stage_durations_seconds": {
+    "codegraphcontext": 4.605582100000902,
+    "cgc_normalization": 0.015964600001098006,
+    "graphify": 2.236655900000187,
+    "graphify_normalization": 0.009459500000957632,
+    "lsp": 6.26399660000061,
+    "entry_point_detection": 0.00963440000123228,
+    "merge": 0.022955399999773363,
+    "persistence": 0.033581199999389355
+  },
+  "lsp": {
+    "enabled": true,
+    "detected_languages": {
+      "python": {
+        "file_count": 1,
+        "project_markers": [
+          "requirements.txt"
+        ]
+      }
+    },
+    "unsupported_languages": [],
+    "source_status": {
+      "LSP:python:pyright": {
+        "success": true,
+        "server": "pyright",
+        "file_count": 1,
+        "node_count": 50,
+        "edge_count": 172,
+        "diagnostic_count": 5,
+        "capabilities": {
+          "document_symbols": true,
+          "definitions": true,
+          "references": true,
+          "diagnostics": true,
+          "call_hierarchy": true
+        },
+        "feature_errors": [],
+        "unreadable_files": [],
+        "unsupported_capabilities": [],
+        "partial": false,
+        "normalization_success": true
+      }
+    },
+    "stage_duration_seconds": 6.26399660000061
+  },
+  "shared_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\shared_graph.json",
+  "merge_report": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\merge_report.json"
+}

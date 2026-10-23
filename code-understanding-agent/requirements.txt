@@ -1,0 +1,9 @@
+# CodeGraphContext - MCP server + CLI for code graph analysis
+codegraphcontext>=0.6.0
+mcp>=1.0.0,<2.0.0
+graphifyy>=0.9.86
+
+# For building our custom MCP bridge that also reads Graphify output
+networkx>=3.0
+pyvis>=0.3.2
+python-pptx>=1.0.0

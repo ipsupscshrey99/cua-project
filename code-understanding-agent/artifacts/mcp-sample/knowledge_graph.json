@@ -1,0 +1,1602 @@
+{
+  "nodes": [
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/README.md",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/.graphify_analysis.json",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/2986df77936c658a50c9f9347b253dd4266f45ade28b56f5d89bfbb826c582c9.json",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/3c022261dd915250574d8c90e716f9a0d9d81827075ebe3ca10dfa8112658903.json",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/5635986e373b41c3ca9b51a21182ba82cf034b1ded24ab5d1c712fb93a0894af.json",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/957a39c4616ab072e5278a551e0709b425730386e86a7f930a82b4451dceb9c0.json",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/9e9b2d2f8c139eb500e08544608e247927abe9351008fd4bfd148a40752e3999.json",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/afac86ac97ea6db75b025d4a976b0e80f8815ddff976b5313238c3f5154aa0ee.json",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/b98f31b816415115159bae1bd7cc87d59c4732bc5e75e7ff29b0b3821df0a634.json",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/c189cc121d76f25106f9bbbf4b5a28378331781f6922aa5a5cb0ca60de384d93.json",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/edec276cc12d420b73596037a9a09be1de85efd12ecc41f7dd2b1b29c77c7d7d.json",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/fe5185d06c1bb1f66c59c5179cb2f5e81c2c62b49de1d397ea2adf895e430ec5.json",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/stat-index.json",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/graph.json",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/manifest.json",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/requirements.txt",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/__init__.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/__init__.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/__init__.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/__init__.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+    "TestCase",
+    "calculator",
+    "models.user",
+    "os",
+    "repositories.user_repository",
+    "services.user_service",
+    "src.models.user",
+    "src.repositories.user_repository",
+    "sys",
+    "typing",
+    "unittest",
+    "utils"
+  ],
+  "edges": [
+    {
+      "source_name": "sample-python-repository",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository",
+      "relation": "CONTAINS",
+      "target_name": "README.md",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/README.md"
+    },
+    {
+      "source_name": "sample-python-repository",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository",
+      "relation": "CONTAINS",
+      "target_name": "graphify-out",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out"
+    },
+    {
+      "source_name": "sample-python-repository",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository",
+      "relation": "CONTAINS",
+      "target_name": "requirements.txt",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/requirements.txt"
+    },
+    {
+      "source_name": "sample-python-repository",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository",
+      "relation": "CONTAINS",
+      "target_name": "src",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src"
+    },
+    {
+      "source_name": "sample-python-repository",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository",
+      "relation": "CONTAINS",
+      "target_name": "tests",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests"
+    },
+    {
+      "source_name": "graphify-out",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out",
+      "relation": "CONTAINS",
+      "target_name": ".graphify_analysis.json",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/.graphify_analysis.json"
+    },
+    {
+      "source_name": "graphify-out",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out",
+      "relation": "CONTAINS",
+      "target_name": "cache",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache"
+    },
+    {
+      "source_name": "graphify-out",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out",
+      "relation": "CONTAINS",
+      "target_name": "graph.json",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/graph.json"
+    },
+    {
+      "source_name": "graphify-out",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out",
+      "relation": "CONTAINS",
+      "target_name": "manifest.json",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/manifest.json"
+    },
+    {
+      "source_name": "cache",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache",
+      "relation": "CONTAINS",
+      "target_name": "ast",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast"
+    },
+    {
+      "source_name": "cache",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache",
+      "relation": "CONTAINS",
+      "target_name": "stat-index.json",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/stat-index.json"
+    },
+    {
+      "source_name": "ast",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast",
+      "relation": "CONTAINS",
+      "target_name": "v0.9.67-s4",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4"
+    },
+    {
+      "source_name": "v0.9.67-s4",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4",
+      "relation": "CONTAINS",
+      "target_name": "2986df77936c658a50c9f9347b253dd4266f45ade28b56f5d89bfbb826c582c9.json",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/2986df77936c658a50c9f9347b253dd4266f45ade28b56f5d89bfbb826c582c9.json"
+    },
+    {
+      "source_name": "v0.9.67-s4",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4",
+      "relation": "CONTAINS",
+      "target_name": "3c022261dd915250574d8c90e716f9a0d9d81827075ebe3ca10dfa8112658903.json",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/3c022261dd915250574d8c90e716f9a0d9d81827075ebe3ca10dfa8112658903.json"
+    },
+    {
+      "source_name": "v0.9.67-s4",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4",
+      "relation": "CONTAINS",
+      "target_name": "5635986e373b41c3ca9b51a21182ba82cf034b1ded24ab5d1c712fb93a0894af.json",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/5635986e373b41c3ca9b51a21182ba82cf034b1ded24ab5d1c712fb93a0894af.json"
+    },
+    {
+      "source_name": "v0.9.67-s4",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4",
+      "relation": "CONTAINS",
+      "target_name": "957a39c4616ab072e5278a551e0709b425730386e86a7f930a82b4451dceb9c0.json",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/957a39c4616ab072e5278a551e0709b425730386e86a7f930a82b4451dceb9c0.json"
+    },
+    {
+      "source_name": "v0.9.67-s4",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4",
+      "relation": "CONTAINS",
+      "target_name": "9e9b2d2f8c139eb500e08544608e247927abe9351008fd4bfd148a40752e3999.json",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/9e9b2d2f8c139eb500e08544608e247927abe9351008fd4bfd148a40752e3999.json"
+    },
+    {
+      "source_name": "v0.9.67-s4",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4",
+      "relation": "CONTAINS",
+      "target_name": "afac86ac97ea6db75b025d4a976b0e80f8815ddff976b5313238c3f5154aa0ee.json",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/afac86ac97ea6db75b025d4a976b0e80f8815ddff976b5313238c3f5154aa0ee.json"
+    },
+    {
+      "source_name": "v0.9.67-s4",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4",
+      "relation": "CONTAINS",
+      "target_name": "b98f31b816415115159bae1bd7cc87d59c4732bc5e75e7ff29b0b3821df0a634.json",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/b98f31b816415115159bae1bd7cc87d59c4732bc5e75e7ff29b0b3821df0a634.json"
+    },
+    {
+      "source_name": "v0.9.67-s4",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4",
+      "relation": "CONTAINS",
+      "target_name": "c189cc121d76f25106f9bbbf4b5a28378331781f6922aa5a5cb0ca60de384d93.json",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/c189cc121d76f25106f9bbbf4b5a28378331781f6922aa5a5cb0ca60de384d93.json"
+    },
+    {
+      "source_name": "v0.9.67-s4",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4",
+      "relation": "CONTAINS",
+      "target_name": "edec276cc12d420b73596037a9a09be1de85efd12ecc41f7dd2b1b29c77c7d7d.json",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/edec276cc12d420b73596037a9a09be1de85efd12ecc41f7dd2b1b29c77c7d7d.json"
+    },
+    {
+      "source_name": "v0.9.67-s4",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4",
+      "relation": "CONTAINS",
+      "target_name": "fe5185d06c1bb1f66c59c5179cb2f5e81c2c62b49de1d397ea2adf895e430ec5.json",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/graphify-out/cache/ast/v0.9.67-s4/fe5185d06c1bb1f66c59c5179cb2f5e81c2c62b49de1d397ea2adf895e430ec5.json"
+    },
+    {
+      "source_name": "src",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src",
+      "relation": "CONTAINS",
+      "target_name": "__init__.py",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/__init__.py"
+    },
+    {
+      "source_name": "src",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src",
+      "relation": "CONTAINS",
+      "target_name": "calculator.py",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "src",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src",
+      "relation": "CONTAINS",
+      "target_name": "main.py",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py"
+    },
+    {
+      "source_name": "src",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src",
+      "relation": "CONTAINS",
+      "target_name": "models",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models"
+    },
+    {
+      "source_name": "src",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src",
+      "relation": "CONTAINS",
+      "target_name": "repositories",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories"
+    },
+    {
+      "source_name": "src",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src",
+      "relation": "CONTAINS",
+      "target_name": "services",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services"
+    },
+    {
+      "source_name": "src",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src",
+      "relation": "CONTAINS",
+      "target_name": "utils.py",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py"
+    },
+    {
+      "source_name": "__init__.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/__init__.py",
+      "relation": "CONTAINS",
+      "target_name": "<module>",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/__init__.py"
+    },
+    {
+      "source_name": "Calculator",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "add",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "Calculator",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "divide",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "Calculator",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "multiply",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "Calculator",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "subtract",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "add",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "a",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "add",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "b",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "add",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "<module>",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "Calculator",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "add",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "divide",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "multiply",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "subtract",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "divide",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "a",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "divide",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "b",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "divide",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "multiply",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "a",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "multiply",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "b",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "multiply",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "subtract",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "a",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "subtract",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "b",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "subtract",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "<module>",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CALLS",
+      "target_name": "run_demo",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py"
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CONTAINS",
+      "target_name": "<module>",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py"
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CONTAINS",
+      "target_name": "calc",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py"
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CONTAINS",
+      "target_name": "deposit_amount",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py"
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CONTAINS",
+      "target_name": "diff_result",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py"
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CONTAINS",
+      "target_name": "email",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py"
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CONTAINS",
+      "target_name": "formatted_bal",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py"
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CONTAINS",
+      "target_name": "run_demo",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py"
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CONTAINS",
+      "target_name": "sum_result",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py"
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CONTAINS",
+      "target_name": "updated_user1",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py"
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CONTAINS",
+      "target_name": "user1",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py"
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CONTAINS",
+      "target_name": "user2",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py"
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CONTAINS",
+      "target_name": "user_repo",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py"
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CONTAINS",
+      "target_name": "user_service",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py"
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "IMPORTS",
+      "target_name": "calculator",
+      "target_path": null
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "IMPORTS",
+      "target_name": "os",
+      "target_path": null
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "IMPORTS",
+      "target_name": "repositories.user_repository",
+      "target_path": null
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "IMPORTS",
+      "target_name": "services.user_service",
+      "target_path": null
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "IMPORTS",
+      "target_name": "sys",
+      "target_path": null
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "IMPORTS",
+      "target_name": "utils",
+      "target_path": null
+    },
+    {
+      "source_name": "main.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "IMPORTS",
+      "target_name": "utils",
+      "target_path": null
+    },
+    {
+      "source_name": "run_demo",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CALLS",
+      "target_name": "Calculator",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "run_demo",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CALLS",
+      "target_name": "add",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "run_demo",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CALLS",
+      "target_name": "multiply",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "run_demo",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CALLS",
+      "target_name": "subtract",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "run_demo",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CALLS",
+      "target_name": "UserRepository",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "run_demo",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CALLS",
+      "target_name": "UserService",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "run_demo",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CALLS",
+      "target_name": "create_user",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "run_demo",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CALLS",
+      "target_name": "create_user",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "run_demo",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CALLS",
+      "target_name": "deposit_funds",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "run_demo",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CALLS",
+      "target_name": "list_all_users",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "run_demo",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CALLS",
+      "target_name": "format_currency",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py"
+    },
+    {
+      "source_name": "run_demo",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CALLS",
+      "target_name": "format_currency",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py"
+    },
+    {
+      "source_name": "run_demo",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "relation": "CALLS",
+      "target_name": "validate_email",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py"
+    },
+    {
+      "source_name": "models",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models",
+      "relation": "CONTAINS",
+      "target_name": "__init__.py",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/__init__.py"
+    },
+    {
+      "source_name": "models",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models",
+      "relation": "CONTAINS",
+      "target_name": "user.py",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "__init__.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/__init__.py",
+      "relation": "CONTAINS",
+      "target_name": "<module>",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/__init__.py"
+    },
+    {
+      "source_name": "User",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "CONTAINS",
+      "target_name": "__init__",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "User",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "CONTAINS",
+      "target_name": "__repr__",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "User",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "CONTAINS",
+      "target_name": "deposit",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "User",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "CONTAINS",
+      "target_name": "to_dict",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "User",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "CONTAINS",
+      "target_name": "withdraw",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "__init__",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "balance",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "__init__",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "email",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "__init__",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "name",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "__init__",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "__init__",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "user_id",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "__repr__",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "deposit",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "amount",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "deposit",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "to_dict",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "user.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "CONTAINS",
+      "target_name": "<module>",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "user.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "CONTAINS",
+      "target_name": "User",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "user.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "CONTAINS",
+      "target_name": "__init__",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "user.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "CONTAINS",
+      "target_name": "__repr__",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "user.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "CONTAINS",
+      "target_name": "deposit",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "user.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "CONTAINS",
+      "target_name": "to_dict",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "user.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "CONTAINS",
+      "target_name": "withdraw",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "withdraw",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "amount",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "withdraw",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "repositories",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories",
+      "relation": "CONTAINS",
+      "target_name": "__init__.py",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/__init__.py"
+    },
+    {
+      "source_name": "repositories",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories",
+      "relation": "CONTAINS",
+      "target_name": "user_repository.py",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "__init__.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/__init__.py",
+      "relation": "CONTAINS",
+      "target_name": "<module>",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/__init__.py"
+    },
+    {
+      "source_name": "UserRepository",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "CONTAINS",
+      "target_name": "__init__",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "UserRepository",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "CONTAINS",
+      "target_name": "delete",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "UserRepository",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "CONTAINS",
+      "target_name": "find_all",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "UserRepository",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "CONTAINS",
+      "target_name": "find_by_id",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "UserRepository",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "CONTAINS",
+      "target_name": "save",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "__init__",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "delete",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "delete",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "user_id",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "find_all",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "find_by_id",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "find_by_id",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "user_id",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "save",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "save",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "user",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "user_repository.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "CONTAINS",
+      "target_name": "<module>",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "user_repository.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "CONTAINS",
+      "target_name": "UserRepository",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "user_repository.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "CONTAINS",
+      "target_name": "__init__",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "user_repository.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "CONTAINS",
+      "target_name": "delete",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "user_repository.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "CONTAINS",
+      "target_name": "find_all",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "user_repository.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "CONTAINS",
+      "target_name": "find_by_id",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "user_repository.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "CONTAINS",
+      "target_name": "save",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "user_repository.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "IMPORTS",
+      "target_name": "models.user",
+      "target_path": null
+    },
+    {
+      "source_name": "user_repository.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "IMPORTS",
+      "target_name": "src.models.user",
+      "target_path": null
+    },
+    {
+      "source_name": "user_repository.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "IMPORTS",
+      "target_name": "typing",
+      "target_path": null
+    },
+    {
+      "source_name": "user_repository.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "IMPORTS",
+      "target_name": "typing",
+      "target_path": null
+    },
+    {
+      "source_name": "user_repository.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "relation": "IMPORTS",
+      "target_name": "typing",
+      "target_path": null
+    },
+    {
+      "source_name": "services",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services",
+      "relation": "CONTAINS",
+      "target_name": "__init__.py",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/__init__.py"
+    },
+    {
+      "source_name": "services",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services",
+      "relation": "CONTAINS",
+      "target_name": "user_service.py",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "__init__.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/__init__.py",
+      "relation": "CONTAINS",
+      "target_name": "<module>",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/__init__.py"
+    },
+    {
+      "source_name": "UserService",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CONTAINS",
+      "target_name": "__init__",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "UserService",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CONTAINS",
+      "target_name": "create_user",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "UserService",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CONTAINS",
+      "target_name": "deposit_funds",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "UserService",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CONTAINS",
+      "target_name": "get_user_by_id",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "UserService",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CONTAINS",
+      "target_name": "list_all_users",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "__init__",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "__init__",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "user_repository",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "create_user",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CALLS",
+      "target_name": "User",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "create_user",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CALLS",
+      "target_name": "save",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "create_user",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "email",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "create_user",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "initial_balance",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "create_user",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "name",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "create_user",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "deposit_funds",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CALLS",
+      "target_name": "deposit",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py"
+    },
+    {
+      "source_name": "deposit_funds",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CALLS",
+      "target_name": "save",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "deposit_funds",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CALLS",
+      "target_name": "get_user_by_id",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "deposit_funds",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "amount",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "deposit_funds",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "deposit_funds",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "user_id",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "get_user_by_id",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CALLS",
+      "target_name": "find_by_id",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "get_user_by_id",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "get_user_by_id",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "user_id",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "list_all_users",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CALLS",
+      "target_name": "find_all",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py"
+    },
+    {
+      "source_name": "list_all_users",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "user_service.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CONTAINS",
+      "target_name": "<module>",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "user_service.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CONTAINS",
+      "target_name": "UserService",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "user_service.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CONTAINS",
+      "target_name": "__init__",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "user_service.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CONTAINS",
+      "target_name": "create_user",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "user_service.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CONTAINS",
+      "target_name": "deposit_funds",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "user_service.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CONTAINS",
+      "target_name": "get_user_by_id",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "user_service.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CONTAINS",
+      "target_name": "list_all_users",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "user_service.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CONTAINS",
+      "target_name": "user",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "user_service.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CONTAINS",
+      "target_name": "user",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "user_service.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "CONTAINS",
+      "target_name": "user_id",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py"
+    },
+    {
+      "source_name": "user_service.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "IMPORTS",
+      "target_name": "models.user",
+      "target_path": null
+    },
+    {
+      "source_name": "user_service.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "IMPORTS",
+      "target_name": "repositories.user_repository",
+      "target_path": null
+    },
+    {
+      "source_name": "user_service.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "IMPORTS",
+      "target_name": "src.models.user",
+      "target_path": null
+    },
+    {
+      "source_name": "user_service.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "IMPORTS",
+      "target_name": "src.repositories.user_repository",
+      "target_path": null
+    },
+    {
+      "source_name": "user_service.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "IMPORTS",
+      "target_name": "typing",
+      "target_path": null
+    },
+    {
+      "source_name": "user_service.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "relation": "IMPORTS",
+      "target_name": "typing",
+      "target_path": null
+    },
+    {
+      "source_name": "format_currency",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "amount",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py"
+    },
+    {
+      "source_name": "utils.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+      "relation": "CONTAINS",
+      "target_name": "<module>",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py"
+    },
+    {
+      "source_name": "utils.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+      "relation": "CONTAINS",
+      "target_name": "format_currency",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py"
+    },
+    {
+      "source_name": "utils.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+      "relation": "CONTAINS",
+      "target_name": "validate_email",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py"
+    },
+    {
+      "source_name": "validate_email",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "email",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py"
+    },
+    {
+      "source_name": "tests",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests",
+      "relation": "CONTAINS",
+      "target_name": "test_calculator.py",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "TestCalculator",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "setUp",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "TestCalculator",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "test_add",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "TestCalculator",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "test_divide",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "TestCalculator",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "test_divide_by_zero",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "TestCalculator",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "test_multiply",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "TestCalculator",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "test_subtract",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "TestCalculator",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "INHERITS",
+      "target_name": "TestCase",
+      "target_path": null
+    },
+    {
+      "source_name": "setUp",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CALLS",
+      "target_name": "Calculator",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "setUp",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "test_add",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CALLS",
+      "target_name": "add",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "test_add",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CALLS",
+      "target_name": "add",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "test_add",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "test_calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "<module>",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "test_calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "TestCalculator",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "test_calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "setUp",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "test_calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "test_add",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "test_calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "test_divide",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "test_calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "test_divide_by_zero",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "test_calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "test_multiply",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "test_calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CONTAINS",
+      "target_name": "test_subtract",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "test_calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "IMPORTS",
+      "target_name": "calculator",
+      "target_path": null
+    },
+    {
+      "source_name": "test_calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "IMPORTS",
+      "target_name": "os",
+      "target_path": null
+    },
+    {
+      "source_name": "test_calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "IMPORTS",
+      "target_name": "sys",
+      "target_path": null
+    },
+    {
+      "source_name": "test_calculator.py",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "IMPORTS",
+      "target_name": "unittest",
+      "target_path": null
+    },
+    {
+      "source_name": "test_divide",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CALLS",
+      "target_name": "divide",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "test_divide",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "test_divide_by_zero",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CALLS",
+      "target_name": "divide",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "test_divide_by_zero",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "test_multiply",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CALLS",
+      "target_name": "multiply",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "test_multiply",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    },
+    {
+      "source_name": "test_subtract",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "CALLS",
+      "target_name": "subtract",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py"
+    },
+    {
+      "source_name": "test_subtract",
+      "source_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "relation": "HAS_PARAMETER",
+      "target_name": "self",
+      "target_path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py"
+    }
+  ]
+}

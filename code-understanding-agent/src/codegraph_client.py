@@ -1,0 +1,725 @@
+"""Run CodeGraphContext through its MCP stdio interface."""
+
+import asyncio
+import json
+import os
+import sys
+import tempfile
+import time
+from pathlib import Path
+from typing import Any, Dict, List, Mapping, Optional
+
+from mcp import ClientSession, StdioServerParameters
+from mcp.client.stdio import stdio_client
+from mcp.shared.exceptions import McpError
+
+from .graphify_client import run_graphify_analysis
+from .entry_points import detect_python_entry_points
+from .shared_graph import (
+    merge_normalized_graphs,
+    normalize_codegraphcontext,
+    normalize_graphify,
+    normalize_lsp,
+    save_merge_report,
+    save_shared_graph,
+    write_json_atomic,
+)
+from .lsp_analyzer import run_lsp_analysis
+from .visualizer import (
+    build_visualization_data,
+    render_diagram_visualization,
+    render_shared_graph_visualization,
+)
+
+
+PAGE_SIZE = 40
+JOB_POLL_INTERVAL_SECONDS = 1
+JOB_TIMEOUT_SECONDS = 1800
+NODE_PROPERTY_NAMES = (
+    "uid", "name", "path", "relative_path", "line_number", "occurrence_index",
+    "end_line", "docstring", "lang", "cyclomatic_complexity", "context",
+    "context_type", "class_context", "class_context_line", "module_context",
+    "is_dependency", "decorators", "args", "arg_types", "http_method",
+    "http_path", "visibility", "modifiers", "is_composable", "node_type",
+    "function_line_number", "value", "full_import_name", "package_name",
+    "language", "indexed_at", "commit_hash", "fqn", "datasource_name",
+    "table_type", "comment", "kind", "host", "env", "type", "nullable",
+    "is_primary_key", "pattern", "key_type", "example_key", "count",
+    "build_file", "repo_path", "group_id", "artifact_id", "version", "packaging",
+)
+RELATIONSHIP_PROPERTY_NAMES = (
+    "confidence_label", "confidence", "resolution_tier", "resolution_method",
+    "called_name", "full_call_name", "args_key", "args", "line_number",
+    "alias", "full_import_name", "imported_name", "lang", "provider",
+    "field_name", "inject_line", "datastore",
+)
+
+
+def _format_error(error: BaseException) -> str:
+    """Format exceptions, unpacking ExceptionGroups to show the underlying error message."""
+    if hasattr(error, "exceptions"):
+        messages = [_format_error(sub) for sub in getattr(error, "exceptions", [])]
+        return " | ".join(m for m in messages if m) or str(error)
+    return str(error) or repr(error)
+
+
+def _decode_tool_result(result: Any) -> Dict[str, Any]:
+    if result.isError:
+        error_text = "\n".join(
+            item.text for item in result.content if hasattr(item, "text")
+        )
+        raise RuntimeError(
+            f"CodeGraphContext MCP tool returned an error: {error_text or 'no details'}"
+        )
+
+    text = "\n".join(item.text for item in result.content if hasattr(item, "text"))
+    if not text:
+        raise RuntimeError("CodeGraphContext MCP tool returned no JSON content")
+
+    payload = json.loads(text)
+    if not isinstance(payload, dict):
+        raise RuntimeError("CodeGraphContext MCP tool returned an unexpected response")
+    if payload.get("error"):
+        details = payload.get("details")
+        query = payload.get("query")
+        message = str(payload["error"])
+        if details:
+            message += f": {details}"
+        if query:
+            message += f" (query: {query})"
+        raise RuntimeError(message)
+    return payload
+
+
+async def _call_tool(session: ClientSession, name: str, arguments: Dict[str, Any]) -> Dict[str, Any]:
+    try:
+        result = await session.call_tool(name, arguments=arguments)
+    except McpError as error:
+        raise RuntimeError(f"CodeGraphContext tool '{name}' failed: {error}") from error
+    return _decode_tool_result(result)
+
+
+async def _wait_for_index(session: ClientSession, job_id: str, timeout: int) -> Dict[str, Any]:
+    deadline = time.monotonic() + timeout
+    while time.monotonic() < deadline:
+        response = await _call_tool(session, "check_job_status", {"job_id": job_id})
+        job = response.get("job", response)
+        status = job.get("status")
+        if status == "completed":
+            return job
+        if status in {"failed", "cancelled", "not_found"}:
+            errors = job.get("errors", [])
+            raise RuntimeError(f"CodeGraphContext indexing {status}: {errors or job}")
+        await asyncio.sleep(JOB_POLL_INTERVAL_SECONDS)
+
+    raise TimeoutError(f"CodeGraphContext indexing exceeded {timeout} seconds")
+
+
+async def _query_edges(session: ClientSession, max_edges: int) -> List[Dict[str, Any]]:
+    edges: List[Dict[str, Any]] = []
+    offset = 0
+
+    while len(edges) < max_edges:
+        page_limit = min(PAGE_SIZE, max_edges - len(edges))
+        query = (
+            "MATCH (source)-[relationship]->(target) "
+            "RETURN labels(source) AS source_labels, "
+            + ", ".join(f"source.{name} AS source_{name}" for name in NODE_PROPERTY_NAMES)
+            + ", type(relationship) AS relation, "
+            + ", ".join(
+                f"relationship.{name} AS relationship_{name}"
+                for name in RELATIONSHIP_PROPERTY_NAMES
+            )
+            + ", labels(target) AS target_labels, "
+            + ", ".join(f"target.{name} AS target_{name}" for name in NODE_PROPERTY_NAMES)
+            + " "
+            "ORDER BY source.path, source.name, relation, target.path, target.name "
+            f"SKIP {offset} LIMIT {page_limit}"
+        )
+        response = await _call_tool(
+            session,
+            "execute_cypher_query",
+            {"cypher_query": query, "params": {}},
+        )
+        page = response.get("results", [])
+        if not isinstance(page, list):
+            raise RuntimeError("CodeGraphContext query returned an invalid edge list")
+        for edge in page:
+            if not isinstance(edge, dict):
+                continue
+            for side in ("source", "target"):
+                edge[f"{side}_properties"] = {
+                    name: edge[f"{side}_{name}"]
+                    for name in NODE_PROPERTY_NAMES
+                    if edge.get(f"{side}_{name}") is not None
+                }
+            edge["relationship_properties"] = {
+                name: edge[f"relationship_{name}"]
+                for name in RELATIONSHIP_PROPERTY_NAMES
+                if edge.get(f"relationship_{name}") is not None
+            }
+            edge["source_name"] = edge["source_properties"].get("name")
+            edge["source_path"] = edge["source_properties"].get("path")
+            edge["target_name"] = edge["target_properties"].get("name")
+            edge["target_path"] = edge["target_properties"].get("path")
+            edges.append(edge)
+        if len(page) < page_limit:
+            break
+        offset += len(page)
+
+    return edges
+
+
+async def _query_nodes(session: ClientSession) -> List[Dict[str, Any]]:
+    """Read all CGC nodes and native properties, including isolated nodes."""
+    nodes: List[Dict[str, Any]] = []
+    offset = 0
+    while True:
+        response = await _call_tool(
+            session,
+            "execute_cypher_query",
+            {
+                "cypher_query": (
+                    "MATCH (node) "
+                    "RETURN labels(node) AS labels, "
+                    + ", ".join(f"node.{name} AS {name}" for name in NODE_PROPERTY_NAMES)
+                    + " "
+                    "ORDER BY node.path, node.name "
+                    f"SKIP {offset} LIMIT {PAGE_SIZE}"
+                ),
+                "params": {},
+            },
+        )
+        page = response.get("results", [])
+        if not isinstance(page, list):
+            raise RuntimeError("CodeGraphContext query returned an invalid node list")
+        for row in page:
+            if not isinstance(row, dict):
+                continue
+            properties = {
+                name: row[name]
+                for name in NODE_PROPERTY_NAMES
+                if row.get(name) is not None
+            }
+            native_id = properties.get("uid") or properties.get("path")
+            nodes.append(
+                {"id": native_id, "labels": row.get("labels", []), "properties": properties}
+            )
+        if len(page) < PAGE_SIZE:
+            break
+        offset += len(page)
+    return nodes
+
+
+async def _count_edges(session: ClientSession, calls_only: bool = False) -> int:
+    relation_filter = (
+        " WHERE type(relationship) IN ['CALLS', 'HEURISTIC_CALLS']"
+        if calls_only
+        else ""
+    )
+    response = await _call_tool(
+        session,
+        "execute_cypher_query",
+        {
+            "cypher_query": (
+                "MATCH ()-[relationship]->()"
+                f"{relation_filter} "
+                "RETURN count(relationship) AS edge_count"
+            ),
+            "params": {},
+        },
+    )
+    rows = response.get("results", [])
+    if not rows or not isinstance(rows[0], dict):
+        return 0
+    return int(rows[0].get("edge_count", 0))
+
+
+def _mermaid_diagram(edges: List[Dict[str, Any]], file_level: bool = False) -> str:
+    nodes: Dict[str, str] = {}
+    diagram_edges = []
+
+    for edge in edges:
+        source_name = edge.get("source_name") or edge.get("source_path") or "unknown"
+        target_name = edge.get("target_name") or edge.get("target_path") or "unknown"
+        source_path = edge.get("source_path") or source_name
+        target_path = edge.get("target_path") or target_name
+        source_key = source_path if file_level else f"{source_path}::{source_name}"
+        target_key = target_path if file_level else f"{target_path}::{target_name}"
+        source_label = source_path if file_level else source_name
+        target_label = target_path if file_level else target_name
+        relation = str(edge.get("relation") or "RELATED").upper()
+
+        nodes[source_key] = source_label
+        nodes[target_key] = target_label
+        diagram_edges.append((source_key, target_key, relation))
+
+    identifiers = {key: f"n{index}" for index, key in enumerate(nodes)}
+    lines = ["graph LR"]
+    seen_edges = set()
+
+    for source_key, target_key, relation in diagram_edges:
+        edge_key = (source_key, target_key, relation)
+        if edge_key in seen_edges:
+            continue
+        seen_edges.add(edge_key)
+        source_id = identifiers[source_key]
+        target_id = identifiers[target_key]
+        source_label = nodes[source_key].replace('"', "'").replace("\n", " ")
+        target_label = nodes[target_key].replace('"', "'").replace("\n", " ")
+        lines.append(
+            f'    {source_id}["{source_label}"] -->|{relation}| '
+            f'{target_id}["{target_label}"]'
+        )
+
+    return "\n".join(lines) + "\n"
+
+
+async def _analyze_with_mcp(
+    repository: Path,
+    output_dir: Path,
+    database: str,
+    max_edges: int,
+    source_url: Optional[str],
+    source_branch: Optional[str],
+) -> List[Path]:
+    with tempfile.TemporaryDirectory(prefix="code-understanding-") as temporary_db:
+        db_path = Path(temporary_db) / "codegraphcontext.db"
+        env = os.environ.copy()
+        env["CGC_RUNTIME_DB_TYPE"] = database
+        env["CGC_RUNTIME_DB_PATH"] = str(db_path)
+
+        native_library = Path(__file__).resolve().parents[1] / "lib" / "lbug_shared.dll"
+        if database == "ladybugdb" and native_library.exists():
+            env["LBUG_C_API_LIB_PATH"] = str(native_library)
+
+        allowed_roots = {
+            entry.strip()
+            for entry in env.get("CGC_ALLOWED_ROOTS", "").split(os.pathsep)
+            if entry.strip()
+        }
+        allowed_roots.update((str(repository), str(output_dir)))
+        env["CGC_ALLOWED_ROOTS"] = os.pathsep.join(sorted(allowed_roots))
+
+        server = StdioServerParameters(
+            command=os.fspath(Path(sys.executable).resolve()),
+            args=[
+                "-m",
+                "codegraphcontext",
+                "--db",
+                database,
+                "--path",
+                str(db_path),
+                "mcp",
+                "start",
+            ],
+            env=env,
+            cwd=str(repository.parent),
+        )
+
+        async with stdio_client(server) as (read_stream, write_stream):
+            async with ClientSession(read_stream, write_stream) as session:
+                await session.initialize()
+                tool_names = {tool.name for tool in (await session.list_tools()).tools}
+                required_tools = {
+                    "add_code_to_graph",
+                    "check_job_status",
+                    "execute_cypher_query",
+                    "generate_report",
+                }
+                missing_tools = required_tools - tool_names
+                if missing_tools:
+                    raise RuntimeError(
+                        f"CodeGraphContext MCP server is missing tools: {sorted(missing_tools)}"
+                    )
+
+                index_result = await _call_tool(
+                    session,
+                    "add_code_to_graph",
+                    {"repo_path": str(repository), "is_dependency": False},
+                )
+                job_id = index_result.get("job_id")
+                if not job_id:
+                    raise RuntimeError(f"Index tool did not return a job ID: {index_result}")
+                job = await _wait_for_index(session, str(job_id), JOB_TIMEOUT_SECONDS)
+
+                edges = await _query_edges(session, max_edges)
+                nodes = await _query_nodes(session)
+                total_edge_count = await _count_edges(session)
+                call_edges = [
+                    edge for edge in edges
+                    if str(edge.get("relation", "")).casefold()
+                    in {"calls", "heuristic_calls"}
+                ]
+                total_call_edge_count = await _count_edges(session, calls_only=True)
+
+                artifacts = {
+                    "knowledge_graph": output_dir / "knowledge_graph.mmd",
+                    "call_graph": output_dir / "call_graph.mmd",
+                    "knowledge_graph_html": output_dir / "knowledge_graph.html",
+                    "call_graph_html": output_dir / "call_graph.html",
+                    "graph_data": output_dir / "knowledge_graph.json",
+                    "native_graph": output_dir / "codegraphcontext_graph.json",
+                    "report": output_dir / "CGC_REPORT.md",
+                }
+                knowledge_diagram = _mermaid_diagram(edges, file_level=True)
+                call_diagram = _mermaid_diagram(call_edges)
+                knowledge_view = build_visualization_data(edges)
+                artifacts["knowledge_graph"].write_text(knowledge_diagram, encoding="utf-8")
+                artifacts["call_graph"].write_text(call_diagram, encoding="utf-8")
+                artifacts["knowledge_graph_html"].write_text(
+                    render_diagram_visualization(
+                        edges,
+                        "Knowledge Graph",
+                        repository.name,
+                        total_edge_count,
+                    ),
+                    encoding="utf-8",
+                )
+                artifacts["call_graph_html"].write_text(
+                    render_diagram_visualization(
+                        call_edges,
+                        "Call Graph",
+                        repository.name,
+                        total_call_edge_count,
+                    ),
+                    encoding="utf-8",
+                )
+                artifacts["graph_data"].write_text(
+                    json.dumps(
+                        {
+                            "nodes": sorted(
+                                {
+                                    str(value)
+                                    for edge in edges
+                                    for value in (
+                                        edge.get("source_path") or edge.get("source_name"),
+                                        edge.get("target_path") or edge.get("target_name"),
+                                    )
+                                    if value
+                                }
+                            ),
+                            "node_details": knowledge_view["nodes"],
+                            "edges": knowledge_view["edges"],
+                            "total_edge_count": total_edge_count,
+                            "total_call_edge_count": total_call_edge_count,
+                            "edge_limit": max_edges,
+                            "truncated": total_edge_count > len(edges),
+                            "call_graph_truncated": total_call_edge_count > len(call_edges),
+                        },
+                        indent=2,
+                    )
+                    + "\n",
+                    encoding="utf-8",
+                )
+                artifacts["native_graph"].write_text(
+                    json.dumps(
+                        {
+                            "nodes": nodes,
+                            "edges": edges,
+                            "total_node_count": len(nodes),
+                            "total_edge_count": total_edge_count,
+                            "edge_limit": max_edges,
+                            "truncated": total_edge_count > len(edges),
+                        },
+                        indent=2,
+                    )
+                    + "\n",
+                    encoding="utf-8",
+                )
+
+                report = await _call_tool(
+                    session,
+                    "generate_report",
+                    {"output_path": str(artifacts["report"])},
+                )
+                if report.get("success") is False or not artifacts["report"].is_file():
+                    raise RuntimeError(f"CodeGraphContext did not write the report: {report}")
+
+    manifest_path = output_dir / "analysis_manifest.json"
+    manifest_path.write_text(
+        json.dumps(
+            {
+                "repository": source_url or str(repository),
+                "analysis_path": str(repository),
+                "source_url": source_url,
+                "source_branch": source_branch,
+                "database": database,
+                "integration": "CodeGraphContext MCP stdio",
+                "index_job_id": job.get("job_id"),
+                "index_status": job.get("status"),
+                "edge_count": len(edges),
+                "total_edge_count": total_edge_count,
+                "graph_truncated": total_edge_count > len(edges),
+                "call_edge_count": len(call_edges),
+                "total_call_edge_count": total_call_edge_count,
+                "call_graph_truncated": total_call_edge_count > len(call_edges),
+                "node_count": len(nodes),
+                "edge_limit": max_edges,
+                "artifacts": {name: str(path) for name, path in artifacts.items()},
+            },
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+
+    index_path = output_dir / "index.html"
+    index_path.write_text(
+        "<!doctype html>\n"
+        "<html lang=\"en\"><head><meta charset=\"utf-8\">"
+        "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+        "<title>Code understanding artifacts</title>"
+        "<style>body{font:16px 'Segoe UI',sans-serif;max-width:760px;margin:64px auto;"
+        "padding:0 24px;color:#263238;background:#f5f7f4}h1{font-size:28px}"
+        "nav{display:grid;gap:12px;margin-top:32px}a{color:#176b5b;padding:16px;"
+        "border:1px solid #c8d1cc;text-decoration:none;background:#fff}"
+        "a:hover{border-color:#176b5b}</style></head><body>"
+        "<h1>Code understanding artifacts</h1><nav>"
+        "<a href=\"knowledge_graph.html\">Knowledge graph</a>"
+        "<a href=\"call_graph.html\">Call graph</a>"
+        "<a href=\"CGC_REPORT.md\">Analysis report</a>"
+        "<a href=\"knowledge_graph.json\">Graph data</a>"
+        "<a href=\"codegraphcontext_graph.json\">Native graph data</a>"
+        "<a href=\"analysis_manifest.json\">Run manifest</a>"
+        "</nav></body></html>\n",
+        encoding="utf-8",
+    )
+
+    return [*artifacts.values(), manifest_path, index_path]
+
+
+def analyze_repository(
+    repository: Path,
+    output_dir: Path,
+    database: str = "ladybugdb",
+    max_edges: int = 2000,
+    source_url: Optional[str] = None,
+    source_branch: Optional[str] = None,
+    lsp_enabled: bool = False,
+    lsp_servers: Optional[Mapping[str, str]] = None,
+    lsp_timeout: float = 30.0,
+) -> List[Path]:
+    repository = repository.expanduser().resolve()
+    if not repository.is_dir():
+        raise ValueError(f"Repository folder does not exist: {repository}")
+    if max_edges < 1:
+        raise ValueError("Maximum graph edges must be greater than zero")
+
+    output_dir = output_dir.expanduser().resolve()
+    output_dir.mkdir(parents=True, exist_ok=True)
+    stages: Dict[str, float] = {}
+    tool_status: Dict[str, Dict[str, Any]] = {}
+    normalized: Dict[str, Dict[str, Any]] = {}
+    raw_counts: Dict[str, Dict[str, int]] = {}
+    generated: List[Path] = []
+    lsp_report: Dict[str, Any] = {
+        "enabled": lsp_enabled,
+        "detected_languages": {},
+        "unsupported_languages": [],
+        "source_status": {},
+    }
+
+    started = time.monotonic()
+    try:
+        generated.extend(asyncio.run(
+            _analyze_with_mcp(repository, output_dir, database, max_edges, source_url, source_branch)
+        ))
+        cgc_path = output_dir / "codegraphcontext_graph.json"
+        cgc_data = json.loads(cgc_path.read_text(encoding="utf-8"))
+        raw_counts["CodeGraphContext"] = {
+            "nodes": int(cgc_data.get("total_node_count", len(cgc_data.get("nodes", [])))),
+            "edges": int(cgc_data.get("total_edge_count", len(cgc_data.get("edges", [])))),
+        }
+        stages["codegraphcontext"] = time.monotonic() - started
+        tool_status["CodeGraphContext"] = {
+            "success": True,
+            "raw_node_count": raw_counts["CodeGraphContext"]["nodes"],
+            "raw_edge_count": raw_counts["CodeGraphContext"]["edges"],
+            "exported_edge_count": len(cgc_data.get("edges", [])),
+            "truncated": bool(cgc_data.get("truncated", False)),
+        }
+    except Exception as error:
+        stages["codegraphcontext"] = time.monotonic() - started
+        tool_status["CodeGraphContext"] = {"success": False, "error": _format_error(error)}
+    else:
+        started = time.monotonic()
+        try:
+            normalized["CodeGraphContext"] = normalize_codegraphcontext(cgc_data, repository)
+            tool_status["CodeGraphContext"]["normalization_success"] = True
+        except Exception as error:
+            tool_status["CodeGraphContext"]["normalization_success"] = False
+            tool_status["CodeGraphContext"]["normalization_error"] = str(error)
+        stages["cgc_normalization"] = time.monotonic() - started
+
+    started = time.monotonic()
+    graphify_result = None
+    try:
+        graphify_result = run_graphify_analysis(repository, output_dir, force=True)
+        raw_graph = graphify_result["graph"]
+        raw_counts["Graphify"] = {
+            "nodes": len(raw_graph["nodes"]),
+            "edges": len(raw_graph["links"]),
+        }
+        stages["graphify"] = time.monotonic() - started
+        tool_status["Graphify"] = {
+            "success": True,
+            "raw_node_count": raw_counts["Graphify"]["nodes"],
+            "raw_edge_count": raw_counts["Graphify"]["edges"],
+            "graph_path": str(graphify_result["graph_path"]),
+            "analysis_path": str(graphify_result["analysis_path"]) if graphify_result.get("analysis_path") else None,
+        }
+    except Exception as error:
+        stages["graphify"] = time.monotonic() - started
+        tool_status["Graphify"] = {"success": False, "error": _format_error(error)}
+    if graphify_result is not None:
+        started = time.monotonic()
+        try:
+            normalized["Graphify"] = normalize_graphify(
+                graphify_result["graph"], repository, graphify_result.get("analysis")
+            )
+            tool_status["Graphify"]["normalization_success"] = True
+        except Exception as error:
+            tool_status["Graphify"]["normalization_success"] = False
+            tool_status["Graphify"]["normalization_error"] = str(error)
+        stages["graphify_normalization"] = time.monotonic() - started
+
+    if lsp_enabled:
+        started = time.monotonic()
+        try:
+            lsp_result = run_lsp_analysis(repository, lsp_servers, lsp_timeout)
+            lsp_report["detected_languages"] = lsp_result.get("detected_languages", {})
+            lsp_report["unsupported_languages"] = lsp_result.get("unsupported_languages", [])
+            for source, status in lsp_result.get("tool_status", {}).items():
+                tool_status[source] = dict(status)
+            for source, lsp_data in lsp_result.get("analyses", {}).items():
+                raw_counts[source] = {
+                    "nodes": len(lsp_data.get("nodes", [])),
+                    "edges": len(lsp_data.get("edges", [])),
+                }
+                status = tool_status.setdefault(source, {"success": True})
+                try:
+                    normalized[source] = normalize_lsp(lsp_data, repository, source)
+                    status["normalization_success"] = True
+                except Exception as error:
+                    status["normalization_success"] = False
+                    status["normalization_error"] = str(error)
+        except Exception as error:
+            tool_status["LSP:integration"] = {"success": False, "error": str(error)}
+        stages["lsp"] = time.monotonic() - started
+        lsp_report["source_status"] = {
+            source: status for source, status in tool_status.items() if source.startswith("LSP:")
+        }
+        lsp_report["stage_duration_seconds"] = stages["lsp"]
+
+    started = time.monotonic()
+    inferred_entry_points = detect_python_entry_points(repository)
+    stages["entry_point_detection"] = time.monotonic() - started
+
+    started = time.monotonic()
+    shared_graph, merge_report = merge_normalized_graphs(
+        normalized, repository, tool_status, stages, raw_counts, inferred_entry_points
+    )
+    shared_graph["metadata"]["lsp"] = lsp_report
+    merge_report["lsp"] = lsp_report
+    for unsupported in lsp_report["unsupported_languages"]:
+        merge_report["warnings"].append(
+            f"LSP has no registered server for {unsupported['language']}"
+        )
+    for source, status in lsp_report["source_status"].items():
+        if status.get("success") is not True:
+            merge_report["warnings"].append(
+                f"{source} analysis failed: {status.get('error', 'unknown error')}"
+            )
+        elif status.get("normalization_success") is False:
+            merge_report["warnings"].append(
+                f"{source} output could not be normalized: {status.get('normalization_error', 'unknown error')}"
+            )
+        elif status.get("partial"):
+            unsupported = ", ".join(status.get("unsupported_capabilities", [])) or "request errors"
+            merge_report["warnings"].append(
+                f"{source} analysis is partial; unsupported or failed capabilities: {unsupported}"
+            )
+    stages["merge"] = time.monotonic() - started
+    shared_path = output_dir / "shared_graph.json"
+    report_path = output_dir / "merge_report.json"
+    started = time.monotonic()
+    try:
+        save_shared_graph(shared_path, shared_graph)
+        merge_report["shared_graph_saved"] = True
+        merge_report["shared_graph_path"] = str(shared_path)
+    except OSError as error:
+        merge_report["warnings"].append(f"Could not save shared graph: {error}")
+        merge_report["shared_graph_saved"] = False
+    stages["persistence"] = time.monotonic() - started
+    merge_report["stage_durations_seconds"] = dict(stages)
+    shared_graph["metadata"]["stage_durations_seconds"] = dict(stages)
+    if merge_report["shared_graph_saved"]:
+        try:
+            save_shared_graph(shared_path, shared_graph)
+        except OSError as error:
+            merge_report["shared_graph_saved"] = False
+            merge_report["warnings"].append(f"Could not update shared graph metadata: {error}")
+    try:
+        save_merge_report(report_path, merge_report)
+    except OSError as error:
+        tool_status["integration"] = {"success": False, "error": f"Could not save merge report: {error}"}
+
+    manifest_path = output_dir / "analysis_manifest.json"
+    try:
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.is_file() else {}
+    except (OSError, json.JSONDecodeError):
+        manifest = {}
+    manifest.update({
+        "repository": str(repository),
+        "integration": "CodeGraphContext + Graphify shared graph",
+        "tool_status": tool_status,
+        "stage_durations_seconds": stages,
+        "lsp": lsp_report,
+        "shared_graph": str(shared_path),
+        "merge_report": str(report_path),
+    })
+    write_json_atomic(manifest_path, manifest)
+
+    shared_visualization = output_dir / "shared_graph.html"
+    shared_visualization.write_text(
+        render_shared_graph_visualization(shared_graph), encoding="utf-8"
+    )
+    manifest.setdefault("artifacts", {})["shared_graph_visualization"] = str(shared_visualization)
+    index_path = output_dir / "index.html"
+    index_links = [
+        ("Canonical shared graph visualization", "shared_graph.html"),
+        ("Canonical shared graph data", "shared_graph.json"),
+        ("Merge and quality report", "merge_report.json"),
+        ("Run manifest", "analysis_manifest.json"),
+        ("CodeGraphContext native view", "knowledge_graph.html"),
+        ("CodeGraphContext call graph", "call_graph.html"),
+        ("CodeGraphContext report", "CGC_REPORT.md"),
+        ("CodeGraphContext native graph data", "codegraphcontext_graph.json"),
+    ]
+    link_markup = "".join(
+        f'<a href="{href}">{label}</a>'
+        for label, href in index_links if (output_dir / href).is_file()
+    )
+    index_path.write_text(
+        "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\">"
+        "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Shared graph artifacts</title>"
+        "<style>body{font:16px Segoe UI,sans-serif;max-width:800px;margin:48px auto;padding:0 20px;"
+        "color:#263238;background:#f5f7f4}nav{display:grid;gap:10px;margin-top:28px}"
+        "a{color:#176b5b;padding:14px;border:1px solid #c8d1cc;text-decoration:none;background:#fff}"
+        "a:hover{border-color:#176b5b}</style></head><body><h1>Shared graph analysis</h1>"
+        f"<nav>{link_markup}</nav></body></html>\n",
+        encoding="utf-8",
+    )
+    manifest["artifacts"]["index"] = str(index_path)
+    write_json_atomic(manifest_path, manifest)
+
+    generated.extend(path for path in (shared_path, report_path, manifest_path)
+                     if path.is_file() and path not in generated)
+    generated.extend(path for path in (shared_visualization, index_path) if path not in generated)
+    graphify_dir = output_dir / "graphify-out"
+    if tool_status.get("Graphify", {}).get("success"):
+        for path in (graphify_dir / "graph.json", graphify_dir / ".graphify_analysis.json", graphify_dir / "manifest.json"):
+            if path.is_file() and path not in generated:
+                generated.append(path)
+    return generated

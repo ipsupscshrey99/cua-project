@@ -1,0 +1,502 @@
+import tempfile
+import subprocess
+import unittest
+from pathlib import Path
+from unittest.mock import AsyncMock, patch
+
+import main
+from main import GitHubRepository, clone_github_repository, parse_github_url
+from src.codegraph_client import _mermaid_diagram, analyze_repository
+from src.visualizer import (
+    build_visualization_data,
+    render_diagram_visualization,
+    render_shared_graph_visualization,
+)
+
+
+class TestAnalyzeRepository(unittest.TestCase):
+    def test_writes_graph_artifacts_and_manifest(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            repository = root / "sample-repo"
+            repository.mkdir()
+            output_dir = root / "artifacts"
+
+            async def write_cgc_output(*args):
+                native_graph = args[1] / "codegraphcontext_graph.json"
+                native_graph.write_text(
+                    '{"nodes":[],"edges":[],"total_node_count":0,"total_edge_count":0}',
+                    encoding="utf-8",
+                )
+                return [native_graph]
+
+            with patch(
+                "src.codegraph_client._analyze_with_mcp", new_callable=AsyncMock
+            ) as run_mcp, patch(
+                "src.codegraph_client.run_graphify_analysis",
+                return_value={
+                    "graph_path": output_dir / "graphify-out" / "graph.json",
+                    "analysis_path": None,
+                    "graph": {"nodes": [], "links": []},
+                    "analysis": {},
+                },
+            ):
+                run_mcp.side_effect = write_cgc_output
+                artifacts = analyze_repository(
+                    repository=repository,
+                    output_dir=output_dir,
+                    database="ladybugdb",
+                )
+
+            self.assertIn(output_dir.resolve() / "shared_graph.json", artifacts)
+            self.assertIn(output_dir.resolve() / "shared_graph.html", artifacts)
+            self.assertIn(output_dir.resolve() / "index.html", artifacts)
+            self.assertIn(output_dir.resolve() / "merge_report.json", artifacts)
+            report = __import__("json").loads(
+                (output_dir / "merge_report.json").read_text(encoding="utf-8")
+            )
+            self.assertTrue(report["tool_status"]["CodeGraphContext"]["success"])
+            self.assertTrue(report["tool_status"]["Graphify"]["success"])
+            run_mcp.assert_awaited_once_with(
+                repository.resolve(), output_dir.resolve(), "ladybugdb", 2000, None, None
+            )
+
+    def test_optional_lsp_results_merge_into_shared_graph(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            repository = root / "sample-repo"
+            repository.mkdir()
+            output_dir = root / "artifacts"
+            source = "LSP:python:pyright"
+
+            async def write_cgc_output(*args):
+                native_graph = args[1] / "codegraphcontext_graph.json"
+                native_graph.write_text(
+                    '{"nodes":[],"edges":[],"total_node_count":0,"total_edge_count":0}',
+                    encoding="utf-8",
+                )
+                return [native_graph]
+
+            graphify = {
+                "nodes": [{
+                    "id": "graphify-greet", "label": "greet", "_callable": True,
+                    "source_file": "src/app.py", "source_location": "L1",
+                }],
+                "links": [],
+            }
+            lsp_result = {
+                "analyses": {source: {
+                    "nodes": [{
+                        "id": "lsp-greet", "kind": "function", "name": "greet",
+                        "file_path": "src/app.py", "line_number": 1,
+                        "properties": {
+                            "name": "greet", "kind": "function", "path": "src/app.py",
+                            "line_number": 1, "qualified_name": "greet",
+                        },
+                    }],
+                    "edges": [], "analysis": {"language": "python", "server": "pyright"},
+                }},
+                "tool_status": {source: {
+                    "success": True, "server": "pyright", "file_count": 1,
+                    "partial": True, "unsupported_capabilities": ["call_hierarchy"],
+                }},
+                "detected_languages": {"python": {"file_count": 1, "project_markers": []}},
+                "unsupported_languages": [],
+            }
+
+            with patch(
+                "src.codegraph_client._analyze_with_mcp", new_callable=AsyncMock,
+                side_effect=write_cgc_output,
+            ), patch(
+                "src.codegraph_client.run_graphify_analysis",
+                return_value={"graph_path": output_dir / "graphify-out" / "graph.json",
+                             "analysis_path": None, "graph": graphify, "analysis": {}},
+            ), patch("src.codegraph_client.run_lsp_analysis", return_value=lsp_result):
+                analyze_repository(repository, output_dir, lsp_enabled=True)
+
+            graph = __import__("json").loads(
+                (output_dir / "shared_graph.json").read_text(encoding="utf-8")
+            )
+            report = __import__("json").loads(
+                (output_dir / "merge_report.json").read_text(encoding="utf-8")
+            )
+            greet = next(node for node in graph["nodes"] if node["name"] == "greet")
+            self.assertEqual(greet["sources"], ["Graphify", source])
+            self.assertEqual(report["lsp"]["source_status"][source]["normalization_success"], True)
+            self.assertIn(source, graph["metadata"]["analysis_sources"])
+            self.assertTrue(any("partial" in warning and source in warning for warning in report["warnings"]))
+
+    def test_lsp_integration_failure_keeps_existing_analyzers(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            repository = root / "sample-repo"
+            repository.mkdir()
+            output_dir = root / "artifacts"
+
+            async def write_cgc_output(*args):
+                native_graph = args[1] / "codegraphcontext_graph.json"
+                native_graph.write_text(
+                    '{"nodes":[],"edges":[],"total_node_count":0,"total_edge_count":0}',
+                    encoding="utf-8",
+                )
+                return [native_graph]
+
+            with patch(
+                "src.codegraph_client._analyze_with_mcp", new_callable=AsyncMock,
+                side_effect=write_cgc_output,
+            ), patch(
+                "src.codegraph_client.run_graphify_analysis",
+                return_value={"graph_path": output_dir / "graphify-out" / "graph.json",
+                             "analysis_path": None, "graph": {"nodes": [], "links": []}, "analysis": {}},
+            ), patch(
+                "src.codegraph_client.run_lsp_analysis", side_effect=RuntimeError("server unavailable")
+            ):
+                analyze_repository(repository, output_dir, lsp_enabled=True)
+
+            graph = __import__("json").loads(
+                (output_dir / "shared_graph.json").read_text(encoding="utf-8")
+            )
+            report = __import__("json").loads(
+                (output_dir / "merge_report.json").read_text(encoding="utf-8")
+            )
+            self.assertTrue(report["tool_status"]["CodeGraphContext"]["success"])
+            self.assertTrue(report["tool_status"]["Graphify"]["success"])
+            self.assertFalse(report["tool_status"]["LSP:integration"]["success"])
+            self.assertTrue(report["shared_graph_saved"])
+            self.assertEqual(
+                graph["metadata"]["analysis_sources"], ["CodeGraphContext", "Graphify"]
+            )
+
+    def test_preserves_graphify_results_when_codegraph_fails(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            repository = root / "sample-repo"
+            repository.mkdir()
+            output_dir = root / "artifacts"
+            graphify = {
+                "graph_path": output_dir / "graphify-out" / "graph.json",
+                "analysis_path": None,
+                "graph": {"nodes": [], "links": []},
+                "analysis": {},
+            }
+            with patch(
+                "src.codegraph_client._analyze_with_mcp",
+                new_callable=AsyncMock,
+                side_effect=RuntimeError("CGC unavailable"),
+            ), patch("src.codegraph_client.run_graphify_analysis", return_value=graphify):
+                artifacts = analyze_repository(repository, output_dir)
+
+            report = __import__("json").loads(
+                (output_dir / "merge_report.json").read_text(encoding="utf-8")
+            )
+            self.assertFalse(report["tool_status"]["CodeGraphContext"]["success"])
+            self.assertTrue(report["tool_status"]["Graphify"]["success"])
+            self.assertTrue(report["shared_graph_saved"])
+            self.assertIn(output_dir.resolve() / "shared_graph.json", artifacts)
+
+    def test_preserves_codegraph_results_when_graphify_fails(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            repository = root / "sample-repo"
+            repository.mkdir()
+            output_dir = root / "artifacts"
+
+            async def write_cgc_output(*args):
+                (args[1] / "codegraphcontext_graph.json").write_text(
+                    '{"nodes":[],"edges":[],"total_node_count":0,"total_edge_count":0}',
+                    encoding="utf-8",
+                )
+                return []
+
+            with patch(
+                "src.codegraph_client._analyze_with_mcp", new_callable=AsyncMock,
+                side_effect=write_cgc_output,
+            ), patch(
+                "src.codegraph_client.run_graphify_analysis",
+                side_effect=RuntimeError("Graphify unavailable"),
+            ):
+                artifacts = analyze_repository(repository, output_dir)
+
+            import json
+            report = json.loads((output_dir / "merge_report.json").read_text(encoding="utf-8"))
+            self.assertTrue(report["tool_status"]["CodeGraphContext"]["success"])
+            self.assertFalse(report["tool_status"]["Graphify"]["success"])
+            self.assertIsNone(report["source_counts"]["Graphify"]["raw_nodes"])
+            self.assertTrue(report["shared_graph_saved"])
+            self.assertIn(output_dir.resolve() / "shared_graph.json", artifacts)
+
+    def test_rejects_missing_repository_folder(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            with patch(
+                "src.codegraph_client._analyze_with_mcp", new_callable=AsyncMock
+            ) as run_mcp:
+                with self.assertRaisesRegex(ValueError, "Repository folder does not exist"):
+                    analyze_repository(Path(temp_dir) / "missing", Path(temp_dir) / "artifacts")
+            run_mcp.assert_not_awaited()
+
+    def test_rejects_nonpositive_edge_limit(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            repository = Path(temp_dir)
+            with patch(
+                "src.codegraph_client._analyze_with_mcp", new_callable=AsyncMock
+            ) as run_mcp:
+                with self.assertRaisesRegex(ValueError, "greater than zero"):
+                    analyze_repository(repository, repository / "artifacts", max_edges=0)
+            run_mcp.assert_not_awaited()
+
+    def test_mermaid_diagram_includes_relationship_and_file_labels(self):
+        edges = [
+            {
+                "source_name": "main",
+                "source_path": "src/main.py",
+                "relation": "CALLS",
+                "target_name": "run_demo",
+                "target_path": "src/main.py",
+            }
+        ]
+
+        diagram = _mermaid_diagram(edges, file_level=True)
+
+        self.assertIn('n0["src/main.py"] -->|CALLS| n0["src/main.py"]', diagram)
+
+
+class TestMain(unittest.TestCase):
+    @staticmethod
+    def write_success_report(output_dir):
+        output_dir.mkdir(parents=True, exist_ok=True)
+        (output_dir / "merge_report.json").write_text(
+            '{"tool_status":{"CodeGraphContext":{"success":true},"Graphify":{"success":true}},"shared_graph_saved":true}',
+            encoding="utf-8",
+        )
+
+    def test_parse_github_repository_and_branch_url(self):
+        source = parse_github_url("https://github.com/acme/service/tree/feature%2Fgraph")
+
+        self.assertEqual(source.clone_url, "https://github.com/acme/service.git")
+        self.assertEqual(source.name, "service")
+        self.assertEqual(source.branch, "feature/graph")
+
+    def test_branch_argument_overrides_url_branch(self):
+        source = parse_github_url(
+            "https://github.com/acme/service/tree/main", branch_override="release"
+        )
+
+        self.assertEqual(source.branch, "release")
+
+    def test_rejects_non_github_urls_and_embedded_credentials(self):
+        for url in (
+            "https://gitlab.com/acme/service",
+            "https://user:token@github.com/acme/service",
+            "https://github.com/acme",
+        ):
+            with self.subTest(url=url), self.assertRaises(ValueError):
+                parse_github_url(url)
+
+    def test_clone_uses_shallow_git_clone_and_selected_branch(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            destination = Path(temp_dir) / "service"
+
+            def complete_clone(command, **_kwargs):
+                destination.mkdir()
+                return subprocess.CompletedProcess(command, 0, "", "")
+
+            with patch("main.shutil.which", return_value="git"), patch(
+                "main.subprocess.run", side_effect=complete_clone
+            ) as run_git:
+                cloned = clone_github_repository(
+                    GitHubRepository("https://github.com/acme/service.git", "service", "main"),
+                    Path(temp_dir),
+                )
+
+            self.assertEqual(cloned, destination)
+            command = run_git.call_args.args[0]
+            self.assertIn("--depth", command)
+            self.assertIn("--branch", command)
+            self.assertIn("main", command)
+            self.assertEqual(command[-2], "https://github.com/acme/service.git")
+
+    def test_github_url_is_cloned_before_mcp_analysis(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            clone_root = Path(temp_dir) / "clone-root"
+            repository = clone_root / "service"
+            repository.mkdir(parents=True)
+            output_dir = Path(temp_dir) / "artifacts"
+
+            def analyze(**kwargs):
+                self.write_success_report(kwargs["output_dir"])
+                return []
+
+            with patch("main.clone_github_repository", return_value=repository) as clone, patch(
+                "main.analyze_repository", side_effect=analyze
+            ) as analyze:
+                result = main.main([
+                    "https://github.com/acme/service/tree/main", "--output-dir", str(output_dir)
+                ])
+
+            self.assertEqual(result, 0)
+            clone.assert_called_once()
+            self.assertEqual(analyze.call_args.kwargs["repository"], repository)
+            self.assertEqual(
+                analyze.call_args.kwargs["source_url"],
+                "https://github.com/acme/service/tree/main",
+            )
+            self.assertEqual(analyze.call_args.kwargs["source_branch"], "main")
+
+    def test_local_repository_is_passed_to_codegraph(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            repository = Path(temp_dir) / "local-repo"
+            repository.mkdir()
+            artifacts = [Path(temp_dir) / "result.json"]
+            output_dir = Path(temp_dir) / "artifacts"
+
+            def analyze(**kwargs):
+                self.write_success_report(kwargs["output_dir"])
+                return artifacts
+
+            with patch("main.analyze_repository", side_effect=analyze) as analyze:
+                result = main.main([str(repository), "--output-dir", str(output_dir)])
+
+            self.assertEqual(result, 0)
+            self.assertEqual(analyze.call_args.kwargs["repository"], repository.resolve())
+
+    def test_lsp_options_are_forwarded_to_analysis(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            repository = Path(temp_dir) / "local-repo"
+            repository.mkdir()
+            output_dir = Path(temp_dir) / "artifacts"
+
+            def analyze(**kwargs):
+                self.write_success_report(kwargs["output_dir"])
+                return []
+
+            with patch("main.analyze_repository", side_effect=analyze) as run_analysis:
+                result = main.main([
+                    str(repository), "--output-dir", str(output_dir), "--lsp",
+                    "--lsp-server", "python=pyright-langserver", "--lsp-timeout", "12",
+                ])
+
+        self.assertEqual(result, 0)
+        self.assertTrue(run_analysis.call_args.kwargs["lsp_enabled"])
+        self.assertEqual(run_analysis.call_args.kwargs["lsp_servers"], {"python": "pyright-langserver"})
+        self.assertEqual(run_analysis.call_args.kwargs["lsp_timeout"], 12.0)
+
+    def test_visualize_opens_local_artifact_index(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            repository = Path(temp_dir) / "local-repo"
+            repository.mkdir()
+            output_dir = Path(temp_dir) / "artifacts"
+            output_dir.mkdir()
+            (output_dir / "index.html").write_text("<html></html>", encoding="utf-8")
+            self.write_success_report(output_dir)
+
+            with patch("main.analyze_repository", return_value=[]), patch(
+                "main.webbrowser.open", return_value=True
+            ) as open_browser:
+                result = main.main([str(repository), "--output-dir", str(output_dir), "--visualize"])
+
+            self.assertEqual(result, 0)
+            open_browser.assert_called_once_with((output_dir / "index.html").resolve().as_uri(), new=2)
+
+    def test_partial_analysis_returns_nonzero(self):
+        import json
+
+        with tempfile.TemporaryDirectory() as temp_dir:
+            repository = Path(temp_dir) / "local-repo"
+            repository.mkdir()
+            output_dir = Path(temp_dir) / "artifacts"
+            output_dir.mkdir()
+            (output_dir / "merge_report.json").write_text(json.dumps({
+                "tool_status": {
+                    "CodeGraphContext": {"success": True},
+                    "Graphify": {"success": False, "error": "missing"},
+                },
+                "shared_graph_saved": True,
+            }), encoding="utf-8")
+            with patch("main.analyze_repository", return_value=[]):
+                result = main.main([str(repository), "--output-dir", str(output_dir)])
+        self.assertEqual(result, 1)
+
+
+class TestVisualization(unittest.TestCase):
+    def test_shared_graph_visualization_uses_merged_provenance(self):
+        page = render_shared_graph_visualization({
+            "schema_version": "1.0",
+            "nodes": [{
+                "id": "function:src/main.py:run@1", "type": "function", "name": "run",
+                "file_path": "src/main.py", "line_number": 1,
+                "sources": ["CodeGraphContext", "Graphify"],
+                "entry_point_status": "inferred_true",
+                "properties": {"CodeGraphContext": {"name": "run", "api_key": "do-not-export"}},
+                "source_facts": [{
+                    "property": "entry_point", "value": True, "source": "Integration",
+                    "evidence": "src/main.py:4 calls run() under __main__ guard",
+                    "confidence": "inferred",
+                }],
+            }],
+            "edges": [],
+        })
+
+        self.assertIn("CodeGraphContext, Graphify", page)
+        self.assertIn("inferred_true", page)
+        self.assertIn("src/main.py", page)
+        self.assertIn("[REDACTED]", page)
+        self.assertIn("__main__ guard", page)
+        self.assertNotIn("do-not-export", page)
+
+    def test_node_labels_keep_full_type_names(self):
+        data = build_visualization_data(
+            [
+                {
+                    "source_labels": "Function",
+                    "source_properties": {"name": "run", "path": "src/main.py"},
+                    "target_labels": "Class",
+                    "target_properties": {"name": "Runner", "path": "src/main.py"},
+                    "relation": "CALLS",
+                }
+            ]
+        )
+
+        self.assertEqual([node["kind"] for node in data["nodes"]], ["Function", "Class"])
+
+    def test_graph_page_shows_safe_node_and_relationship_details(self):
+        edges = [
+            {
+                "source_labels": ["Function"],
+                "source_properties": {
+                    "name": "save_user",
+                    "path": "src/repository.py",
+                    "line_number": 24,
+                    "return_type": "User",
+                    "api_key": "do-not-export",
+                },
+                "source_name": "save_user",
+                "source_path": "src/repository.py",
+                "relation": "CALLS",
+                "relationship_properties": {"confidence_label": "HIGH"},
+                "target_labels": ["Function"],
+                "target_properties": {
+                    "name": "write_record",
+                    "path": "src/database.py",
+                    "line_number": 81,
+                },
+                "target_name": "write_record",
+                "target_path": "src/database.py",
+            }
+        ]
+
+        data = build_visualization_data(edges)
+        html_page = render_diagram_visualization(
+            edges, "Call Graph", "sample-repo", total_edges=1
+        )
+
+        self.assertEqual(len(data["nodes"]), 2)
+        self.assertEqual(data["nodes"][0]["properties"]["api_key"], "[REDACTED]")
+        self.assertEqual(data["edges"][0]["properties"]["confidence_label"], "HIGH")
+        self.assertIn("--bg:#0b1115", html_page)
+        self.assertIn("detail-properties", html_page)
+        self.assertIn("save_user", html_page)
+        self.assertIn("return_type", html_page)
+        self.assertNotIn("do-not-export", html_page)
+
+if __name__ == "__main__":
+    unittest.main()

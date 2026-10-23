@@ -1,0 +1,139 @@
+{
+  "communities": {
+    "0": [
+      "datetime",
+      "jarvis_jarvis",
+      "pathlib",
+      "pyjokes",
+      "pyttsx3",
+      "sys",
+      "webbrowser"
+    ],
+    "1": [
+      "jarvis_jarvis_get_date",
+      "jarvis_jarvis_get_time",
+      "jarvis_jarvis_set_voice",
+      "jarvis_jarvis_speak",
+      "jarvis_jarvis_take_screenshot",
+      "pyautogui"
+    ],
+    "2": [
+      "jarvis_jarvis_music_player",
+      "jarvis_jarvis_open_media",
+      "os",
+      "random",
+      "subprocess"
+    ],
+    "3": [
+      "jarvis_jarvis_load_name",
+      "jarvis_jarvis_wish_me"
+    ],
+    "4": [
+      "jarvis_jarvis_take_command",
+      "speech_recognition"
+    ],
+    "5": [
+      "jarvis_jarvis_wiki_search",
+      "wikipedia"
+    ]
+  },
+  "cohesion": {
+    "0": 0.2857142857142857,
+    "1": 0.3333333333333333,
+    "2": 0.4,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0
+  },
+  "gods": [
+    {
+      "id": "jarvis_jarvis_speak",
+      "label": "speak()",
+      "degree": 8
+    },
+    {
+      "id": "jarvis_jarvis_open_media",
+      "label": "open_media()",
+      "degree": 4
+    },
+    {
+      "id": "jarvis_jarvis_music_player",
+      "label": "music_player()",
+      "degree": 4
+    },
+    {
+      "id": "jarvis_jarvis_wish_me",
+      "label": "wish_me()",
+      "degree": 3
+    },
+    {
+      "id": "jarvis_jarvis_take_screenshot",
+      "label": "take_screenshot()",
+      "degree": 3
+    },
+    {
+      "id": "jarvis_jarvis_wiki_search",
+      "label": "wiki_search()",
+      "degree": 3
+    },
+    {
+      "id": "jarvis_jarvis_set_voice",
+      "label": "set_voice()",
+      "degree": 2
+    },
+    {
+      "id": "jarvis_jarvis_get_time",
+      "label": "get_time()",
+      "degree": 2
+    },
+    {
+      "id": "jarvis_jarvis_get_date",
+      "label": "get_date()",
+      "degree": 2
+    },
+    {
+      "id": "jarvis_jarvis_take_command",
+      "label": "take_command()",
+      "degree": 2
+    }
+  ],
+  "surprises": [
+    {
+      "source": "music_player()",
+      "target": "speak()",
+      "source_files": [
+        "Jarvis/jarvis.py",
+        "Jarvis/jarvis.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 1 \u2192 community 2"
+    },
+    {
+      "source": "wiki_search()",
+      "target": "speak()",
+      "source_files": [
+        "Jarvis/jarvis.py",
+        "Jarvis/jarvis.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 1 \u2192 community 5"
+    },
+    {
+      "source": "wish_me()",
+      "target": "speak()",
+      "source_files": [
+        "Jarvis/jarvis.py",
+        "Jarvis/jarvis.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 1 \u2192 community 3"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

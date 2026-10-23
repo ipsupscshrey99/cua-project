@@ -1,0 +1,1 @@
+When a user asks about this repository's structure, symbols, dependencies, callers, or architecture, use the CodeGraphContext MCP tools when available before answering. Ground explanations in returned graph data and source paths, explain results in clear human-readable language, and say when the graph does not contain enough information instead of guessing.

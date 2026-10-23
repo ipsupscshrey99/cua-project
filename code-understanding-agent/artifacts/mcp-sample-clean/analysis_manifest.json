@@ -1,0 +1,18 @@
+{
+  "repository": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\sample-python-repository",
+  "database": "ladybugdb",
+  "integration": "CodeGraphContext MCP stdio",
+  "index_job_id": "96e198c5-b31f-43db-a98d-9adb0dc255fd",
+  "index_status": "completed",
+  "edge_count": 203,
+  "call_edge_count": 28,
+  "edge_limit": 300,
+  "artifacts": {
+    "knowledge_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample-clean\\knowledge_graph.mmd",
+    "call_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample-clean\\call_graph.mmd",
+    "knowledge_graph_html": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample-clean\\knowledge_graph.html",
+    "call_graph_html": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample-clean\\call_graph.html",
+    "graph_data": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample-clean\\knowledge_graph.json",
+    "report": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample-clean\\CGC_REPORT.md"
+  }
+}

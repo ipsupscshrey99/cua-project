@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0",
+  "tool_status": {
+    "CodeGraphContext": {
+      "success": true,
+      "raw_node_count": 140,
+      "raw_edge_count": 203,
+      "exported_edge_count": 203,
+      "truncated": false,
+      "normalization_success": true
+    },
+    "Graphify": {
+      "success": true,
+      "raw_node_count": 64,
+      "raw_edge_count": 82,
+      "graph_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\graphify-out\\graph.json",
+      "analysis_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\graphify-out\\.graphify_analysis.json",
+      "normalization_success": true
+    }
+  },
+  "source_counts": {
+    "CodeGraphContext": {
+      "raw_nodes": 140,
+      "raw_edges": 203,
+      "normalized_nodes": 141,
+      "normalized_edges": 203
+    },
+    "Graphify": {
+      "raw_nodes": 64,
+      "raw_edges": 82,
+      "normalized_nodes": 64,
+      "normalized_edges": 82
+    }
+  },
+  "normalized_counts": {
+    "nodes": 205,
+    "edges": 285
+  },
+  "shared_counts": {
+    "unique_nodes": 179,
+    "unique_edges": 274
+  },
+  "merged_duplicates": {
+    "nodes": 26,
+    "edges": 11
+  },
+  "unmatched_records": [],
+  "unmatched_record_count": 0,
+  "invalid_records": [],
+  "invalid_record_count": 0,
+  "conflicting_facts": [
+    {
+      "record_id": "edge:file:src/main.py-[IMPORTS]->module:unlocated:utils%40unlocated",
+      "property": "full_import_name",
+      "values": {
+        "CodeGraphContext": [
+          "utils.format_currency",
+          "utils.validate_email"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:src/main.py-[IMPORTS]->module:unlocated:utils%40unlocated",
+      "property": "imported_name",
+      "values": {
+        "CodeGraphContext": [
+          "format_currency",
+          "validate_email"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:src/repositories/user_repository.py-[IMPORTS]->module:unlocated:typing%40unlocated",
+      "property": "full_import_name",
+      "values": {
+        "CodeGraphContext": [
+          "typing.Dict",
+          "typing.List",
+          "typing.Optional"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:src/repositories/user_repository.py-[IMPORTS]->module:unlocated:typing%40unlocated",
+      "property": "imported_name",
+      "values": {
+        "CodeGraphContext": [
+          "Dict",
+          "List",
+          "Optional"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:src/services/user_service.py-[IMPORTS]->module:unlocated:typing%40unlocated",
+      "property": "full_import_name",
+      "values": {
+        "CodeGraphContext": [
+          "typing.Optional",
+          "typing.List"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:src/services/user_service.py-[IMPORTS]->module:unlocated:typing%40unlocated",
+      "property": "imported_name",
+      "values": {
+        "CodeGraphContext": [
+          "Optional",
+          "List"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[CALLS]->function:src/services/user_service.py:create_user%4017",
+      "property": "args",
+      "values": {
+        "CodeGraphContext": [
+          [
+            "name=\"Alice\"",
+            "email=\"alice@example.com\"",
+            "initial_balance=100.0"
+          ],
+          [
+            "name=\"Bob\"",
+            "email=\"bob@example.com\"",
+            "initial_balance=250.0"
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[CALLS]->function:src/services/user_service.py:create_user%4017",
+      "property": "args_key",
+      "values": {
+        "CodeGraphContext": [
+          "[\"name=\\\"Alice\\\"\", \"email=\\\"alice@example.com\\\"\", \"initial_balance=100.0\"]",
+          "[\"name=\\\"Bob\\\"\", \"email=\\\"bob@example.com\\\"\", \"initial_balance=250.0\"]"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[CALLS]->function:src/services/user_service.py:create_user%4017",
+      "property": "line_number",
+      "values": {
+        "CodeGraphContext": [
+          32,
+          33
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[CALLS]->function:src/utils.py:format_currency%401",
+      "property": "args",
+      "values": {
+        "CodeGraphContext": [
+          [
+            "deposit_amount"
+          ],
+          [
+            "u.balance"
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[CALLS]->function:src/utils.py:format_currency%401",
+      "property": "args_key",
+      "values": {
+        "CodeGraphContext": [
+          "[\"deposit_amount\"]",
+          "[\"u.balance\"]"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[CALLS]->function:src/utils.py:format_currency%401",
+      "property": "confidence",
+      "values": {
+        "CodeGraphContext": 0.85,
+        "Graphify": "INFERRED"
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[CALLS]->function:src/utils.py:format_currency%401",
+      "property": "line_number",
+      "values": {
+        "CodeGraphContext": [
+          40,
+          47
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[CALLS]->function:src/utils.py:validate_email%406",
+      "property": "confidence",
+      "values": {
+        "CodeGraphContext": 0.85,
+        "Graphify": "INFERRED"
+      }
+    },
+    {
+      "record_id": "edge:function:src/services/user_service.py:deposit_funds%4028-[CALLS]->function:src/services/user_service.py:get_user_by_id%4024",
+      "property": "confidence",
+      "values": {
+        "CodeGraphContext": 1.0,
+        "Graphify": "EXTRACTED"
+      }
+    },
+    {
+      "record_id": "edge:function:tests/test_calculator.py:test_add%4017-[CALLS]->function:src/calculator.py:add%404",
+      "property": "args",
+      "values": {
+        "CodeGraphContext": [
+          [
+            "-1",
+            "1"
+          ],
+          [
+            "2",
+            "3"
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:tests/test_calculator.py:test_add%4017-[CALLS]->function:src/calculator.py:add%404",
+      "property": "args_key",
+      "values": {
+        "CodeGraphContext": [
+          "[\"-1\", \"1\"]",
+          "[\"2\", \"3\"]"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:tests/test_calculator.py:test_add%4017-[CALLS]->function:src/calculator.py:add%404",
+      "property": "line_number",
+      "values": {
+        "CodeGraphContext": [
+          19,
+          18
+        ]
+      }
+    }
+  ],
+  "conflicting_fact_count": 18,
+  "entry_point_findings": [
+    {
+      "node_id": "function:src/main.py:run_demo%4013",
+      "name": "run_demo",
+      "file_path": "src/main.py",
+      "property": "entry_point",
+      "value": true,
+      "source": "Integration",
+      "evidence": "src/main.py:51 calls run_demo() under __main__ guard",
+      "confidence": "inferred"
+    }
+  ],
+  "unresolved_entry_points": [],
+  "unresolved_entry_point_count": 0,
+  "entry_point_unknown_count": 178,
+  "warnings": [],
+  "stage_durations_seconds": {
+    "codegraphcontext": 10.00989860000118,
+    "cgc_normalization": 0.2320467000008648,
+    "graphify": 2.783120099998996,
+    "graphify_normalization": 0.032412399999884656,
+    "entry_point_detection": 0.010963300001094467,
+    "merge": 0.07873239999935322,
+    "persistence": 0.05861439999898721
+  },
+  "shared_graph_saved": true,
+  "deduplication_rules": [
+    "Node identity uses normalized file path and type, qualified name when available, and declaration line for functions/classes or owning-function line for parameters when available.",
+    "Relationships are deduplicated only when canonical source, normalized relationship type, and canonical target all match.",
+    "Properties are retained under their producing tool; differing values are listed as conflicts."
+  ],
+  "entry_point_detection": "Explicit analyzer facts are retained; Python functions called by module-level __main__ guards are added as inferred facts when a unique graph node matches.",
+  "skipped_records": [],
+  "skipped_record_count": 0,
+  "record_disposition": "No separate skip filter is applied; malformed records and unresolved endpoints are reported as invalid or unmatched.",
+  "shared_graph_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\shared_graph.json"
+}

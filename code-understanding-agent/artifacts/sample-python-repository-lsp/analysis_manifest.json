@@ -1,0 +1,114 @@
+{
+  "repository": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\sample-python-repository",
+  "analysis_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\sample-python-repository",
+  "source_url": null,
+  "source_branch": null,
+  "database": "ladybugdb",
+  "integration": "CodeGraphContext + Graphify shared graph",
+  "index_job_id": "69841fd9-ff4e-4536-b25d-6bebac97b0af",
+  "index_status": "completed",
+  "edge_count": 203,
+  "total_edge_count": 203,
+  "graph_truncated": false,
+  "call_edge_count": 28,
+  "total_call_edge_count": 28,
+  "call_graph_truncated": false,
+  "node_count": 140,
+  "edge_limit": 2000,
+  "artifacts": {
+    "knowledge_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\knowledge_graph.mmd",
+    "call_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\call_graph.mmd",
+    "knowledge_graph_html": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\knowledge_graph.html",
+    "call_graph_html": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\call_graph.html",
+    "graph_data": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\knowledge_graph.json",
+    "native_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\codegraphcontext_graph.json",
+    "report": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\CGC_REPORT.md",
+    "shared_graph_visualization": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\shared_graph.html",
+    "index": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\index.html"
+  },
+  "tool_status": {
+    "CodeGraphContext": {
+      "success": true,
+      "raw_node_count": 140,
+      "raw_edge_count": 203,
+      "exported_edge_count": 203,
+      "truncated": false,
+      "normalization_success": true
+    },
+    "Graphify": {
+      "success": true,
+      "raw_node_count": 64,
+      "raw_edge_count": 82,
+      "graph_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\graphify-out\\graph.json",
+      "analysis_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\graphify-out\\.graphify_analysis.json",
+      "normalization_success": true
+    },
+    "LSP:python:pyright": {
+      "success": true,
+      "server": "pyright",
+      "file_count": 11,
+      "node_count": 95,
+      "edge_count": 173,
+      "diagnostic_count": 1,
+      "capabilities": {
+        "document_symbols": true,
+        "definitions": true,
+        "references": true,
+        "diagnostics": true,
+        "call_hierarchy": true
+      },
+      "feature_errors": [],
+      "unreadable_files": [],
+      "unsupported_capabilities": [],
+      "partial": false,
+      "normalization_success": true
+    }
+  },
+  "stage_durations_seconds": {
+    "codegraphcontext": 14.123717200000101,
+    "cgc_normalization": 0.22648560000016005,
+    "graphify": 3.23226539999996,
+    "graphify_normalization": 0.034771200000250246,
+    "lsp": 5.671024499999476,
+    "entry_point_detection": 0.010909899998296169,
+    "merge": 0.03225729999940086,
+    "persistence": 0.061642200000278535
+  },
+  "lsp": {
+    "enabled": true,
+    "detected_languages": {
+      "python": {
+        "file_count": 11,
+        "project_markers": [
+          "requirements.txt"
+        ]
+      }
+    },
+    "unsupported_languages": [],
+    "source_status": {
+      "LSP:python:pyright": {
+        "success": true,
+        "server": "pyright",
+        "file_count": 11,
+        "node_count": 95,
+        "edge_count": 173,
+        "diagnostic_count": 1,
+        "capabilities": {
+          "document_symbols": true,
+          "definitions": true,
+          "references": true,
+          "diagnostics": true,
+          "call_hierarchy": true
+        },
+        "feature_errors": [],
+        "unreadable_files": [],
+        "unsupported_capabilities": [],
+        "partial": false,
+        "normalization_success": true
+      }
+    },
+    "stage_duration_seconds": 5.671024499999476
+  },
+  "shared_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\shared_graph.json",
+  "merge_report": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\merge_report.json"
+}

@@ -1,0 +1,247 @@
+{
+  "nodes": [
+    "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant",
+    "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/.gitignore",
+    "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Images",
+    "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Images/README.md",
+    "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Jarvis",
+    "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Jarvis/README.md",
+    "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Jarvis/data.txt",
+    "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Jarvis/jarvis.py",
+    "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Presentation",
+    "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Presentation/README.md",
+    "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/README.md",
+    "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/requirements.txt"
+  ],
+  "node_details": [
+    {
+      "id": "node-dedb5d4ced65",
+      "name": "Jarvis-Desktop-Voice-Assistant",
+      "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant",
+      "kind": "Repository",
+      "line_number": null,
+      "properties": {
+        "name": "Jarvis-Desktop-Voice-Assistant",
+        "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant",
+        "is_dependency": false,
+        "indexed_at": "2026-10-21T08:30:20.794593+00:00",
+        "commit_hash": "e5c8840dd70e68446c974f562f5431cf4fe92cb0"
+      }
+    },
+    {
+      "id": "node-aae166859a90",
+      "name": ".gitignore",
+      "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/.gitignore",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": ".gitignore",
+        "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/.gitignore",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-c88b75ca9785",
+      "name": "Images",
+      "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Images",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "Images",
+        "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Images"
+      }
+    },
+    {
+      "id": "node-45bdca97c829",
+      "name": "Jarvis",
+      "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Jarvis",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "Jarvis",
+        "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Jarvis"
+      }
+    },
+    {
+      "id": "node-dcf971f2eb8e",
+      "name": "Presentation",
+      "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Presentation",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "Presentation",
+        "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Presentation"
+      }
+    },
+    {
+      "id": "node-c247eb6dc557",
+      "name": "README.md",
+      "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/README.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "README.md",
+        "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/README.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-80b86ae594c7",
+      "name": "requirements.txt",
+      "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/requirements.txt",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "requirements.txt",
+        "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/requirements.txt",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-43e464b3feb6",
+      "name": "README.md",
+      "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Images/README.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "README.md",
+        "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Images/README.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-344814ea1423",
+      "name": "README.md",
+      "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Jarvis/README.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "README.md",
+        "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Jarvis/README.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-d40a228e637f",
+      "name": "data.txt",
+      "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Jarvis/data.txt",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "data.txt",
+        "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Jarvis/data.txt",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-364808ca14e2",
+      "name": "jarvis.py",
+      "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Jarvis/jarvis.py",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "jarvis.py",
+        "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Jarvis/jarvis.py",
+        "relative_path": "Jarvis/jarvis.py",
+        "is_dependency": false,
+        "language": "python"
+      }
+    },
+    {
+      "id": "node-9a9e6850a9b3",
+      "name": "README.md",
+      "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Presentation/README.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "README.md",
+        "path": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Presentation/README.md",
+        "is_dependency": false
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-0",
+      "from": "node-dedb5d4ced65",
+      "to": "node-aae166859a90",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-1",
+      "from": "node-dedb5d4ced65",
+      "to": "node-c88b75ca9785",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-2",
+      "from": "node-dedb5d4ced65",
+      "to": "node-45bdca97c829",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-3",
+      "from": "node-dedb5d4ced65",
+      "to": "node-dcf971f2eb8e",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-4",
+      "from": "node-dedb5d4ced65",
+      "to": "node-c247eb6dc557",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-5",
+      "from": "node-dedb5d4ced65",
+      "to": "node-80b86ae594c7",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-6",
+      "from": "node-c88b75ca9785",
+      "to": "node-43e464b3feb6",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-7",
+      "from": "node-45bdca97c829",
+      "to": "node-344814ea1423",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-8",
+      "from": "node-45bdca97c829",
+      "to": "node-d40a228e637f",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-9",
+      "from": "node-45bdca97c829",
+      "to": "node-364808ca14e2",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-10",
+      "from": "node-dcf971f2eb8e",
+      "to": "node-9a9e6850a9b3",
+      "relation": "CONTAINS",
+      "properties": {}
+    }
+  ],
+  "total_edge_count": 11,
+  "total_call_edge_count": 0,
+  "edge_limit": 2000,
+  "truncated": false,
+  "call_graph_truncated": false
+}

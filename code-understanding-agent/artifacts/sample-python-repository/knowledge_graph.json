@@ -1,0 +1,3879 @@
+{
+  "nodes": [
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/README.md",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/requirements.txt",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/__init__.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/__init__.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/__init__.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/__init__.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests",
+    "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+    "TestCase",
+    "calculator",
+    "models.user",
+    "os",
+    "repositories.user_repository",
+    "services.user_service",
+    "src.models.user",
+    "src.repositories.user_repository",
+    "sys",
+    "typing",
+    "unittest",
+    "utils"
+  ],
+  "node_details": [
+    {
+      "id": "node-6dfdd512c7fa",
+      "name": "sample-python-repository",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository",
+      "kind": "Repository",
+      "line_number": null,
+      "properties": {
+        "name": "sample-python-repository",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository",
+        "is_dependency": false,
+        "indexed_at": "2026-10-13T10:25:16.942129+00:00"
+      }
+    },
+    {
+      "id": "node-65aafbbeba68",
+      "name": "README.md",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/README.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "README.md",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/README.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-feb29ea71f2e",
+      "name": "requirements.txt",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/requirements.txt",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "requirements.txt",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/requirements.txt",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-b9ebb5a9636f",
+      "name": "src",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "src",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src"
+      }
+    },
+    {
+      "id": "node-2c4e71c4e35a",
+      "name": "tests",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "tests",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests"
+      }
+    },
+    {
+      "id": "node-14f902344ccf",
+      "name": "__init__.py",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/__init__.py",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "__init__.py",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/__init__.py",
+        "relative_path": "src/__init__.py",
+        "is_dependency": false,
+        "language": "python"
+      }
+    },
+    {
+      "id": "node-c2a279b2ce5d",
+      "name": "calculator.py",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "calculator.py",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+        "relative_path": "src/calculator.py",
+        "is_dependency": false,
+        "language": "python"
+      }
+    },
+    {
+      "id": "node-55d80628e307",
+      "name": "main.py",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "main.py",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+        "relative_path": "src/main.py",
+        "is_dependency": false,
+        "language": "python"
+      }
+    },
+    {
+      "id": "node-54276fd10d61",
+      "name": "models",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "models",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models"
+      }
+    },
+    {
+      "id": "node-04450079afd4",
+      "name": "repositories",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "repositories",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories"
+      }
+    },
+    {
+      "id": "node-137e6bc928ad",
+      "name": "services",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "services",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services"
+      }
+    },
+    {
+      "id": "node-30a34ff9102e",
+      "name": "utils.py",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "utils.py",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+        "relative_path": "src/utils.py",
+        "is_dependency": false,
+        "language": "python"
+      }
+    },
+    {
+      "id": "node-ab3ec9688195",
+      "name": "<module>",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/__init__.py",
+      "kind": "Function",
+      "line_number": 1,
+      "properties": {
+        "uid": "<module>C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/__init__.py10",
+        "name": "<module>",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/__init__.py",
+        "line_number": 1,
+        "occurrence_index": 0,
+        "end_line": 4,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context_type": "module",
+        "is_dependency": false,
+        "decorators": [],
+        "args": []
+      }
+    },
+    {
+      "id": "node-c26ec8f6b097",
+      "name": "Calculator",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "kind": "Class",
+      "line_number": 1,
+      "properties": {
+        "uid": "CalculatorC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py10",
+        "name": "Calculator",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+        "line_number": 1,
+        "occurrence_index": 0,
+        "end_line": 20,
+        "lang": "python",
+        "is_dependency": false,
+        "decorators": []
+      }
+    },
+    {
+      "id": "node-ac9bdb052ad1",
+      "name": "add",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "kind": "Function",
+      "line_number": 4,
+      "properties": {
+        "uid": "addC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py40",
+        "name": "add",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+        "line_number": 4,
+        "occurrence_index": 0,
+        "end_line": 6,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "Calculator",
+        "context_type": "class_definition",
+        "class_context": "Calculator",
+        "class_context_line": 1,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self",
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "node-07fb88064f25",
+      "name": "divide",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "kind": "Function",
+      "line_number": 16,
+      "properties": {
+        "uid": "divideC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py160",
+        "name": "divide",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+        "line_number": 16,
+        "occurrence_index": 0,
+        "end_line": 20,
+        "lang": "python",
+        "cyclomatic_complexity": 2,
+        "context": "Calculator",
+        "context_type": "class_definition",
+        "class_context": "Calculator",
+        "class_context_line": 1,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self",
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "node-50c17619e53c",
+      "name": "multiply",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "kind": "Function",
+      "line_number": 12,
+      "properties": {
+        "uid": "multiplyC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py120",
+        "name": "multiply",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+        "line_number": 12,
+        "occurrence_index": 0,
+        "end_line": 14,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "Calculator",
+        "context_type": "class_definition",
+        "class_context": "Calculator",
+        "class_context_line": 1,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self",
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "node-29da2f4a8954",
+      "name": "subtract",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "kind": "Function",
+      "line_number": 8,
+      "properties": {
+        "uid": "subtractC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py80",
+        "name": "subtract",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+        "line_number": 8,
+        "occurrence_index": 0,
+        "end_line": 10,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "Calculator",
+        "context_type": "class_definition",
+        "class_context": "Calculator",
+        "class_context_line": 1,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self",
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "node-0dfd3d5e5d0a",
+      "name": "a",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "aC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py4",
+        "name": "a",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+        "function_line_number": 4
+      }
+    },
+    {
+      "id": "node-e5b7b0df3d4d",
+      "name": "b",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "bC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py4",
+        "name": "b",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+        "function_line_number": 4
+      }
+    },
+    {
+      "id": "node-db29f341e581",
+      "name": "self",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "selfC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py4",
+        "name": "self",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+        "function_line_number": 4
+      }
+    },
+    {
+      "id": "node-31a75c949243",
+      "name": "<module>",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+      "kind": "Function",
+      "line_number": 1,
+      "properties": {
+        "uid": "<module>C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py10",
+        "name": "<module>",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+        "line_number": 1,
+        "occurrence_index": 0,
+        "end_line": 21,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context_type": "module",
+        "class_context_line": 0,
+        "is_dependency": false,
+        "decorators": [],
+        "args": []
+      }
+    },
+    {
+      "id": "node-9c1c284dcfda",
+      "name": "<module>",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "kind": "Function",
+      "line_number": 1,
+      "properties": {
+        "uid": "<module>C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py10",
+        "name": "<module>",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+        "line_number": 1,
+        "occurrence_index": 0,
+        "end_line": 53,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context_type": "module",
+        "class_context_line": 0,
+        "is_dependency": false,
+        "decorators": [],
+        "args": []
+      }
+    },
+    {
+      "id": "node-7dd5a1db2a2b",
+      "name": "run_demo",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "kind": "Function",
+      "line_number": 13,
+      "properties": {
+        "uid": "run_demoC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py130",
+        "name": "run_demo",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+        "line_number": 13,
+        "occurrence_index": 0,
+        "end_line": 48,
+        "lang": "python",
+        "cyclomatic_complexity": 3,
+        "class_context_line": -1,
+        "is_dependency": false,
+        "decorators": [],
+        "args": []
+      }
+    },
+    {
+      "id": "node-f9025368995f",
+      "name": "calc",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "kind": "Variable",
+      "line_number": 15,
+      "properties": {
+        "uid": "calcC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py150",
+        "name": "calc",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+        "line_number": 15,
+        "occurrence_index": 0,
+        "lang": "python",
+        "context": "run_demo",
+        "is_dependency": false,
+        "value": "Calculator()"
+      }
+    },
+    {
+      "id": "node-8478ef4aa993",
+      "name": "deposit_amount",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "kind": "Variable",
+      "line_number": 39,
+      "properties": {
+        "uid": "deposit_amountC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py390",
+        "name": "deposit_amount",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+        "line_number": 39,
+        "occurrence_index": 0,
+        "lang": "python",
+        "context": "run_demo",
+        "is_dependency": false,
+        "value": "calc.multiply(25.0, 2)"
+      }
+    },
+    {
+      "id": "node-15b238273f4c",
+      "name": "diff_result",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "kind": "Variable",
+      "line_number": 18,
+      "properties": {
+        "uid": "diff_resultC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py180",
+        "name": "diff_result",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+        "line_number": 18,
+        "occurrence_index": 0,
+        "lang": "python",
+        "context": "run_demo",
+        "is_dependency": false,
+        "value": "calc.subtract(val1, val2)"
+      }
+    },
+    {
+      "id": "node-bee7eb2bbcc6",
+      "name": "email",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "kind": "Variable",
+      "line_number": 27,
+      "properties": {
+        "uid": "emailC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py270",
+        "name": "email",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+        "line_number": 27,
+        "occurrence_index": 0,
+        "lang": "python",
+        "context": "run_demo",
+        "is_dependency": false,
+        "value": "\"alice@example.com\""
+      }
+    },
+    {
+      "id": "node-88ee48145a2b",
+      "name": "formatted_bal",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "kind": "Variable",
+      "line_number": 47,
+      "properties": {
+        "uid": "formatted_balC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py470",
+        "name": "formatted_bal",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+        "line_number": 47,
+        "occurrence_index": 0,
+        "lang": "python",
+        "context": "run_demo",
+        "is_dependency": false,
+        "value": "format_currency(u.balance)"
+      }
+    },
+    {
+      "id": "node-2903525930f3",
+      "name": "sum_result",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "kind": "Variable",
+      "line_number": 17,
+      "properties": {
+        "uid": "sum_resultC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py170",
+        "name": "sum_result",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+        "line_number": 17,
+        "occurrence_index": 0,
+        "lang": "python",
+        "context": "run_demo",
+        "is_dependency": false,
+        "value": "calc.add(val1, val2)"
+      }
+    },
+    {
+      "id": "node-a04ee5d3220c",
+      "name": "updated_user1",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "kind": "Variable",
+      "line_number": 41,
+      "properties": {
+        "uid": "updated_user1C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py410",
+        "name": "updated_user1",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+        "line_number": 41,
+        "occurrence_index": 0,
+        "lang": "python",
+        "context": "run_demo",
+        "is_dependency": false,
+        "value": "user_service.deposit_funds(user1.user_id, deposit_amount)"
+      }
+    },
+    {
+      "id": "node-db9801666aeb",
+      "name": "user1",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "kind": "Variable",
+      "line_number": 32,
+      "properties": {
+        "uid": "user1C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py320",
+        "name": "user1",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+        "line_number": 32,
+        "occurrence_index": 0,
+        "lang": "python",
+        "context": "run_demo",
+        "is_dependency": false,
+        "value": "user_service.create_user(name=\"Alice\", email=\"alice@example.com\", initial_balance=100.0)"
+      }
+    },
+    {
+      "id": "node-ca62937f4727",
+      "name": "user2",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "kind": "Variable",
+      "line_number": 33,
+      "properties": {
+        "uid": "user2C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py330",
+        "name": "user2",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+        "line_number": 33,
+        "occurrence_index": 0,
+        "lang": "python",
+        "context": "run_demo",
+        "is_dependency": false,
+        "value": "user_service.create_user(name=\"Bob\", email=\"bob@example.com\", initial_balance=250.0)"
+      }
+    },
+    {
+      "id": "node-cb2fad8847fd",
+      "name": "user_repo",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "kind": "Variable",
+      "line_number": 23,
+      "properties": {
+        "uid": "user_repoC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py230",
+        "name": "user_repo",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+        "line_number": 23,
+        "occurrence_index": 0,
+        "lang": "python",
+        "context": "run_demo",
+        "is_dependency": false,
+        "value": "UserRepository()"
+      }
+    },
+    {
+      "id": "node-57d7a19dcfe6",
+      "name": "user_service",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+      "kind": "Variable",
+      "line_number": 24,
+      "properties": {
+        "uid": "user_serviceC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py240",
+        "name": "user_service",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+        "line_number": 24,
+        "occurrence_index": 0,
+        "lang": "python",
+        "context": "run_demo",
+        "is_dependency": false,
+        "value": "UserService(user_repository=user_repo)"
+      }
+    },
+    {
+      "id": "node-187cf24ff8e8",
+      "name": "calculator",
+      "path": "",
+      "kind": "Module",
+      "line_number": null,
+      "properties": {
+        "name": "calculator",
+        "lang": "python",
+        "full_import_name": "calculator.Calculator"
+      }
+    },
+    {
+      "id": "node-e2be8d634539",
+      "name": "os",
+      "path": "",
+      "kind": "Module",
+      "line_number": null,
+      "properties": {
+        "name": "os",
+        "lang": "python",
+        "full_import_name": "os"
+      }
+    },
+    {
+      "id": "node-ce82797ce391",
+      "name": "repositories.user_repository",
+      "path": "",
+      "kind": "Module",
+      "line_number": null,
+      "properties": {
+        "name": "repositories.user_repository",
+        "lang": "python",
+        "full_import_name": "repositories.user_repository.UserRepository"
+      }
+    },
+    {
+      "id": "node-c512e07d21d5",
+      "name": "services.user_service",
+      "path": "",
+      "kind": "Module",
+      "line_number": null,
+      "properties": {
+        "name": "services.user_service",
+        "lang": "python",
+        "full_import_name": "services.user_service.UserService"
+      }
+    },
+    {
+      "id": "node-188b28b857a1",
+      "name": "sys",
+      "path": "",
+      "kind": "Module",
+      "line_number": null,
+      "properties": {
+        "name": "sys",
+        "lang": "python",
+        "full_import_name": "sys"
+      }
+    },
+    {
+      "id": "node-d014b4ba3f0d",
+      "name": "utils",
+      "path": "",
+      "kind": "Module",
+      "line_number": null,
+      "properties": {
+        "name": "utils",
+        "lang": "python",
+        "full_import_name": "utils.format_currency"
+      }
+    },
+    {
+      "id": "node-d1319bef15ca",
+      "name": "UserRepository",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "kind": "Class",
+      "line_number": 8,
+      "properties": {
+        "uid": "UserRepositoryC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py80",
+        "name": "UserRepository",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+        "line_number": 8,
+        "occurrence_index": 0,
+        "end_line": 32,
+        "lang": "python",
+        "is_dependency": false,
+        "decorators": []
+      }
+    },
+    {
+      "id": "node-76828c732093",
+      "name": "UserService",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "Class",
+      "line_number": 10,
+      "properties": {
+        "uid": "UserServiceC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py100",
+        "name": "UserService",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "line_number": 10,
+        "occurrence_index": 0,
+        "end_line": 38,
+        "lang": "python",
+        "is_dependency": false,
+        "decorators": []
+      }
+    },
+    {
+      "id": "node-a4332b0021a2",
+      "name": "create_user",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "Function",
+      "line_number": 17,
+      "properties": {
+        "uid": "create_userC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py170",
+        "name": "create_user",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "line_number": 17,
+        "occurrence_index": 0,
+        "end_line": 22,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "UserService",
+        "context_type": "class_definition",
+        "class_context": "UserService",
+        "class_context_line": 10,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self",
+          "name",
+          "email",
+          "initial_balance"
+        ]
+      }
+    },
+    {
+      "id": "node-76ecbc5acfee",
+      "name": "deposit_funds",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "Function",
+      "line_number": 28,
+      "properties": {
+        "uid": "deposit_fundsC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py280",
+        "name": "deposit_funds",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "line_number": 28,
+        "occurrence_index": 0,
+        "end_line": 34,
+        "lang": "python",
+        "cyclomatic_complexity": 2,
+        "context": "UserService",
+        "context_type": "class_definition",
+        "class_context": "UserService",
+        "class_context_line": 10,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self",
+          "user_id",
+          "amount"
+        ]
+      }
+    },
+    {
+      "id": "node-c206b436537d",
+      "name": "list_all_users",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "Function",
+      "line_number": 36,
+      "properties": {
+        "uid": "list_all_usersC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py360",
+        "name": "list_all_users",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "line_number": 36,
+        "occurrence_index": 0,
+        "end_line": 38,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "UserService",
+        "context_type": "class_definition",
+        "class_context": "UserService",
+        "class_context_line": 10,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self"
+        ]
+      }
+    },
+    {
+      "id": "node-d377ebe49b43",
+      "name": "format_currency",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+      "kind": "Function",
+      "line_number": 1,
+      "properties": {
+        "uid": "format_currencyC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py10",
+        "name": "format_currency",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+        "line_number": 1,
+        "occurrence_index": 0,
+        "end_line": 3,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "class_context_line": -1,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "amount"
+        ]
+      }
+    },
+    {
+      "id": "node-9d7dc9e28950",
+      "name": "validate_email",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+      "kind": "Function",
+      "line_number": 6,
+      "properties": {
+        "uid": "validate_emailC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py60",
+        "name": "validate_email",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+        "line_number": 6,
+        "occurrence_index": 0,
+        "end_line": 8,
+        "lang": "python",
+        "cyclomatic_complexity": 2,
+        "class_context_line": -1,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "email"
+        ]
+      }
+    },
+    {
+      "id": "node-ea07bdc66940",
+      "name": "__init__.py",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/__init__.py",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "__init__.py",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/__init__.py",
+        "relative_path": "src/models/__init__.py",
+        "is_dependency": false,
+        "language": "python"
+      }
+    },
+    {
+      "id": "node-60b3603a7466",
+      "name": "user.py",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "user.py",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+        "relative_path": "src/models/user.py",
+        "is_dependency": false,
+        "language": "python"
+      }
+    },
+    {
+      "id": "node-1b26e11fafa8",
+      "name": "<module>",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/__init__.py",
+      "kind": "Function",
+      "line_number": 1,
+      "properties": {
+        "uid": "<module>C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/__init__.py10",
+        "name": "<module>",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/__init__.py",
+        "line_number": 1,
+        "occurrence_index": 0,
+        "end_line": 4,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context_type": "module",
+        "is_dependency": false,
+        "decorators": [],
+        "args": []
+      }
+    },
+    {
+      "id": "node-21edd7063aae",
+      "name": "User",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "kind": "Class",
+      "line_number": 1,
+      "properties": {
+        "uid": "UserC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py10",
+        "name": "User",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+        "line_number": 1,
+        "occurrence_index": 0,
+        "end_line": 34,
+        "lang": "python",
+        "is_dependency": false,
+        "decorators": []
+      }
+    },
+    {
+      "id": "node-bfb698780826",
+      "name": "__init__",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "kind": "Function",
+      "line_number": 4,
+      "properties": {
+        "uid": "__init__C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py40",
+        "name": "__init__",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+        "line_number": 4,
+        "occurrence_index": 0,
+        "end_line": 8,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "User",
+        "context_type": "class_definition",
+        "class_context": "User",
+        "class_context_line": 1,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self",
+          "user_id",
+          "name",
+          "email",
+          "balance"
+        ]
+      }
+    },
+    {
+      "id": "node-8a9dbee523bd",
+      "name": "__repr__",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "kind": "Function",
+      "line_number": 33,
+      "properties": {
+        "uid": "__repr__C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py330",
+        "name": "__repr__",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+        "line_number": 33,
+        "occurrence_index": 0,
+        "end_line": 34,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "User",
+        "context_type": "class_definition",
+        "class_context": "User",
+        "class_context_line": 1,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self"
+        ]
+      }
+    },
+    {
+      "id": "node-e662300e463a",
+      "name": "deposit",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "kind": "Function",
+      "line_number": 10,
+      "properties": {
+        "uid": "depositC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py100",
+        "name": "deposit",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+        "line_number": 10,
+        "occurrence_index": 0,
+        "end_line": 14,
+        "lang": "python",
+        "cyclomatic_complexity": 2,
+        "context": "User",
+        "context_type": "class_definition",
+        "class_context": "User",
+        "class_context_line": 1,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self",
+          "amount"
+        ]
+      }
+    },
+    {
+      "id": "node-9dcf2f2dbef5",
+      "name": "to_dict",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "kind": "Function",
+      "line_number": 24,
+      "properties": {
+        "uid": "to_dictC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py240",
+        "name": "to_dict",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+        "line_number": 24,
+        "occurrence_index": 0,
+        "end_line": 31,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "User",
+        "context_type": "class_definition",
+        "class_context": "User",
+        "class_context_line": 1,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self"
+        ]
+      }
+    },
+    {
+      "id": "node-c0987f10a541",
+      "name": "withdraw",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "kind": "Function",
+      "line_number": 16,
+      "properties": {
+        "uid": "withdrawC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py160",
+        "name": "withdraw",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+        "line_number": 16,
+        "occurrence_index": 0,
+        "end_line": 22,
+        "lang": "python",
+        "cyclomatic_complexity": 3,
+        "context": "User",
+        "context_type": "class_definition",
+        "class_context": "User",
+        "class_context_line": 1,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self",
+          "amount"
+        ]
+      }
+    },
+    {
+      "id": "node-08eec1080ded",
+      "name": "balance",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "balanceC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py4",
+        "name": "balance",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+        "function_line_number": 4
+      }
+    },
+    {
+      "id": "node-56fd53b4c0f6",
+      "name": "email",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "emailC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py4",
+        "name": "email",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+        "function_line_number": 4
+      }
+    },
+    {
+      "id": "node-a2d07adf6e9b",
+      "name": "name",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "nameC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py4",
+        "name": "name",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+        "function_line_number": 4
+      }
+    },
+    {
+      "id": "node-1225bf5b44bc",
+      "name": "self",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "selfC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py4",
+        "name": "self",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+        "function_line_number": 4
+      }
+    },
+    {
+      "id": "node-6430ea36012e",
+      "name": "user_id",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "user_idC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py4",
+        "name": "user_id",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+        "function_line_number": 4
+      }
+    },
+    {
+      "id": "node-5c9b9e69ec28",
+      "name": "amount",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "amountC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py10",
+        "name": "amount",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+        "function_line_number": 10
+      }
+    },
+    {
+      "id": "node-c4ff7f22f30a",
+      "name": "<module>",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+      "kind": "Function",
+      "line_number": 1,
+      "properties": {
+        "uid": "<module>C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py10",
+        "name": "<module>",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+        "line_number": 1,
+        "occurrence_index": 0,
+        "end_line": 35,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context_type": "module",
+        "class_context_line": 0,
+        "is_dependency": false,
+        "decorators": [],
+        "args": []
+      }
+    },
+    {
+      "id": "node-e013a9f4e7d5",
+      "name": "__init__.py",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/__init__.py",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "__init__.py",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/__init__.py",
+        "relative_path": "src/repositories/__init__.py",
+        "is_dependency": false,
+        "language": "python"
+      }
+    },
+    {
+      "id": "node-4c7906f12cea",
+      "name": "user_repository.py",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "user_repository.py",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+        "relative_path": "src/repositories/user_repository.py",
+        "is_dependency": false,
+        "language": "python"
+      }
+    },
+    {
+      "id": "node-14531c9472bb",
+      "name": "<module>",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/__init__.py",
+      "kind": "Function",
+      "line_number": 1,
+      "properties": {
+        "uid": "<module>C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/__init__.py10",
+        "name": "<module>",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/__init__.py",
+        "line_number": 1,
+        "occurrence_index": 0,
+        "end_line": 4,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context_type": "module",
+        "is_dependency": false,
+        "decorators": [],
+        "args": []
+      }
+    },
+    {
+      "id": "node-e9c5cf3becc2",
+      "name": "__init__",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "kind": "Function",
+      "line_number": 11,
+      "properties": {
+        "uid": "__init__C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py110",
+        "name": "__init__",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+        "line_number": 11,
+        "occurrence_index": 0,
+        "end_line": 12,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "UserRepository",
+        "context_type": "class_definition",
+        "class_context": "UserRepository",
+        "class_context_line": 8,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self"
+        ]
+      }
+    },
+    {
+      "id": "node-bbae3c195370",
+      "name": "delete",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "kind": "Function",
+      "line_number": 27,
+      "properties": {
+        "uid": "deleteC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py270",
+        "name": "delete",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+        "line_number": 27,
+        "occurrence_index": 0,
+        "end_line": 32,
+        "lang": "python",
+        "cyclomatic_complexity": 2,
+        "context": "UserRepository",
+        "context_type": "class_definition",
+        "class_context": "UserRepository",
+        "class_context_line": 8,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self",
+          "user_id"
+        ]
+      }
+    },
+    {
+      "id": "node-f7a133a61e0f",
+      "name": "find_all",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "kind": "Function",
+      "line_number": 23,
+      "properties": {
+        "uid": "find_allC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py230",
+        "name": "find_all",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+        "line_number": 23,
+        "occurrence_index": 0,
+        "end_line": 25,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "UserRepository",
+        "context_type": "class_definition",
+        "class_context": "UserRepository",
+        "class_context_line": 8,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self"
+        ]
+      }
+    },
+    {
+      "id": "node-fee6da3b87b7",
+      "name": "find_by_id",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "kind": "Function",
+      "line_number": 19,
+      "properties": {
+        "uid": "find_by_idC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py190",
+        "name": "find_by_id",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+        "line_number": 19,
+        "occurrence_index": 0,
+        "end_line": 21,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "UserRepository",
+        "context_type": "class_definition",
+        "class_context": "UserRepository",
+        "class_context_line": 8,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self",
+          "user_id"
+        ]
+      }
+    },
+    {
+      "id": "node-a87a61db963d",
+      "name": "save",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "kind": "Function",
+      "line_number": 14,
+      "properties": {
+        "uid": "saveC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py140",
+        "name": "save",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+        "line_number": 14,
+        "occurrence_index": 0,
+        "end_line": 17,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "UserRepository",
+        "context_type": "class_definition",
+        "class_context": "UserRepository",
+        "class_context_line": 8,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self",
+          "user"
+        ]
+      }
+    },
+    {
+      "id": "node-05cc2587aa68",
+      "name": "self",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "selfC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py11",
+        "name": "self",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+        "function_line_number": 11
+      }
+    },
+    {
+      "id": "node-8cc010edf05d",
+      "name": "user_id",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "user_idC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py27",
+        "name": "user_id",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+        "function_line_number": 27
+      }
+    },
+    {
+      "id": "node-15a71b015cfb",
+      "name": "user",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "userC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py14",
+        "name": "user",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+        "function_line_number": 14
+      }
+    },
+    {
+      "id": "node-9cd374e3a9e1",
+      "name": "<module>",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+      "kind": "Function",
+      "line_number": 1,
+      "properties": {
+        "uid": "<module>C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py10",
+        "name": "<module>",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+        "line_number": 1,
+        "occurrence_index": 0,
+        "end_line": 33,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context_type": "module",
+        "class_context_line": 0,
+        "is_dependency": false,
+        "decorators": [],
+        "args": []
+      }
+    },
+    {
+      "id": "node-5ddcd1d140c1",
+      "name": "models.user",
+      "path": "",
+      "kind": "Module",
+      "line_number": null,
+      "properties": {
+        "name": "models.user",
+        "lang": "python",
+        "full_import_name": "models.user.User"
+      }
+    },
+    {
+      "id": "node-f75171e5e7f7",
+      "name": "src.models.user",
+      "path": "",
+      "kind": "Module",
+      "line_number": null,
+      "properties": {
+        "name": "src.models.user",
+        "lang": "python",
+        "full_import_name": "src.models.user.User"
+      }
+    },
+    {
+      "id": "node-eb11aaa73220",
+      "name": "typing",
+      "path": "",
+      "kind": "Module",
+      "line_number": null,
+      "properties": {
+        "name": "typing",
+        "lang": "python",
+        "full_import_name": "typing.Dict"
+      }
+    },
+    {
+      "id": "node-bef23191e2af",
+      "name": "__init__.py",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/__init__.py",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "__init__.py",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/__init__.py",
+        "relative_path": "src/services/__init__.py",
+        "is_dependency": false,
+        "language": "python"
+      }
+    },
+    {
+      "id": "node-059f2b78afa3",
+      "name": "user_service.py",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "user_service.py",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "relative_path": "src/services/user_service.py",
+        "is_dependency": false,
+        "language": "python"
+      }
+    },
+    {
+      "id": "node-75fc1a631957",
+      "name": "<module>",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/__init__.py",
+      "kind": "Function",
+      "line_number": 1,
+      "properties": {
+        "uid": "<module>C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/__init__.py10",
+        "name": "<module>",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/__init__.py",
+        "line_number": 1,
+        "occurrence_index": 0,
+        "end_line": 4,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context_type": "module",
+        "is_dependency": false,
+        "decorators": [],
+        "args": []
+      }
+    },
+    {
+      "id": "node-4a5634d885aa",
+      "name": "__init__",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "Function",
+      "line_number": 13,
+      "properties": {
+        "uid": "__init__C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py130",
+        "name": "__init__",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "line_number": 13,
+        "occurrence_index": 0,
+        "end_line": 15,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "UserService",
+        "context_type": "class_definition",
+        "class_context": "UserService",
+        "class_context_line": 10,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self",
+          "user_repository"
+        ]
+      }
+    },
+    {
+      "id": "node-808dd65c4823",
+      "name": "get_user_by_id",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "Function",
+      "line_number": 24,
+      "properties": {
+        "uid": "get_user_by_idC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py240",
+        "name": "get_user_by_id",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "line_number": 24,
+        "occurrence_index": 0,
+        "end_line": 26,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "UserService",
+        "context_type": "class_definition",
+        "class_context": "UserService",
+        "class_context_line": 10,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self",
+          "user_id"
+        ]
+      }
+    },
+    {
+      "id": "node-4e70da845a6a",
+      "name": "self",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "selfC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py13",
+        "name": "self",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "function_line_number": 13
+      }
+    },
+    {
+      "id": "node-b8a938497d52",
+      "name": "user_repository",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "user_repositoryC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py13",
+        "name": "user_repository",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "function_line_number": 13
+      }
+    },
+    {
+      "id": "node-3ecbbd65a4a3",
+      "name": "email",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "emailC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py17",
+        "name": "email",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "function_line_number": 17
+      }
+    },
+    {
+      "id": "node-14ee2de3f0b2",
+      "name": "initial_balance",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "initial_balanceC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py17",
+        "name": "initial_balance",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "function_line_number": 17
+      }
+    },
+    {
+      "id": "node-8d037c4ca74a",
+      "name": "name",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "nameC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py17",
+        "name": "name",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "function_line_number": 17
+      }
+    },
+    {
+      "id": "node-3e3c98bc40da",
+      "name": "amount",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "amountC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py28",
+        "name": "amount",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "function_line_number": 28
+      }
+    },
+    {
+      "id": "node-9e303f228d63",
+      "name": "user_id",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "user_idC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py28",
+        "name": "user_id",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "function_line_number": 28
+      }
+    },
+    {
+      "id": "node-c708ce3ab89d",
+      "name": "<module>",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "Function",
+      "line_number": 1,
+      "properties": {
+        "uid": "<module>C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py10",
+        "name": "<module>",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "line_number": 1,
+        "occurrence_index": 0,
+        "end_line": 39,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context_type": "module",
+        "class_context_line": 0,
+        "is_dependency": false,
+        "decorators": [],
+        "args": []
+      }
+    },
+    {
+      "id": "node-273aae46cee1",
+      "name": "user",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "Variable",
+      "line_number": 30,
+      "properties": {
+        "uid": "userC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py300",
+        "name": "user",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "line_number": 30,
+        "occurrence_index": 0,
+        "lang": "python",
+        "context": "deposit_funds",
+        "is_dependency": false,
+        "value": "self.get_user_by_id(user_id)"
+      }
+    },
+    {
+      "id": "node-a197da79605e",
+      "name": "user",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "Variable",
+      "line_number": 21,
+      "properties": {
+        "uid": "userC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py210",
+        "name": "user",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "line_number": 21,
+        "occurrence_index": 0,
+        "lang": "python",
+        "context": "create_user",
+        "is_dependency": false,
+        "value": "User(user_id=user_id, name=name, email=email, balance=initial_balance)"
+      }
+    },
+    {
+      "id": "node-1a20c920135a",
+      "name": "user_id",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+      "kind": "Variable",
+      "line_number": 19,
+      "properties": {
+        "uid": "user_idC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py190",
+        "name": "user_id",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "line_number": 19,
+        "occurrence_index": 0,
+        "lang": "python",
+        "context": "create_user",
+        "is_dependency": false,
+        "value": "self._next_id"
+      }
+    },
+    {
+      "id": "node-74a349dc247a",
+      "name": "src.repositories.user_repository",
+      "path": "",
+      "kind": "Module",
+      "line_number": null,
+      "properties": {
+        "name": "src.repositories.user_repository",
+        "lang": "python",
+        "full_import_name": "src.repositories.user_repository.UserRepository"
+      }
+    },
+    {
+      "id": "node-85c52757308b",
+      "name": "amount",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "amountC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py1",
+        "name": "amount",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+        "function_line_number": 1
+      }
+    },
+    {
+      "id": "node-e2d3139ab28b",
+      "name": "<module>",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+      "kind": "Function",
+      "line_number": 1,
+      "properties": {
+        "uid": "<module>C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py10",
+        "name": "<module>",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+        "line_number": 1,
+        "occurrence_index": 0,
+        "end_line": 9,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context_type": "module",
+        "class_context_line": 0,
+        "is_dependency": false,
+        "decorators": [],
+        "args": []
+      }
+    },
+    {
+      "id": "node-5d199573bb46",
+      "name": "email",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "emailC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py6",
+        "name": "email",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+        "function_line_number": 6
+      }
+    },
+    {
+      "id": "node-1d545b312e80",
+      "name": "test_calculator.py",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "test_calculator.py",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+        "relative_path": "tests/test_calculator.py",
+        "is_dependency": false,
+        "language": "python"
+      }
+    },
+    {
+      "id": "node-4b1da559da01",
+      "name": "TestCalculator",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "kind": "Class",
+      "line_number": 11,
+      "properties": {
+        "uid": "TestCalculatorC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py110",
+        "name": "TestCalculator",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+        "line_number": 11,
+        "occurrence_index": 0,
+        "end_line": 32,
+        "lang": "python",
+        "is_dependency": false,
+        "decorators": []
+      }
+    },
+    {
+      "id": "node-c5b051657025",
+      "name": "setUp",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "kind": "Function",
+      "line_number": 14,
+      "properties": {
+        "uid": "setUpC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py140",
+        "name": "setUp",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+        "line_number": 14,
+        "occurrence_index": 0,
+        "end_line": 15,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "TestCalculator",
+        "context_type": "class_definition",
+        "class_context": "TestCalculator",
+        "class_context_line": 11,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self"
+        ]
+      }
+    },
+    {
+      "id": "node-22a98ce9327f",
+      "name": "test_add",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "kind": "Function",
+      "line_number": 17,
+      "properties": {
+        "uid": "test_addC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py170",
+        "name": "test_add",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+        "line_number": 17,
+        "occurrence_index": 0,
+        "end_line": 19,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "TestCalculator",
+        "context_type": "class_definition",
+        "class_context": "TestCalculator",
+        "class_context_line": 11,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self"
+        ]
+      }
+    },
+    {
+      "id": "node-f72c705f4739",
+      "name": "test_divide",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "kind": "Function",
+      "line_number": 27,
+      "properties": {
+        "uid": "test_divideC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py270",
+        "name": "test_divide",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+        "line_number": 27,
+        "occurrence_index": 0,
+        "end_line": 28,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "TestCalculator",
+        "context_type": "class_definition",
+        "class_context": "TestCalculator",
+        "class_context_line": 11,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self"
+        ]
+      }
+    },
+    {
+      "id": "node-f064b64c9c81",
+      "name": "test_divide_by_zero",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "kind": "Function",
+      "line_number": 30,
+      "properties": {
+        "uid": "test_divide_by_zeroC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py300",
+        "name": "test_divide_by_zero",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+        "line_number": 30,
+        "occurrence_index": 0,
+        "end_line": 32,
+        "lang": "python",
+        "cyclomatic_complexity": 2,
+        "context": "TestCalculator",
+        "context_type": "class_definition",
+        "class_context": "TestCalculator",
+        "class_context_line": 11,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self"
+        ]
+      }
+    },
+    {
+      "id": "node-3508fc27de44",
+      "name": "test_multiply",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "kind": "Function",
+      "line_number": 24,
+      "properties": {
+        "uid": "test_multiplyC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py240",
+        "name": "test_multiply",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+        "line_number": 24,
+        "occurrence_index": 0,
+        "end_line": 25,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "TestCalculator",
+        "context_type": "class_definition",
+        "class_context": "TestCalculator",
+        "class_context_line": 11,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self"
+        ]
+      }
+    },
+    {
+      "id": "node-b35cd657088b",
+      "name": "test_subtract",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "kind": "Function",
+      "line_number": 21,
+      "properties": {
+        "uid": "test_subtractC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py210",
+        "name": "test_subtract",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+        "line_number": 21,
+        "occurrence_index": 0,
+        "end_line": 22,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context": "TestCalculator",
+        "context_type": "class_definition",
+        "class_context": "TestCalculator",
+        "class_context_line": 11,
+        "is_dependency": false,
+        "decorators": [],
+        "args": [
+          "self"
+        ]
+      }
+    },
+    {
+      "id": "node-3a0d1351e5bc",
+      "name": "TestCase",
+      "path": "",
+      "kind": "ExternalClass",
+      "line_number": null,
+      "properties": {
+        "name": "TestCase"
+      }
+    },
+    {
+      "id": "node-145c109f5889",
+      "name": "self",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "selfC:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py14",
+        "name": "self",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+        "function_line_number": 14
+      }
+    },
+    {
+      "id": "node-bc78e0df81cd",
+      "name": "<module>",
+      "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+      "kind": "Function",
+      "line_number": 1,
+      "properties": {
+        "uid": "<module>C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py10",
+        "name": "<module>",
+        "path": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+        "line_number": 1,
+        "occurrence_index": 0,
+        "end_line": 37,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context_type": "module",
+        "class_context_line": 0,
+        "is_dependency": false,
+        "decorators": [],
+        "args": []
+      }
+    },
+    {
+      "id": "node-34a33a11c581",
+      "name": "unittest",
+      "path": "",
+      "kind": "Module",
+      "line_number": null,
+      "properties": {
+        "name": "unittest",
+        "lang": "python",
+        "full_import_name": "unittest"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-0",
+      "from": "node-6dfdd512c7fa",
+      "to": "node-65aafbbeba68",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-1",
+      "from": "node-6dfdd512c7fa",
+      "to": "node-feb29ea71f2e",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-2",
+      "from": "node-6dfdd512c7fa",
+      "to": "node-b9ebb5a9636f",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-3",
+      "from": "node-6dfdd512c7fa",
+      "to": "node-2c4e71c4e35a",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-4",
+      "from": "node-b9ebb5a9636f",
+      "to": "node-14f902344ccf",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-5",
+      "from": "node-b9ebb5a9636f",
+      "to": "node-c2a279b2ce5d",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-6",
+      "from": "node-b9ebb5a9636f",
+      "to": "node-55d80628e307",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-7",
+      "from": "node-b9ebb5a9636f",
+      "to": "node-54276fd10d61",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-8",
+      "from": "node-b9ebb5a9636f",
+      "to": "node-04450079afd4",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-9",
+      "from": "node-b9ebb5a9636f",
+      "to": "node-137e6bc928ad",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-10",
+      "from": "node-b9ebb5a9636f",
+      "to": "node-30a34ff9102e",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-11",
+      "from": "node-14f902344ccf",
+      "to": "node-ab3ec9688195",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-12",
+      "from": "node-c26ec8f6b097",
+      "to": "node-ac9bdb052ad1",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-13",
+      "from": "node-c26ec8f6b097",
+      "to": "node-07fb88064f25",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-14",
+      "from": "node-c26ec8f6b097",
+      "to": "node-50c17619e53c",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-15",
+      "from": "node-c26ec8f6b097",
+      "to": "node-29da2f4a8954",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-16",
+      "from": "node-ac9bdb052ad1",
+      "to": "node-0dfd3d5e5d0a",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-17",
+      "from": "node-ac9bdb052ad1",
+      "to": "node-e5b7b0df3d4d",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-18",
+      "from": "node-ac9bdb052ad1",
+      "to": "node-db29f341e581",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-19",
+      "from": "node-c2a279b2ce5d",
+      "to": "node-31a75c949243",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-20",
+      "from": "node-c2a279b2ce5d",
+      "to": "node-c26ec8f6b097",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-21",
+      "from": "node-c2a279b2ce5d",
+      "to": "node-ac9bdb052ad1",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-22",
+      "from": "node-c2a279b2ce5d",
+      "to": "node-07fb88064f25",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-23",
+      "from": "node-c2a279b2ce5d",
+      "to": "node-50c17619e53c",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-24",
+      "from": "node-c2a279b2ce5d",
+      "to": "node-29da2f4a8954",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-25",
+      "from": "node-07fb88064f25",
+      "to": "node-0dfd3d5e5d0a",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-26",
+      "from": "node-07fb88064f25",
+      "to": "node-e5b7b0df3d4d",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-27",
+      "from": "node-07fb88064f25",
+      "to": "node-db29f341e581",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-28",
+      "from": "node-50c17619e53c",
+      "to": "node-0dfd3d5e5d0a",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-29",
+      "from": "node-50c17619e53c",
+      "to": "node-e5b7b0df3d4d",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-30",
+      "from": "node-50c17619e53c",
+      "to": "node-db29f341e581",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-31",
+      "from": "node-29da2f4a8954",
+      "to": "node-0dfd3d5e5d0a",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-32",
+      "from": "node-29da2f4a8954",
+      "to": "node-e5b7b0df3d4d",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-33",
+      "from": "node-29da2f4a8954",
+      "to": "node-db29f341e581",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-34",
+      "from": "node-9c1c284dcfda",
+      "to": "node-7dd5a1db2a2b",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.95,
+        "resolution_tier": 2,
+        "full_call_name": "run_demo",
+        "args_key": "[]",
+        "args": [],
+        "line_number": 52
+      }
+    },
+    {
+      "id": "edge-35",
+      "from": "node-55d80628e307",
+      "to": "node-9c1c284dcfda",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-36",
+      "from": "node-55d80628e307",
+      "to": "node-f9025368995f",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-37",
+      "from": "node-55d80628e307",
+      "to": "node-8478ef4aa993",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-38",
+      "from": "node-55d80628e307",
+      "to": "node-15b238273f4c",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-39",
+      "from": "node-55d80628e307",
+      "to": "node-bee7eb2bbcc6",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-40",
+      "from": "node-55d80628e307",
+      "to": "node-88ee48145a2b",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-41",
+      "from": "node-55d80628e307",
+      "to": "node-7dd5a1db2a2b",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-42",
+      "from": "node-55d80628e307",
+      "to": "node-2903525930f3",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-43",
+      "from": "node-55d80628e307",
+      "to": "node-a04ee5d3220c",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-44",
+      "from": "node-55d80628e307",
+      "to": "node-db9801666aeb",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-45",
+      "from": "node-55d80628e307",
+      "to": "node-ca62937f4727",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-46",
+      "from": "node-55d80628e307",
+      "to": "node-cb2fad8847fd",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-47",
+      "from": "node-55d80628e307",
+      "to": "node-57d7a19dcfe6",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-48",
+      "from": "node-55d80628e307",
+      "to": "node-187cf24ff8e8",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 7,
+        "alias": "",
+        "full_import_name": "calculator.Calculator",
+        "imported_name": "Calculator",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-49",
+      "from": "node-55d80628e307",
+      "to": "node-e2be8d634539",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 1,
+        "alias": "",
+        "full_import_name": "os",
+        "imported_name": "os",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-50",
+      "from": "node-55d80628e307",
+      "to": "node-ce82797ce391",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 9,
+        "alias": "",
+        "full_import_name": "repositories.user_repository.UserRepository",
+        "imported_name": "UserRepository",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-51",
+      "from": "node-55d80628e307",
+      "to": "node-c512e07d21d5",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 10,
+        "alias": "",
+        "full_import_name": "services.user_service.UserService",
+        "imported_name": "UserService",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-52",
+      "from": "node-55d80628e307",
+      "to": "node-188b28b857a1",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 2,
+        "alias": "",
+        "full_import_name": "sys",
+        "imported_name": "sys",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-53",
+      "from": "node-55d80628e307",
+      "to": "node-d014b4ba3f0d",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 8,
+        "alias": "",
+        "full_import_name": "utils.format_currency",
+        "imported_name": "format_currency",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-54",
+      "from": "node-55d80628e307",
+      "to": "node-d014b4ba3f0d",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 8,
+        "alias": "",
+        "full_import_name": "utils.validate_email",
+        "imported_name": "validate_email",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-55",
+      "from": "node-7dd5a1db2a2b",
+      "to": "node-c26ec8f6b097",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.85,
+        "resolution_tier": 6,
+        "full_call_name": "Calculator",
+        "args_key": "[]",
+        "args": [],
+        "line_number": 15
+      }
+    },
+    {
+      "id": "edge-56",
+      "from": "node-7dd5a1db2a2b",
+      "to": "node-ac9bdb052ad1",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "INFERRED",
+        "confidence": 0.7,
+        "resolution_tier": 7,
+        "full_call_name": "calc.add",
+        "args_key": "[\"val1\", \"val2\"]",
+        "args": [
+          "val1",
+          "val2"
+        ],
+        "line_number": 17
+      }
+    },
+    {
+      "id": "edge-57",
+      "from": "node-7dd5a1db2a2b",
+      "to": "node-50c17619e53c",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "INFERRED",
+        "confidence": 0.7,
+        "resolution_tier": 7,
+        "full_call_name": "calc.multiply",
+        "args_key": "[\"25.0\", \"2\"]",
+        "args": [
+          "25.0",
+          "2"
+        ],
+        "line_number": 39
+      }
+    },
+    {
+      "id": "edge-58",
+      "from": "node-7dd5a1db2a2b",
+      "to": "node-29da2f4a8954",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "INFERRED",
+        "confidence": 0.7,
+        "resolution_tier": 7,
+        "full_call_name": "calc.subtract",
+        "args_key": "[\"val1\", \"val2\"]",
+        "args": [
+          "val1",
+          "val2"
+        ],
+        "line_number": 18
+      }
+    },
+    {
+      "id": "edge-59",
+      "from": "node-7dd5a1db2a2b",
+      "to": "node-d1319bef15ca",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.85,
+        "resolution_tier": 6,
+        "full_call_name": "UserRepository",
+        "args_key": "[]",
+        "args": [],
+        "line_number": 23
+      }
+    },
+    {
+      "id": "edge-60",
+      "from": "node-7dd5a1db2a2b",
+      "to": "node-76828c732093",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.85,
+        "resolution_tier": 6,
+        "full_call_name": "UserService",
+        "args_key": "[\"user_repository=user_repo\"]",
+        "args": [
+          "user_repository=user_repo"
+        ],
+        "line_number": 24
+      }
+    },
+    {
+      "id": "edge-61",
+      "from": "node-7dd5a1db2a2b",
+      "to": "node-a4332b0021a2",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "INFERRED",
+        "confidence": 0.7,
+        "resolution_tier": 7,
+        "full_call_name": "user_service.create_user",
+        "args_key": "[\"name=\\\"Alice\\\"\", \"email=\\\"alice@example.com\\\"\", \"initial_balance=100.0\"]",
+        "args": [
+          "name=\"Alice\"",
+          "email=\"alice@example.com\"",
+          "initial_balance=100.0"
+        ],
+        "line_number": 32
+      }
+    },
+    {
+      "id": "edge-62",
+      "from": "node-7dd5a1db2a2b",
+      "to": "node-a4332b0021a2",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "INFERRED",
+        "confidence": 0.7,
+        "resolution_tier": 7,
+        "full_call_name": "user_service.create_user",
+        "args_key": "[\"name=\\\"Bob\\\"\", \"email=\\\"bob@example.com\\\"\", \"initial_balance=250.0\"]",
+        "args": [
+          "name=\"Bob\"",
+          "email=\"bob@example.com\"",
+          "initial_balance=250.0"
+        ],
+        "line_number": 33
+      }
+    },
+    {
+      "id": "edge-63",
+      "from": "node-7dd5a1db2a2b",
+      "to": "node-76ecbc5acfee",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "INFERRED",
+        "confidence": 0.7,
+        "resolution_tier": 7,
+        "full_call_name": "user_service.deposit_funds",
+        "args_key": "[\"user1.user_id\", \"deposit_amount\"]",
+        "args": [
+          "user1.user_id",
+          "deposit_amount"
+        ],
+        "line_number": 41
+      }
+    },
+    {
+      "id": "edge-64",
+      "from": "node-7dd5a1db2a2b",
+      "to": "node-c206b436537d",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "INFERRED",
+        "confidence": 0.7,
+        "resolution_tier": 7,
+        "full_call_name": "user_service.list_all_users",
+        "args_key": "[]",
+        "args": [],
+        "line_number": 46
+      }
+    },
+    {
+      "id": "edge-65",
+      "from": "node-7dd5a1db2a2b",
+      "to": "node-d377ebe49b43",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.85,
+        "resolution_tier": 6,
+        "full_call_name": "format_currency",
+        "args_key": "[\"deposit_amount\"]",
+        "args": [
+          "deposit_amount"
+        ],
+        "line_number": 40
+      }
+    },
+    {
+      "id": "edge-66",
+      "from": "node-7dd5a1db2a2b",
+      "to": "node-d377ebe49b43",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.85,
+        "resolution_tier": 6,
+        "full_call_name": "format_currency",
+        "args_key": "[\"u.balance\"]",
+        "args": [
+          "u.balance"
+        ],
+        "line_number": 47
+      }
+    },
+    {
+      "id": "edge-67",
+      "from": "node-7dd5a1db2a2b",
+      "to": "node-9d7dc9e28950",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.85,
+        "resolution_tier": 6,
+        "full_call_name": "validate_email",
+        "args_key": "[\"email\"]",
+        "args": [
+          "email"
+        ],
+        "line_number": 28
+      }
+    },
+    {
+      "id": "edge-68",
+      "from": "node-54276fd10d61",
+      "to": "node-ea07bdc66940",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-69",
+      "from": "node-54276fd10d61",
+      "to": "node-60b3603a7466",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-70",
+      "from": "node-ea07bdc66940",
+      "to": "node-1b26e11fafa8",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-71",
+      "from": "node-21edd7063aae",
+      "to": "node-bfb698780826",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-72",
+      "from": "node-21edd7063aae",
+      "to": "node-8a9dbee523bd",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-73",
+      "from": "node-21edd7063aae",
+      "to": "node-e662300e463a",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-74",
+      "from": "node-21edd7063aae",
+      "to": "node-9dcf2f2dbef5",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-75",
+      "from": "node-21edd7063aae",
+      "to": "node-c0987f10a541",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-76",
+      "from": "node-bfb698780826",
+      "to": "node-08eec1080ded",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-77",
+      "from": "node-bfb698780826",
+      "to": "node-56fd53b4c0f6",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-78",
+      "from": "node-bfb698780826",
+      "to": "node-a2d07adf6e9b",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-79",
+      "from": "node-bfb698780826",
+      "to": "node-1225bf5b44bc",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-80",
+      "from": "node-bfb698780826",
+      "to": "node-6430ea36012e",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-81",
+      "from": "node-8a9dbee523bd",
+      "to": "node-1225bf5b44bc",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-82",
+      "from": "node-e662300e463a",
+      "to": "node-5c9b9e69ec28",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-83",
+      "from": "node-e662300e463a",
+      "to": "node-1225bf5b44bc",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-84",
+      "from": "node-9dcf2f2dbef5",
+      "to": "node-1225bf5b44bc",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-85",
+      "from": "node-60b3603a7466",
+      "to": "node-c4ff7f22f30a",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-86",
+      "from": "node-60b3603a7466",
+      "to": "node-21edd7063aae",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-87",
+      "from": "node-60b3603a7466",
+      "to": "node-bfb698780826",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-88",
+      "from": "node-60b3603a7466",
+      "to": "node-8a9dbee523bd",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-89",
+      "from": "node-60b3603a7466",
+      "to": "node-e662300e463a",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-90",
+      "from": "node-60b3603a7466",
+      "to": "node-9dcf2f2dbef5",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-91",
+      "from": "node-60b3603a7466",
+      "to": "node-c0987f10a541",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-92",
+      "from": "node-c0987f10a541",
+      "to": "node-5c9b9e69ec28",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-93",
+      "from": "node-c0987f10a541",
+      "to": "node-1225bf5b44bc",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-94",
+      "from": "node-04450079afd4",
+      "to": "node-e013a9f4e7d5",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-95",
+      "from": "node-04450079afd4",
+      "to": "node-4c7906f12cea",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-96",
+      "from": "node-e013a9f4e7d5",
+      "to": "node-14531c9472bb",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-97",
+      "from": "node-d1319bef15ca",
+      "to": "node-e9c5cf3becc2",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-98",
+      "from": "node-d1319bef15ca",
+      "to": "node-bbae3c195370",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-99",
+      "from": "node-d1319bef15ca",
+      "to": "node-f7a133a61e0f",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-100",
+      "from": "node-d1319bef15ca",
+      "to": "node-fee6da3b87b7",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-101",
+      "from": "node-d1319bef15ca",
+      "to": "node-a87a61db963d",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-102",
+      "from": "node-e9c5cf3becc2",
+      "to": "node-05cc2587aa68",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-103",
+      "from": "node-bbae3c195370",
+      "to": "node-05cc2587aa68",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-104",
+      "from": "node-bbae3c195370",
+      "to": "node-8cc010edf05d",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-105",
+      "from": "node-f7a133a61e0f",
+      "to": "node-05cc2587aa68",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-106",
+      "from": "node-fee6da3b87b7",
+      "to": "node-05cc2587aa68",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-107",
+      "from": "node-fee6da3b87b7",
+      "to": "node-8cc010edf05d",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-108",
+      "from": "node-a87a61db963d",
+      "to": "node-05cc2587aa68",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-109",
+      "from": "node-a87a61db963d",
+      "to": "node-15a71b015cfb",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-110",
+      "from": "node-4c7906f12cea",
+      "to": "node-9cd374e3a9e1",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-111",
+      "from": "node-4c7906f12cea",
+      "to": "node-d1319bef15ca",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-112",
+      "from": "node-4c7906f12cea",
+      "to": "node-e9c5cf3becc2",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-113",
+      "from": "node-4c7906f12cea",
+      "to": "node-bbae3c195370",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-114",
+      "from": "node-4c7906f12cea",
+      "to": "node-f7a133a61e0f",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-115",
+      "from": "node-4c7906f12cea",
+      "to": "node-fee6da3b87b7",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-116",
+      "from": "node-4c7906f12cea",
+      "to": "node-a87a61db963d",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-117",
+      "from": "node-4c7906f12cea",
+      "to": "node-5ddcd1d140c1",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 3,
+        "alias": "",
+        "full_import_name": "models.user.User",
+        "imported_name": "User",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-118",
+      "from": "node-4c7906f12cea",
+      "to": "node-f75171e5e7f7",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 5,
+        "alias": "",
+        "full_import_name": "src.models.user.User",
+        "imported_name": "User",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-119",
+      "from": "node-4c7906f12cea",
+      "to": "node-eb11aaa73220",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 1,
+        "alias": "",
+        "full_import_name": "typing.Dict",
+        "imported_name": "Dict",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-120",
+      "from": "node-4c7906f12cea",
+      "to": "node-eb11aaa73220",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 1,
+        "alias": "",
+        "full_import_name": "typing.Optional",
+        "imported_name": "Optional",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-121",
+      "from": "node-4c7906f12cea",
+      "to": "node-eb11aaa73220",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 1,
+        "alias": "",
+        "full_import_name": "typing.List",
+        "imported_name": "List",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-122",
+      "from": "node-137e6bc928ad",
+      "to": "node-bef23191e2af",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-123",
+      "from": "node-137e6bc928ad",
+      "to": "node-059f2b78afa3",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-124",
+      "from": "node-bef23191e2af",
+      "to": "node-75fc1a631957",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-125",
+      "from": "node-76828c732093",
+      "to": "node-4a5634d885aa",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-126",
+      "from": "node-76828c732093",
+      "to": "node-a4332b0021a2",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-127",
+      "from": "node-76828c732093",
+      "to": "node-76ecbc5acfee",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-128",
+      "from": "node-76828c732093",
+      "to": "node-808dd65c4823",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-129",
+      "from": "node-76828c732093",
+      "to": "node-c206b436537d",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-130",
+      "from": "node-4a5634d885aa",
+      "to": "node-4e70da845a6a",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-131",
+      "from": "node-4a5634d885aa",
+      "to": "node-b8a938497d52",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-132",
+      "from": "node-a4332b0021a2",
+      "to": "node-21edd7063aae",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.85,
+        "resolution_tier": 6,
+        "full_call_name": "User",
+        "args_key": "[\"user_id=user_id\", \"name=name\", \"email=email\", \"balance=initial_balance\"]",
+        "args": [
+          "user_id=user_id",
+          "name=name",
+          "email=email",
+          "balance=initial_balance"
+        ],
+        "line_number": 21
+      }
+    },
+    {
+      "id": "edge-133",
+      "from": "node-a4332b0021a2",
+      "to": "node-a87a61db963d",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.9,
+        "resolution_tier": 5,
+        "full_call_name": "self.user_repository.save",
+        "args_key": "[\"user\"]",
+        "args": [
+          "user"
+        ],
+        "line_number": 22
+      }
+    },
+    {
+      "id": "edge-134",
+      "from": "node-a4332b0021a2",
+      "to": "node-3ecbbd65a4a3",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-135",
+      "from": "node-a4332b0021a2",
+      "to": "node-14ee2de3f0b2",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-136",
+      "from": "node-a4332b0021a2",
+      "to": "node-8d037c4ca74a",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-137",
+      "from": "node-a4332b0021a2",
+      "to": "node-4e70da845a6a",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-138",
+      "from": "node-76ecbc5acfee",
+      "to": "node-e662300e463a",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "INFERRED",
+        "confidence": 0.7,
+        "resolution_tier": 7,
+        "full_call_name": "user.deposit",
+        "args_key": "[\"amount\"]",
+        "args": [
+          "amount"
+        ],
+        "line_number": 33
+      }
+    },
+    {
+      "id": "edge-139",
+      "from": "node-76ecbc5acfee",
+      "to": "node-a87a61db963d",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.9,
+        "resolution_tier": 5,
+        "full_call_name": "self.user_repository.save",
+        "args_key": "[\"user\"]",
+        "args": [
+          "user"
+        ],
+        "line_number": 34
+      }
+    },
+    {
+      "id": "edge-140",
+      "from": "node-76ecbc5acfee",
+      "to": "node-808dd65c4823",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 1.0,
+        "resolution_tier": 1,
+        "full_call_name": "self.get_user_by_id",
+        "args_key": "[\"user_id\"]",
+        "args": [
+          "user_id"
+        ],
+        "line_number": 30
+      }
+    },
+    {
+      "id": "edge-141",
+      "from": "node-76ecbc5acfee",
+      "to": "node-3e3c98bc40da",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-142",
+      "from": "node-76ecbc5acfee",
+      "to": "node-4e70da845a6a",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-143",
+      "from": "node-76ecbc5acfee",
+      "to": "node-9e303f228d63",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-144",
+      "from": "node-808dd65c4823",
+      "to": "node-fee6da3b87b7",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.9,
+        "resolution_tier": 5,
+        "full_call_name": "self.user_repository.find_by_id",
+        "args_key": "[\"user_id\"]",
+        "args": [
+          "user_id"
+        ],
+        "line_number": 26
+      }
+    },
+    {
+      "id": "edge-145",
+      "from": "node-808dd65c4823",
+      "to": "node-4e70da845a6a",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-146",
+      "from": "node-808dd65c4823",
+      "to": "node-9e303f228d63",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-147",
+      "from": "node-c206b436537d",
+      "to": "node-f7a133a61e0f",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.9,
+        "resolution_tier": 5,
+        "full_call_name": "self.user_repository.find_all",
+        "args_key": "[]",
+        "args": [],
+        "line_number": 38
+      }
+    },
+    {
+      "id": "edge-148",
+      "from": "node-c206b436537d",
+      "to": "node-4e70da845a6a",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-149",
+      "from": "node-059f2b78afa3",
+      "to": "node-c708ce3ab89d",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-150",
+      "from": "node-059f2b78afa3",
+      "to": "node-76828c732093",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-151",
+      "from": "node-059f2b78afa3",
+      "to": "node-4a5634d885aa",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-152",
+      "from": "node-059f2b78afa3",
+      "to": "node-a4332b0021a2",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-153",
+      "from": "node-059f2b78afa3",
+      "to": "node-76ecbc5acfee",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-154",
+      "from": "node-059f2b78afa3",
+      "to": "node-808dd65c4823",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-155",
+      "from": "node-059f2b78afa3",
+      "to": "node-c206b436537d",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-156",
+      "from": "node-059f2b78afa3",
+      "to": "node-273aae46cee1",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-157",
+      "from": "node-059f2b78afa3",
+      "to": "node-a197da79605e",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-158",
+      "from": "node-059f2b78afa3",
+      "to": "node-1a20c920135a",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-159",
+      "from": "node-059f2b78afa3",
+      "to": "node-5ddcd1d140c1",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 3,
+        "alias": "",
+        "full_import_name": "models.user.User",
+        "imported_name": "User",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-160",
+      "from": "node-059f2b78afa3",
+      "to": "node-ce82797ce391",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 4,
+        "alias": "",
+        "full_import_name": "repositories.user_repository.UserRepository",
+        "imported_name": "UserRepository",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-161",
+      "from": "node-059f2b78afa3",
+      "to": "node-f75171e5e7f7",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 6,
+        "alias": "",
+        "full_import_name": "src.models.user.User",
+        "imported_name": "User",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-162",
+      "from": "node-059f2b78afa3",
+      "to": "node-74a349dc247a",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 7,
+        "alias": "",
+        "full_import_name": "src.repositories.user_repository.UserRepository",
+        "imported_name": "UserRepository",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-163",
+      "from": "node-059f2b78afa3",
+      "to": "node-eb11aaa73220",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 1,
+        "alias": "",
+        "full_import_name": "typing.Optional",
+        "imported_name": "Optional",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-164",
+      "from": "node-059f2b78afa3",
+      "to": "node-eb11aaa73220",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 1,
+        "alias": "",
+        "full_import_name": "typing.List",
+        "imported_name": "List",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-165",
+      "from": "node-d377ebe49b43",
+      "to": "node-85c52757308b",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-166",
+      "from": "node-30a34ff9102e",
+      "to": "node-e2d3139ab28b",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-167",
+      "from": "node-30a34ff9102e",
+      "to": "node-d377ebe49b43",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-168",
+      "from": "node-30a34ff9102e",
+      "to": "node-9d7dc9e28950",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-169",
+      "from": "node-9d7dc9e28950",
+      "to": "node-5d199573bb46",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-170",
+      "from": "node-2c4e71c4e35a",
+      "to": "node-1d545b312e80",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-171",
+      "from": "node-4b1da559da01",
+      "to": "node-c5b051657025",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-172",
+      "from": "node-4b1da559da01",
+      "to": "node-22a98ce9327f",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-173",
+      "from": "node-4b1da559da01",
+      "to": "node-f72c705f4739",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-174",
+      "from": "node-4b1da559da01",
+      "to": "node-f064b64c9c81",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-175",
+      "from": "node-4b1da559da01",
+      "to": "node-3508fc27de44",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-176",
+      "from": "node-4b1da559da01",
+      "to": "node-b35cd657088b",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-177",
+      "from": "node-4b1da559da01",
+      "to": "node-3a0d1351e5bc",
+      "relation": "INHERITS",
+      "properties": {
+        "confidence_label": "INFERRED"
+      }
+    },
+    {
+      "id": "edge-178",
+      "from": "node-c5b051657025",
+      "to": "node-c26ec8f6b097",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.85,
+        "resolution_tier": 6,
+        "full_call_name": "Calculator",
+        "args_key": "[]",
+        "args": [],
+        "line_number": 15
+      }
+    },
+    {
+      "id": "edge-179",
+      "from": "node-c5b051657025",
+      "to": "node-145c109f5889",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-180",
+      "from": "node-22a98ce9327f",
+      "to": "node-ac9bdb052ad1",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.9,
+        "resolution_tier": 5,
+        "full_call_name": "self.calc.add",
+        "args_key": "[\"-1\", \"1\"]",
+        "args": [
+          "-1",
+          "1"
+        ],
+        "line_number": 19
+      }
+    },
+    {
+      "id": "edge-181",
+      "from": "node-22a98ce9327f",
+      "to": "node-ac9bdb052ad1",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.9,
+        "resolution_tier": 5,
+        "full_call_name": "self.calc.add",
+        "args_key": "[\"2\", \"3\"]",
+        "args": [
+          "2",
+          "3"
+        ],
+        "line_number": 18
+      }
+    },
+    {
+      "id": "edge-182",
+      "from": "node-22a98ce9327f",
+      "to": "node-145c109f5889",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-183",
+      "from": "node-1d545b312e80",
+      "to": "node-bc78e0df81cd",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-184",
+      "from": "node-1d545b312e80",
+      "to": "node-4b1da559da01",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-185",
+      "from": "node-1d545b312e80",
+      "to": "node-c5b051657025",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-186",
+      "from": "node-1d545b312e80",
+      "to": "node-22a98ce9327f",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-187",
+      "from": "node-1d545b312e80",
+      "to": "node-f72c705f4739",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-188",
+      "from": "node-1d545b312e80",
+      "to": "node-f064b64c9c81",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-189",
+      "from": "node-1d545b312e80",
+      "to": "node-3508fc27de44",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-190",
+      "from": "node-1d545b312e80",
+      "to": "node-b35cd657088b",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-191",
+      "from": "node-1d545b312e80",
+      "to": "node-187cf24ff8e8",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 8,
+        "alias": "",
+        "full_import_name": "calculator.Calculator",
+        "imported_name": "Calculator",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-192",
+      "from": "node-1d545b312e80",
+      "to": "node-e2be8d634539",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 1,
+        "alias": "",
+        "full_import_name": "os",
+        "imported_name": "os",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-193",
+      "from": "node-1d545b312e80",
+      "to": "node-188b28b857a1",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 2,
+        "alias": "",
+        "full_import_name": "sys",
+        "imported_name": "sys",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-194",
+      "from": "node-1d545b312e80",
+      "to": "node-34a33a11c581",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 3,
+        "alias": "",
+        "full_import_name": "unittest",
+        "imported_name": "unittest",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-195",
+      "from": "node-f72c705f4739",
+      "to": "node-07fb88064f25",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.9,
+        "resolution_tier": 5,
+        "full_call_name": "self.calc.divide",
+        "args_key": "[\"10\", \"2\"]",
+        "args": [
+          "10",
+          "2"
+        ],
+        "line_number": 28
+      }
+    },
+    {
+      "id": "edge-196",
+      "from": "node-f72c705f4739",
+      "to": "node-145c109f5889",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-197",
+      "from": "node-f064b64c9c81",
+      "to": "node-07fb88064f25",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.9,
+        "resolution_tier": 5,
+        "full_call_name": "self.calc.divide",
+        "args_key": "[\"10\", \"0\"]",
+        "args": [
+          "10",
+          "0"
+        ],
+        "line_number": 32
+      }
+    },
+    {
+      "id": "edge-198",
+      "from": "node-f064b64c9c81",
+      "to": "node-145c109f5889",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-199",
+      "from": "node-3508fc27de44",
+      "to": "node-50c17619e53c",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.9,
+        "resolution_tier": 5,
+        "full_call_name": "self.calc.multiply",
+        "args_key": "[\"3\", \"4\"]",
+        "args": [
+          "3",
+          "4"
+        ],
+        "line_number": 25
+      }
+    },
+    {
+      "id": "edge-200",
+      "from": "node-3508fc27de44",
+      "to": "node-145c109f5889",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-201",
+      "from": "node-b35cd657088b",
+      "to": "node-29da2f4a8954",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.9,
+        "resolution_tier": 5,
+        "full_call_name": "self.calc.subtract",
+        "args_key": "[\"10\", \"4\"]",
+        "args": [
+          "10",
+          "4"
+        ],
+        "line_number": 22
+      }
+    },
+    {
+      "id": "edge-202",
+      "from": "node-b35cd657088b",
+      "to": "node-145c109f5889",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    }
+  ],
+  "total_edge_count": 203,
+  "total_call_edge_count": 28,
+  "edge_limit": 2000,
+  "truncated": false,
+  "call_graph_truncated": false
+}

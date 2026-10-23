@@ -1,0 +1,58 @@
+{
+  "repository": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\sample-python-repository",
+  "analysis_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\sample-python-repository",
+  "source_url": null,
+  "source_branch": null,
+  "database": "ladybugdb",
+  "integration": "CodeGraphContext + Graphify shared graph",
+  "index_job_id": "98e4badb-06ea-43a6-a9f5-b22c9e942eec",
+  "index_status": "completed",
+  "edge_count": 203,
+  "total_edge_count": 203,
+  "graph_truncated": false,
+  "call_edge_count": 28,
+  "total_call_edge_count": 28,
+  "call_graph_truncated": false,
+  "node_count": 140,
+  "edge_limit": 2000,
+  "artifacts": {
+    "knowledge_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\knowledge_graph.mmd",
+    "call_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\call_graph.mmd",
+    "knowledge_graph_html": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\knowledge_graph.html",
+    "call_graph_html": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\call_graph.html",
+    "graph_data": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\knowledge_graph.json",
+    "native_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\codegraphcontext_graph.json",
+    "report": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\CGC_REPORT.md",
+    "shared_graph_visualization": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\shared_graph.html",
+    "index": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\index.html"
+  },
+  "tool_status": {
+    "CodeGraphContext": {
+      "success": true,
+      "raw_node_count": 140,
+      "raw_edge_count": 203,
+      "exported_edge_count": 203,
+      "truncated": false,
+      "normalization_success": true
+    },
+    "Graphify": {
+      "success": true,
+      "raw_node_count": 64,
+      "raw_edge_count": 82,
+      "graph_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\graphify-out\\graph.json",
+      "analysis_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\graphify-out\\.graphify_analysis.json",
+      "normalization_success": true
+    }
+  },
+  "stage_durations_seconds": {
+    "codegraphcontext": 10.00989860000118,
+    "cgc_normalization": 0.2320467000008648,
+    "graphify": 2.783120099998996,
+    "graphify_normalization": 0.032412399999884656,
+    "entry_point_detection": 0.010963300001094467,
+    "merge": 0.07873239999935322,
+    "persistence": 0.05861439999898721
+  },
+  "shared_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\shared_graph.json",
+  "merge_report": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\merge_report.json"
+}

@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "CodeGraphContext": {
+      "command": ".venv\\Scripts\\python.exe",
+      "args": ["-m", "codegraphcontext", "--db", "ladybugdb", "mcp", "start"],
+      "cwd": ".",
+      "env": {
+        "LBUG_C_API_LIB_PATH": "lib\\lbug_shared.dll"
+      },
+      "description": "CodeGraphContext MCP server running from the project virtual environment"
+    },
+    "CodeUnderstandingAgent": {
+      "command": ".venv\\Scripts\\python.exe",
+      "args": ["-m", "src.shared_graph_mcp"],
+      "cwd": ".",
+      "env": {
+        "SHARED_GRAPH_PATH": "artifacts\\sample-python-repository\\shared_graph.json"
+      },
+      "description": "MCP stdio server querying the canonical shared graph"
+    }
+  }
+}

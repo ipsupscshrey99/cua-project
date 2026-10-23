@@ -1,0 +1,2206 @@
+{
+  "schema_version": "1.0",
+  "tool_status": {
+    "CodeGraphContext": {
+      "success": true,
+      "raw_node_count": 12,
+      "raw_edge_count": 11,
+      "exported_edge_count": 11,
+      "truncated": false,
+      "normalization_success": true
+    },
+    "Graphify": {
+      "success": true,
+      "raw_node_count": 24,
+      "raw_edge_count": 38,
+      "graph_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\graphify-out\\graph.json",
+      "analysis_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\graphify-out\\.graphify_analysis.json",
+      "normalization_success": true
+    },
+    "LSP:python:pyright": {
+      "success": true,
+      "server": "pyright",
+      "file_count": 1,
+      "node_count": 50,
+      "edge_count": 172,
+      "diagnostic_count": 5,
+      "capabilities": {
+        "document_symbols": true,
+        "definitions": true,
+        "references": true,
+        "diagnostics": true,
+        "call_hierarchy": true
+      },
+      "feature_errors": [],
+      "unreadable_files": [],
+      "unsupported_capabilities": [],
+      "partial": false,
+      "normalization_success": true
+    }
+  },
+  "source_counts": {
+    "CodeGraphContext": {
+      "raw_nodes": 12,
+      "raw_edges": 11,
+      "normalized_nodes": 12,
+      "normalized_edges": 11
+    },
+    "Graphify": {
+      "raw_nodes": 24,
+      "raw_edges": 38,
+      "normalized_nodes": 24,
+      "normalized_edges": 38
+    },
+    "LSP:python:pyright": {
+      "raw_nodes": 50,
+      "raw_edges": 172,
+      "normalized_nodes": 50,
+      "normalized_edges": 172
+    }
+  },
+  "normalized_counts": {
+    "nodes": 86,
+    "edges": 221
+  },
+  "shared_counts": {
+    "unique_nodes": 74,
+    "unique_edges": 114
+  },
+  "merged_duplicates": {
+    "nodes": 12,
+    "edges": 107
+  },
+  "unmatched_records": [],
+  "unmatched_record_count": 0,
+  "invalid_records": [],
+  "invalid_record_count": 0,
+  "conflicting_facts": [
+    {
+      "record_id": "file:Jarvis/jarvis.py",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/AppData/Local/Temp/code-understanding-clone-16qyj9d_/Jarvis-Desktop-Voice-Assistant/Jarvis/jarvis.py",
+        "LSP:python:pyright": "Jarvis/jarvis.py"
+      }
+    },
+    {
+      "record_id": "edge:file:Jarvis/jarvis.py-[REFERENCES]->function:Jarvis/jarvis.py:speak%4085",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 17,
+                "line": 196
+              },
+              "start": {
+                "character": 12,
+                "line": 196
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 200,
+                "character": 12
+              },
+              "end": {
+                "line": 200,
+                "character": 17
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 204,
+                "character": 12
+              },
+              "end": {
+                "line": 204,
+                "character": 17
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:Jarvis/jarvis.py-[REFERENCES]->symbol:Jarvis/jarvis.py:STRINGS",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 25,
+                "line": 196
+              },
+              "start": {
+                "character": 18,
+                "line": 196
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 200,
+                "character": 18
+              },
+              "end": {
+                "line": 200,
+                "character": 25
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 204,
+                "character": 18
+              },
+              "end": {
+                "line": 204,
+                "character": 25
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:Jarvis/jarvis.py-[REFERENCES]->symbol:Jarvis/jarvis.py:VOICE_MAP",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 17,
+                "line": 72
+              },
+              "start": {
+                "character": 8,
+                "line": 72
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 74,
+                "character": 8
+              },
+              "end": {
+                "line": 74,
+                "character": 17
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:Jarvis/jarvis.py-[REFERENCES]->variable:Jarvis/jarvis.py:engine",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 15,
+                "line": 66
+              },
+              "start": {
+                "character": 9,
+                "line": 66
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 80,
+                "character": 0
+              },
+              "end": {
+                "line": 80,
+                "character": 6
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 81,
+                "character": 0
+              },
+              "end": {
+                "line": 81,
+                "character": 6
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:Jarvis/jarvis.py-[REFERENCES]->variable:Jarvis/jarvis.py:lang",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 68,
+                "line": 188
+              },
+              "start": {
+                "character": 64,
+                "line": 188
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 196,
+                "character": 26
+              },
+              "end": {
+                "line": 196,
+                "character": 30
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 200,
+                "character": 26
+              },
+              "end": {
+                "line": 200,
+                "character": 30
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 204,
+                "character": 26
+              },
+              "end": {
+                "line": 204,
+                "character": 30
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 189,
+                "character": 39
+              },
+              "end": {
+                "line": 189,
+                "character": 43
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 200,
+                "character": 44
+              },
+              "end": {
+                "line": 200,
+                "character": 48
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 204,
+                "character": 44
+              },
+              "end": {
+                "line": 204,
+                "character": 48
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 196,
+                "character": 45
+              },
+              "end": {
+                "line": 196,
+                "character": 49
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 191,
+                "character": 80
+              },
+              "end": {
+                "line": 191,
+                "character": 84
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 194,
+                "character": 81
+              },
+              "end": {
+                "line": 194,
+                "character": 85
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 190,
+                "character": 87
+              },
+              "end": {
+                "line": 190,
+                "character": 91
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:Jarvis/jarvis.py-[REFERENCES]->variable:Jarvis/jarvis.py:query",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 20,
+                "line": 184
+              },
+              "start": {
+                "character": 15,
+                "line": 184
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 188,
+                "character": 20
+              },
+              "end": {
+                "line": 188,
+                "character": 25
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 191,
+                "character": 22
+              },
+              "end": {
+                "line": 191,
+                "character": 27
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 192,
+                "character": 22
+              },
+              "end": {
+                "line": 192,
+                "character": 27
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 193,
+                "character": 22
+              },
+              "end": {
+                "line": 193,
+                "character": 27
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 194,
+                "character": 22
+              },
+              "end": {
+                "line": 194,
+                "character": 27
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 203,
+                "character": 22
+              },
+              "end": {
+                "line": 203,
+                "character": 27
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 189,
+                "character": 23
+              },
+              "end": {
+                "line": 189,
+                "character": 28
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 190,
+                "character": 28
+              },
+              "end": {
+                "line": 190,
+                "character": 33
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 195,
+                "character": 29
+              },
+              "end": {
+                "line": 195,
+                "character": 34
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 199,
+                "character": 30
+              },
+              "end": {
+                "line": 199,
+                "character": 35
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 186,
+                "character": 32
+              },
+              "end": {
+                "line": 186,
+                "character": 37
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 190,
+                "character": 47
+              },
+              "end": {
+                "line": 190,
+                "character": 52
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 195,
+                "character": 52
+              },
+              "end": {
+                "line": 195,
+                "character": 57
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 199,
+                "character": 52
+              },
+              "end": {
+                "line": 199,
+                "character": 57
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 191,
+                "character": 73
+              },
+              "end": {
+                "line": 191,
+                "character": 78
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:Jarvis/jarvis.py-[REFERENCES]->variable:Jarvis/jarvis.py:v_lang",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 24,
+                "line": 71
+              },
+              "start": {
+                "character": 18,
+                "line": 71
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 73,
+                "character": 18
+              },
+              "end": {
+                "line": 73,
+                "character": 24
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:Jarvis/jarvis.py-[REFERENCES]->variable:Jarvis/jarvis.py:voice",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 22,
+                "line": 70
+              },
+              "start": {
+                "character": 17,
+                "line": 70
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 72,
+                "character": 26
+              },
+              "end": {
+                "line": 72,
+                "character": 31
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 74,
+                "character": 26
+              },
+              "end": {
+                "line": 74,
+                "character": 31
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 71,
+                "character": 40
+              },
+              "end": {
+                "line": 71,
+                "character": 45
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 73,
+                "character": 41
+              },
+              "end": {
+                "line": 73,
+                "character": 46
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:get_date%40103-[REFERENCES]->function:Jarvis/jarvis.py:speak%4085",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 9,
+                "line": 104
+              },
+              "start": {
+                "character": 4,
+                "line": 104
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 106,
+                "character": 4
+              },
+              "end": {
+                "line": 106,
+                "character": 9
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:get_date%40103-[REFERENCES]->variable:Jarvis/jarvis.py:get_date.date_str",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 18,
+                "line": 106
+              },
+              "start": {
+                "character": 10,
+                "line": 106
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 107,
+                "character": 22
+              },
+              "end": {
+                "line": 107,
+                "character": 30
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:get_date%40103-[REFERENCES]->variable:Jarvis/jarvis.py:get_date.lang",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 22,
+                "line": 104
+              },
+              "start": {
+                "character": 18,
+                "line": 104
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 107,
+                "character": 14
+              },
+              "end": {
+                "line": 107,
+                "character": 18
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 106,
+                "character": 20
+              },
+              "end": {
+                "line": 106,
+                "character": 24
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 104,
+                "character": 33
+              },
+              "end": {
+                "line": 104,
+                "character": 37
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:get_date%40103-[REFERENCES]->variable:Jarvis/jarvis.py:get_date.now",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 21,
+                "line": 105
+              },
+              "start": {
+                "character": 18,
+                "line": 105
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 105,
+                "character": 28
+              },
+              "end": {
+                "line": 105,
+                "character": 31
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 105,
+                "character": 49
+              },
+              "end": {
+                "line": 105,
+                "character": 52
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:get_time%4097-[REFERENCES]->function:Jarvis/jarvis.py:speak%4085",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 9,
+                "line": 98
+              },
+              "start": {
+                "character": 4,
+                "line": 98
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 99,
+                "character": 4
+              },
+              "end": {
+                "line": 99,
+                "character": 9
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:get_time%4097-[REFERENCES]->variable:Jarvis/jarvis.py:get_time.lang",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 22,
+                "line": 98
+              },
+              "start": {
+                "character": 18,
+                "line": 98
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 100,
+                "character": 14
+              },
+              "end": {
+                "line": 100,
+                "character": 18
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 98,
+                "character": 33
+              },
+              "end": {
+                "line": 98,
+                "character": 37
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:get_time%4097-[REFERENCES]->variable:Jarvis/jarvis.py:get_time.timer",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 15,
+                "line": 99
+              },
+              "start": {
+                "character": 10,
+                "line": 99
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 100,
+                "character": 22
+              },
+              "end": {
+                "line": 100,
+                "character": 27
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:music_player%40146-[REFERENCES]->function:Jarvis/jarvis.py:speak%4085",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 20,
+                "line": 148
+              },
+              "start": {
+                "character": 15,
+                "line": 148
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 159,
+                "character": 12
+              },
+              "end": {
+                "line": 159,
+                "character": 17
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 161,
+                "character": 12
+              },
+              "end": {
+                "line": 161,
+                "character": 17
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:music_player%40146-[REFERENCES]->symbol:Jarvis/jarvis.py:STRINGS",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 28,
+                "line": 148
+              },
+              "start": {
+                "character": 21,
+                "line": 148
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 159,
+                "character": 18
+              },
+              "end": {
+                "line": 159,
+                "character": 25
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 161,
+                "character": 18
+              },
+              "end": {
+                "line": 161,
+                "character": 25
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:music_player%40146-[REFERENCES]->variable:Jarvis/jarvis.py:music_player.lang",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 33,
+                "line": 148
+              },
+              "start": {
+                "character": 29,
+                "line": 148
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 159,
+                "character": 26
+              },
+              "end": {
+                "line": 159,
+                "character": 30
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 161,
+                "character": 26
+              },
+              "end": {
+                "line": 161,
+                "character": 30
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 161,
+                "character": 44
+              },
+              "end": {
+                "line": 161,
+                "character": 48
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 148,
+                "character": 51
+              },
+              "end": {
+                "line": 148,
+                "character": 55
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 159,
+                "character": 62
+              },
+              "end": {
+                "line": 159,
+                "character": 66
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:music_player%40146-[REFERENCES]->variable:Jarvis/jarvis.py:music_player.music_dir",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 20,
+                "line": 147
+              },
+              "start": {
+                "character": 11,
+                "line": 147
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 151,
+                "character": 7
+              },
+              "end": {
+                "line": 151,
+                "character": 16
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 150,
+                "character": 24
+              },
+              "end": {
+                "line": 150,
+                "character": 33
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:music_player%40146-[REFERENCES]->variable:Jarvis/jarvis.py:music_player.q_clean",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 18,
+                "line": 153
+              },
+              "start": {
+                "character": 11,
+                "line": 153
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 154,
+                "character": 41
+              },
+              "end": {
+                "line": 154,
+                "character": 48
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:music_player%40146-[REFERENCES]->variable:Jarvis/jarvis.py:music_player.song",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 27,
+                "line": 158
+              },
+              "start": {
+                "character": 23,
+                "line": 158
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 159,
+                "character": 50
+              },
+              "end": {
+                "line": 159,
+                "character": 54
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:music_player%40146-[REFERENCES]->variable:Jarvis/jarvis.py:music_player.songs",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 17,
+                "line": 154
+              },
+              "start": {
+                "character": 12,
+                "line": 154
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 156,
+                "character": 11
+              },
+              "end": {
+                "line": 156,
+                "character": 16
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 154,
+                "character": 32
+              },
+              "end": {
+                "line": 154,
+                "character": 37
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 157,
+                "character": 33
+              },
+              "end": {
+                "line": 157,
+                "character": 38
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:open_media%4090-[REFERENCES]->variable:Jarvis/jarvis.py:open_media.path",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 25,
+                "line": 92
+              },
+              "start": {
+                "character": 21,
+                "line": 92
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 94,
+                "character": 34
+              },
+              "end": {
+                "line": 94,
+                "character": 38
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:set_voice%4077-[REFERENCES]->symbol:Jarvis/jarvis.py:VOICE_MAP",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 16,
+                "line": 77
+              },
+              "start": {
+                "character": 7,
+                "line": 77
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 78,
+                "character": 36
+              },
+              "end": {
+                "line": 78,
+                "character": 45
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:set_voice%4077-[REFERENCES]->variable:Jarvis/jarvis.py:set_voice.lang",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 25,
+                "line": 77
+              },
+              "start": {
+                "character": 21,
+                "line": 77
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 78,
+                "character": 46
+              },
+              "end": {
+                "line": 78,
+                "character": 50
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:speak%4085-[REFERENCES]->variable:Jarvis/jarvis.py:engine",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 10,
+                "line": 86
+              },
+              "start": {
+                "character": 4,
+                "line": 86
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 87,
+                "character": 4
+              },
+              "end": {
+                "line": 87,
+                "character": 10
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:take_command%40126-[REFERENCES]->variable:Jarvis/jarvis.py:take_command.lang_code",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 64,
+                "line": 138
+              },
+              "start": {
+                "character": 55,
+                "line": 138
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 139,
+                "character": 22
+              },
+              "end": {
+                "line": 139,
+                "character": 31
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:take_command%40126-[REFERENCES]->variable:Jarvis/jarvis.py:take_command.query",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 40,
+                "line": 139
+              },
+              "start": {
+                "character": 35,
+                "line": 139
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 140,
+                "character": 19
+              },
+              "end": {
+                "line": 140,
+                "character": 24
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:take_command%40126-[REFERENCES]->variable:Jarvis/jarvis.py:take_command.r",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 9,
+                "line": 129
+              },
+              "start": {
+                "character": 8,
+                "line": 129
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 132,
+                "character": 20
+              },
+              "end": {
+                "line": 132,
+                "character": 21
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 138,
+                "character": 20
+              },
+              "end": {
+                "line": 138,
+                "character": 21
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 130,
+                "character": 8
+              },
+              "end": {
+                "line": 130,
+                "character": 9
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:take_command%40126-[REFERENCES]->variable:Jarvis/jarvis.py:take_command.source",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 41,
+                "line": 130
+              },
+              "start": {
+                "character": 35,
+                "line": 130
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 132,
+                "character": 29
+              },
+              "end": {
+                "line": 132,
+                "character": 35
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:take_screenshot%40121-[REFERENCES]->variable:Jarvis/jarvis.py:take_screenshot.lang",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 22,
+                "line": 123
+              },
+              "start": {
+                "character": 18,
+                "line": 123
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 123,
+                "character": 52
+              },
+              "end": {
+                "line": 123,
+                "character": 56
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:take_screenshot%40121-[REFERENCES]->variable:Jarvis/jarvis.py:take_screenshot.path",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 40,
+                "line": 122
+              },
+              "start": {
+                "character": 36,
+                "line": 122
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 123,
+                "character": 45
+              },
+              "end": {
+                "line": 123,
+                "character": 49
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:wiki_search%40164-[REFERENCES]->function:Jarvis/jarvis.py:speak%4085",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 9,
+                "line": 164
+              },
+              "start": {
+                "character": 4,
+                "line": 164
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 168,
+                "character": 8
+              },
+              "end": {
+                "line": 168,
+                "character": 13
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 170,
+                "character": 8
+              },
+              "end": {
+                "line": 170,
+                "character": 13
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:wiki_search%40164-[REFERENCES]->symbol:Jarvis/jarvis.py:STRINGS",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 17,
+                "line": 164
+              },
+              "start": {
+                "character": 10,
+                "line": 164
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 170,
+                "character": 14
+              },
+              "end": {
+                "line": 170,
+                "character": 21
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:wiki_search%40164-[REFERENCES]->variable:Jarvis/jarvis.py:wiki_search.lang",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 22,
+                "line": 164
+              },
+              "start": {
+                "character": 18,
+                "line": 164
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 170,
+                "character": 22
+              },
+              "end": {
+                "line": 170,
+                "character": 26
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 168,
+                "character": 23
+              },
+              "end": {
+                "line": 168,
+                "character": 27
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 166,
+                "character": 27
+              },
+              "end": {
+                "line": 166,
+                "character": 31
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 164,
+                "character": 40
+              },
+              "end": {
+                "line": 164,
+                "character": 44
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 170,
+                "character": 42
+              },
+              "end": {
+                "line": 170,
+                "character": 46
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:wish_me%40110-[REFERENCES]->function:Jarvis/jarvis.py:speak%4085",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 9,
+                "line": 110
+              },
+              "start": {
+                "character": 4,
+                "line": 110
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 116,
+                "character": 4
+              },
+              "end": {
+                "line": 116,
+                "character": 9
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 118,
+                "character": 4
+              },
+              "end": {
+                "line": 118,
+                "character": 9
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:wish_me%40110-[REFERENCES]->symbol:Jarvis/jarvis.py:STRINGS",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 17,
+                "line": 110
+              },
+              "start": {
+                "character": 10,
+                "line": 110
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 116,
+                "character": 10
+              },
+              "end": {
+                "line": 116,
+                "character": 17
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 118,
+                "character": 10
+              },
+              "end": {
+                "line": 118,
+                "character": 17
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:wish_me%40110-[REFERENCES]->variable:Jarvis/jarvis.py:wish_me.hour",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 16,
+                "line": 112
+              },
+              "start": {
+                "character": 12,
+                "line": 112
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 113,
+                "character": 15
+              },
+              "end": {
+                "line": 113,
+                "character": 19
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 114,
+                "character": 15
+              },
+              "end": {
+                "line": 114,
+                "character": 19
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:wish_me%40110-[REFERENCES]->variable:Jarvis/jarvis.py:wish_me.key",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 29,
+                "line": 113
+              },
+              "start": {
+                "character": 26,
+                "line": 113
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 115,
+                "character": 10
+              },
+              "end": {
+                "line": 115,
+                "character": 13
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 116,
+                "character": 24
+              },
+              "end": {
+                "line": 116,
+                "character": 27
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 114,
+                "character": 26
+              },
+              "end": {
+                "line": 114,
+                "character": 29
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:Jarvis/jarvis.py:wish_me%40110-[REFERENCES]->variable:Jarvis/jarvis.py:wish_me.lang",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 22,
+                "line": 110
+              },
+              "start": {
+                "character": 18,
+                "line": 110
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 116,
+                "character": 18
+              },
+              "end": {
+                "line": 116,
+                "character": 22
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 118,
+                "character": 18
+              },
+              "end": {
+                "line": 118,
+                "character": 22
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 116,
+                "character": 30
+              },
+              "end": {
+                "line": 116,
+                "character": 34
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 110,
+                "character": 36
+              },
+              "end": {
+                "line": 110,
+                "character": 40
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 118,
+                "character": 49
+              },
+              "end": {
+                "line": 118,
+                "character": 53
+              }
+            }
+          ]
+        ]
+      }
+    }
+  ],
+  "conflicting_fact_count": 41,
+  "entry_point_findings": [
+    {
+      "node_id": "function:Jarvis/jarvis.py:get_date%40103",
+      "name": "get_date",
+      "file_path": "Jarvis/jarvis.py",
+      "property": "entry_point",
+      "value": true,
+      "source": "Integration",
+      "evidence": "Jarvis/jarvis.py:180 calls get_date() under __main__ guard",
+      "confidence": "inferred"
+    },
+    {
+      "node_id": "function:Jarvis/jarvis.py:get_time%4097",
+      "name": "get_time",
+      "file_path": "Jarvis/jarvis.py",
+      "property": "entry_point",
+      "value": true,
+      "source": "Integration",
+      "evidence": "Jarvis/jarvis.py:180 calls get_time() under __main__ guard",
+      "confidence": "inferred"
+    },
+    {
+      "node_id": "function:Jarvis/jarvis.py:music_player%40146",
+      "name": "music_player",
+      "file_path": "Jarvis/jarvis.py",
+      "property": "entry_point",
+      "value": true,
+      "source": "Integration",
+      "evidence": "Jarvis/jarvis.py:180 calls music_player() under __main__ guard",
+      "confidence": "inferred"
+    },
+    {
+      "node_id": "function:Jarvis/jarvis.py:speak%4085",
+      "name": "speak",
+      "file_path": "Jarvis/jarvis.py",
+      "property": "entry_point",
+      "value": true,
+      "source": "Integration",
+      "evidence": "Jarvis/jarvis.py:180 calls speak() under __main__ guard",
+      "confidence": "inferred"
+    },
+    {
+      "node_id": "function:Jarvis/jarvis.py:take_command%40126",
+      "name": "take_command",
+      "file_path": "Jarvis/jarvis.py",
+      "property": "entry_point",
+      "value": true,
+      "source": "Integration",
+      "evidence": "Jarvis/jarvis.py:180 calls take_command() under __main__ guard",
+      "confidence": "inferred"
+    },
+    {
+      "node_id": "function:Jarvis/jarvis.py:take_screenshot%40121",
+      "name": "take_screenshot",
+      "file_path": "Jarvis/jarvis.py",
+      "property": "entry_point",
+      "value": true,
+      "source": "Integration",
+      "evidence": "Jarvis/jarvis.py:180 calls take_screenshot() under __main__ guard",
+      "confidence": "inferred"
+    },
+    {
+      "node_id": "function:Jarvis/jarvis.py:wiki_search%40164",
+      "name": "wiki_search",
+      "file_path": "Jarvis/jarvis.py",
+      "property": "entry_point",
+      "value": true,
+      "source": "Integration",
+      "evidence": "Jarvis/jarvis.py:180 calls wiki_search() under __main__ guard",
+      "confidence": "inferred"
+    },
+    {
+      "node_id": "function:Jarvis/jarvis.py:wish_me%40110",
+      "name": "wish_me",
+      "file_path": "Jarvis/jarvis.py",
+      "property": "entry_point",
+      "value": true,
+      "source": "Integration",
+      "evidence": "Jarvis/jarvis.py:180 calls wish_me() under __main__ guard",
+      "confidence": "inferred"
+    }
+  ],
+  "unresolved_entry_points": [],
+  "unresolved_entry_point_count": 0,
+  "entry_point_unknown_count": 66,
+  "warnings": [],
+  "stage_durations_seconds": {
+    "codegraphcontext": 4.605582100000902,
+    "cgc_normalization": 0.015964600001098006,
+    "graphify": 2.236655900000187,
+    "graphify_normalization": 0.009459500000957632,
+    "lsp": 6.26399660000061,
+    "entry_point_detection": 0.00963440000123228,
+    "merge": 0.022955399999773363,
+    "persistence": 0.033581199999389355
+  },
+  "shared_graph_saved": true,
+  "deduplication_rules": [
+    "Node identity uses normalized file path and type, qualified name when available, and declaration line for functions/classes or owning-function line for parameters when available.",
+    "Relationships are deduplicated only when canonical source, normalized relationship type, and canonical target all match.",
+    "Properties are retained under their producing tool; differing values are listed as conflicts."
+  ],
+  "entry_point_detection": "Explicit analyzer facts are retained; Python functions called by module-level __main__ guards are added as inferred facts when a unique graph node matches.",
+  "skipped_records": [],
+  "skipped_record_count": 0,
+  "record_disposition": "No separate skip filter is applied; malformed records and unresolved endpoints are reported as invalid or unmatched.",
+  "lsp": {
+    "enabled": true,
+    "detected_languages": {
+      "python": {
+        "file_count": 1,
+        "project_markers": [
+          "requirements.txt"
+        ]
+      }
+    },
+    "unsupported_languages": [],
+    "source_status": {
+      "LSP:python:pyright": {
+        "success": true,
+        "server": "pyright",
+        "file_count": 1,
+        "node_count": 50,
+        "edge_count": 172,
+        "diagnostic_count": 5,
+        "capabilities": {
+          "document_symbols": true,
+          "definitions": true,
+          "references": true,
+          "diagnostics": true,
+          "call_hierarchy": true
+        },
+        "feature_errors": [],
+        "unreadable_files": [],
+        "unsupported_capabilities": [],
+        "partial": false,
+        "normalization_success": true
+      }
+    },
+    "stage_duration_seconds": 6.26399660000061
+  },
+  "shared_graph_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\shared_graph.json"
+}

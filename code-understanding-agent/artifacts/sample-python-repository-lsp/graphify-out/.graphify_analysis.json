@@ -1,0 +1,213 @@
+{
+  "communities": {
+    "0": [
+      "src_calculator",
+      "src_calculator_calculator",
+      "src_calculator_calculator_add",
+      "src_calculator_calculator_divide",
+      "src_calculator_calculator_multiply",
+      "src_calculator_calculator_subtract",
+      "src_calculator_rationale_13",
+      "src_calculator_rationale_17",
+      "src_calculator_rationale_2",
+      "src_calculator_rationale_5",
+      "src_calculator_rationale_9"
+    ],
+    "1": [
+      "src_repositories_user_repository_rationale_15",
+      "src_repositories_user_repository_rationale_20",
+      "src_repositories_user_repository_rationale_24",
+      "src_repositories_user_repository_rationale_28",
+      "src_repositories_user_repository_rationale_9",
+      "src_repositories_user_repository_userrepository",
+      "src_repositories_user_repository_userrepository_delete",
+      "src_repositories_user_repository_userrepository_find_all",
+      "src_repositories_user_repository_userrepository_find_by_id",
+      "src_repositories_user_repository_userrepository_init",
+      "src_repositories_user_repository_userrepository_save"
+    ],
+    "2": [
+      "src_services_user_service_rationale_11",
+      "src_services_user_service_rationale_18",
+      "src_services_user_service_rationale_25",
+      "src_services_user_service_rationale_29",
+      "src_services_user_service_rationale_37",
+      "src_services_user_service_userservice",
+      "src_services_user_service_userservice_create_user",
+      "src_services_user_service_userservice_deposit_funds",
+      "src_services_user_service_userservice_get_user_by_id",
+      "src_services_user_service_userservice_init",
+      "src_services_user_service_userservice_list_all_users"
+    ],
+    "3": [
+      "src_models_user_rationale_11",
+      "src_models_user_rationale_17",
+      "src_models_user_rationale_2",
+      "src_models_user_rationale_25",
+      "src_models_user_user",
+      "src_models_user_user_deposit",
+      "src_models_user_user_init",
+      "src_models_user_user_repr",
+      "src_models_user_user_to_dict",
+      "src_models_user_user_withdraw"
+    ],
+    "4": [
+      "os",
+      "src_main",
+      "src_main_run_demo",
+      "src_utils",
+      "src_utils_format_currency",
+      "src_utils_rationale_2",
+      "src_utils_rationale_7",
+      "src_utils_validate_email",
+      "sys"
+    ],
+    "5": [
+      "src_models_user",
+      "src_repositories_user_repository",
+      "src_services_user_service",
+      "typing"
+    ],
+    "6": [
+      "src_init",
+      "src_init_rationale_1"
+    ],
+    "7": [
+      "src_models_init",
+      "src_models_init_rationale_1"
+    ],
+    "8": [
+      "src_repositories_init",
+      "src_repositories_init_rationale_1"
+    ],
+    "9": [
+      "src_services_init",
+      "src_services_init_rationale_1"
+    ]
+  },
+  "cohesion": {
+    "0": 0.18181818181818182,
+    "1": 0.18181818181818182,
+    "2": 0.2,
+    "3": 0.2,
+    "4": 0.2777777777777778,
+    "5": 0.8333333333333334,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 1.0,
+    "9": 1.0
+  },
+  "gods": [
+    {
+      "id": "src_models_user_user",
+      "label": "User",
+      "degree": 18
+    },
+    {
+      "id": "src_repositories_user_repository_userrepository",
+      "label": "UserRepository",
+      "degree": 12
+    },
+    {
+      "id": "src_services_user_service_userservice",
+      "label": "UserService",
+      "degree": 10
+    },
+    {
+      "id": "src_calculator_calculator",
+      "label": "Calculator",
+      "degree": 7
+    },
+    {
+      "id": "src_main_run_demo",
+      "label": "run_demo()",
+      "degree": 6
+    },
+    {
+      "id": "src_utils_format_currency",
+      "label": "format_currency()",
+      "degree": 3
+    },
+    {
+      "id": "src_utils_validate_email",
+      "label": "validate_email()",
+      "degree": 3
+    },
+    {
+      "id": "src_init_rationale_1",
+      "label": "Sample Python Repository package initialization.",
+      "degree": 1
+    },
+    {
+      "id": "src_calculator_rationale_2",
+      "label": "A simple calculator class for performing basic arithmetic operations.",
+      "degree": 1
+    },
+    {
+      "id": "src_calculator_rationale_5",
+      "label": "Return the sum of a and b.",
+      "degree": 1
+    }
+  ],
+  "surprises": [
+    {
+      "source": "run_demo()",
+      "target": "Calculator",
+      "source_files": [
+        "src/main.py",
+        "src/calculator.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "run_demo()",
+      "target": "UserRepository",
+      "source_files": [
+        "src/main.py",
+        "src/repositories/user_repository.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "run_demo()",
+      "target": "UserService",
+      "source_files": [
+        "src/main.py",
+        "src/services/user_service.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "UserRepository",
+      "target": "User",
+      "source_files": [
+        "src/repositories/user_repository.py",
+        "src/models/user.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "UserService",
+      "target": "User",
+      "source_files": [
+        "src/services/user_service.py",
+        "src/models/user.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

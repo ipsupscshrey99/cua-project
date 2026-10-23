@@ -1,0 +1,1590 @@
+{
+  "schema_version": "1.0",
+  "tool_status": {
+    "CodeGraphContext": {
+      "success": true,
+      "raw_node_count": 140,
+      "raw_edge_count": 203,
+      "exported_edge_count": 203,
+      "truncated": false,
+      "normalization_success": true
+    },
+    "Graphify": {
+      "success": true,
+      "raw_node_count": 64,
+      "raw_edge_count": 82,
+      "graph_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\graphify-out\\graph.json",
+      "analysis_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\graphify-out\\.graphify_analysis.json",
+      "normalization_success": true
+    },
+    "LSP:python:pyright": {
+      "success": true,
+      "server": "pyright",
+      "file_count": 11,
+      "node_count": 95,
+      "edge_count": 173,
+      "diagnostic_count": 1,
+      "capabilities": {
+        "document_symbols": true,
+        "definitions": true,
+        "references": true,
+        "diagnostics": true,
+        "call_hierarchy": true
+      },
+      "feature_errors": [],
+      "unreadable_files": [],
+      "unsupported_capabilities": [],
+      "partial": false,
+      "normalization_success": true
+    }
+  },
+  "source_counts": {
+    "CodeGraphContext": {
+      "raw_nodes": 140,
+      "raw_edges": 203,
+      "normalized_nodes": 141,
+      "normalized_edges": 203
+    },
+    "Graphify": {
+      "raw_nodes": 64,
+      "raw_edges": 82,
+      "normalized_nodes": 64,
+      "normalized_edges": 82
+    },
+    "LSP:python:pyright": {
+      "raw_nodes": 95,
+      "raw_edges": 173,
+      "normalized_nodes": 95,
+      "normalized_edges": 173
+    }
+  },
+  "normalized_counts": {
+    "nodes": 300,
+    "edges": 458
+  },
+  "shared_counts": {
+    "unique_nodes": 255,
+    "unique_edges": 401
+  },
+  "merged_duplicates": {
+    "nodes": 45,
+    "edges": 57
+  },
+  "unmatched_records": [],
+  "unmatched_record_count": 0,
+  "invalid_records": [],
+  "invalid_record_count": 0,
+  "conflicting_facts": [
+    {
+      "record_id": "class:src/calculator.py:Calculator%401",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+        "LSP:python:pyright": "src/calculator.py"
+      }
+    },
+    {
+      "record_id": "class:src/models/user.py:User%401",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+        "LSP:python:pyright": "src/models/user.py"
+      }
+    },
+    {
+      "record_id": "class:src/repositories/user_repository.py:UserRepository%408",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+        "LSP:python:pyright": "src/repositories/user_repository.py"
+      }
+    },
+    {
+      "record_id": "class:src/services/user_service.py:UserService%4010",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "LSP:python:pyright": "src/services/user_service.py"
+      }
+    },
+    {
+      "record_id": "class:tests/test_calculator.py:TestCalculator%4011",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+        "LSP:python:pyright": "tests/test_calculator.py"
+      }
+    },
+    {
+      "record_id": "file:src/__init__.py",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/__init__.py",
+        "LSP:python:pyright": "src/__init__.py"
+      }
+    },
+    {
+      "record_id": "file:src/calculator.py",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/calculator.py",
+        "LSP:python:pyright": "src/calculator.py"
+      }
+    },
+    {
+      "record_id": "file:src/main.py",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+        "LSP:python:pyright": "src/main.py"
+      }
+    },
+    {
+      "record_id": "file:src/models/__init__.py",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/__init__.py",
+        "LSP:python:pyright": "src/models/__init__.py"
+      }
+    },
+    {
+      "record_id": "file:src/models/user.py",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/models/user.py",
+        "LSP:python:pyright": "src/models/user.py"
+      }
+    },
+    {
+      "record_id": "file:src/repositories/__init__.py",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/__init__.py",
+        "LSP:python:pyright": "src/repositories/__init__.py"
+      }
+    },
+    {
+      "record_id": "file:src/repositories/user_repository.py",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/repositories/user_repository.py",
+        "LSP:python:pyright": "src/repositories/user_repository.py"
+      }
+    },
+    {
+      "record_id": "file:src/services/__init__.py",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/__init__.py",
+        "LSP:python:pyright": "src/services/__init__.py"
+      }
+    },
+    {
+      "record_id": "file:src/services/user_service.py",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/services/user_service.py",
+        "LSP:python:pyright": "src/services/user_service.py"
+      }
+    },
+    {
+      "record_id": "file:src/utils.py",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+        "LSP:python:pyright": "src/utils.py"
+      }
+    },
+    {
+      "record_id": "file:tests/test_calculator.py",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/tests/test_calculator.py",
+        "LSP:python:pyright": "tests/test_calculator.py"
+      }
+    },
+    {
+      "record_id": "function:src/main.py:run_demo%4013",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/main.py",
+        "LSP:python:pyright": "src/main.py"
+      }
+    },
+    {
+      "record_id": "function:src/utils.py:format_currency%401",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+        "LSP:python:pyright": "src/utils.py"
+      }
+    },
+    {
+      "record_id": "function:src/utils.py:validate_email%406",
+      "property": "path",
+      "values": {
+        "CodeGraphContext": "C:/Users/ShreyasRaut/Documents/code-understanding-project/sample-python-repository/src/utils.py",
+        "LSP:python:pyright": "src/utils.py"
+      }
+    },
+    {
+      "record_id": "edge:file:src/main.py-[IMPORTS]->module:unlocated:utils%40unlocated",
+      "property": "full_import_name",
+      "values": {
+        "CodeGraphContext": [
+          "utils.format_currency",
+          "utils.validate_email"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:src/main.py-[IMPORTS]->module:unlocated:utils%40unlocated",
+      "property": "imported_name",
+      "values": {
+        "CodeGraphContext": [
+          "format_currency",
+          "validate_email"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:src/repositories/user_repository.py-[IMPORTS]->module:unlocated:typing%40unlocated",
+      "property": "full_import_name",
+      "values": {
+        "CodeGraphContext": [
+          "typing.Dict",
+          "typing.List",
+          "typing.Optional"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:src/repositories/user_repository.py-[IMPORTS]->module:unlocated:typing%40unlocated",
+      "property": "imported_name",
+      "values": {
+        "CodeGraphContext": [
+          "Dict",
+          "List",
+          "Optional"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:src/repositories/user_repository.py-[REFERENCES]->class:src/models/user.py:User%401",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 32,
+                "line": 2
+              },
+              "start": {
+                "character": 28,
+                "line": 2
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 4,
+                "character": 32
+              },
+              "end": {
+                "line": 4,
+                "character": 36
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:src/services/user_service.py-[IMPORTS]->module:unlocated:typing%40unlocated",
+      "property": "full_import_name",
+      "values": {
+        "CodeGraphContext": [
+          "typing.Optional",
+          "typing.List"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:src/services/user_service.py-[IMPORTS]->module:unlocated:typing%40unlocated",
+      "property": "imported_name",
+      "values": {
+        "CodeGraphContext": [
+          "Optional",
+          "List"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:src/services/user_service.py-[REFERENCES]->class:src/models/user.py:User%401",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 32,
+                "line": 2
+              },
+              "start": {
+                "character": 28,
+                "line": 2
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 5,
+                "character": 32
+              },
+              "end": {
+                "line": 5,
+                "character": 36
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:src/services/user_service.py-[REFERENCES]->class:src/repositories/user_repository.py:UserRepository%408",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 59,
+                "line": 3
+              },
+              "start": {
+                "character": 45,
+                "line": 3
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 6,
+                "character": 49
+              },
+              "end": {
+                "line": 6,
+                "character": 63
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/calculator.py:Calculator.divide%4016-[REFERENCES]->variable:src/calculator.py:Calculator.divide.b",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 12,
+                "line": 17
+              },
+              "start": {
+                "character": 11,
+                "line": 17
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 19,
+                "character": 19
+              },
+              "end": {
+                "line": 19,
+                "character": 20
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[CALLS]->function:src/services/user_service.py:create_user%4017",
+      "property": "args",
+      "values": {
+        "CodeGraphContext": [
+          [
+            "name=\"Alice\"",
+            "email=\"alice@example.com\"",
+            "initial_balance=100.0"
+          ],
+          [
+            "name=\"Bob\"",
+            "email=\"bob@example.com\"",
+            "initial_balance=250.0"
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[CALLS]->function:src/services/user_service.py:create_user%4017",
+      "property": "args_key",
+      "values": {
+        "CodeGraphContext": [
+          "[\"name=\\\"Alice\\\"\", \"email=\\\"alice@example.com\\\"\", \"initial_balance=100.0\"]",
+          "[\"name=\\\"Bob\\\"\", \"email=\\\"bob@example.com\\\"\", \"initial_balance=250.0\"]"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[CALLS]->function:src/services/user_service.py:create_user%4017",
+      "property": "line_number",
+      "values": {
+        "CodeGraphContext": [
+          32,
+          33
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[CALLS]->function:src/utils.py:format_currency%401",
+      "property": "args",
+      "values": {
+        "CodeGraphContext": [
+          [
+            "deposit_amount"
+          ],
+          [
+            "u.balance"
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[CALLS]->function:src/utils.py:format_currency%401",
+      "property": "args_key",
+      "values": {
+        "CodeGraphContext": [
+          "[\"deposit_amount\"]",
+          "[\"u.balance\"]"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[CALLS]->function:src/utils.py:format_currency%401",
+      "property": "confidence",
+      "values": {
+        "CodeGraphContext": 0.85,
+        "Graphify": "INFERRED"
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[CALLS]->function:src/utils.py:format_currency%401",
+      "property": "line_number",
+      "values": {
+        "CodeGraphContext": [
+          40,
+          47
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[CALLS]->function:src/utils.py:validate_email%406",
+      "property": "confidence",
+      "values": {
+        "CodeGraphContext": 0.85,
+        "Graphify": "INFERRED"
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[REFERENCES]->function:src/services/user_service.py:UserService.create_user%4017",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 36,
+                "line": 31
+              },
+              "start": {
+                "character": 25,
+                "line": 31
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 32,
+                "character": 25
+              },
+              "end": {
+                "line": 32,
+                "character": 36
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[REFERENCES]->function:src/utils.py:format_currency%401",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 41,
+                "line": 39
+              },
+              "start": {
+                "character": 26,
+                "line": 39
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 46,
+                "character": 24
+              },
+              "end": {
+                "line": 46,
+                "character": 39
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[REFERENCES]->variable:src/main.py:run_demo.calc",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 21,
+                "line": 16
+              },
+              "start": {
+                "character": 17,
+                "line": 16
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 17,
+                "character": 18
+              },
+              "end": {
+                "line": 17,
+                "character": 22
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 38,
+                "character": 21
+              },
+              "end": {
+                "line": 38,
+                "character": 25
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[REFERENCES]->variable:src/main.py:run_demo.deposit_amount",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 56,
+                "line": 39
+              },
+              "start": {
+                "character": 42,
+                "line": 39
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 40,
+                "character": 62
+              },
+              "end": {
+                "line": 40,
+                "character": 76
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[REFERENCES]->variable:src/main.py:run_demo.email",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 27,
+                "line": 27
+              },
+              "start": {
+                "character": 22,
+                "line": 27
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 28,
+                "character": 24
+              },
+              "end": {
+                "line": 28,
+                "character": 29
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[REFERENCES]->variable:src/main.py:run_demo.u",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 41,
+                "line": 46
+              },
+              "start": {
+                "character": 40,
+                "line": 46
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 47,
+                "character": 21
+              },
+              "end": {
+                "line": 47,
+                "character": 22
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 47,
+                "character": 41
+              },
+              "end": {
+                "line": 47,
+                "character": 42
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[REFERENCES]->variable:src/main.py:run_demo.user1",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 32,
+                "line": 34
+              },
+              "start": {
+                "character": 27,
+                "line": 34
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 40,
+                "character": 47
+              },
+              "end": {
+                "line": 40,
+                "character": 52
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[REFERENCES]->variable:src/main.py:run_demo.user_service",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 24,
+                "line": 31
+              },
+              "start": {
+                "character": 12,
+                "line": 31
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 32,
+                "character": 12
+              },
+              "end": {
+                "line": 32,
+                "character": 24
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 45,
+                "character": 13
+              },
+              "end": {
+                "line": 45,
+                "character": 25
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 40,
+                "character": 20
+              },
+              "end": {
+                "line": 40,
+                "character": 32
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[REFERENCES]->variable:src/main.py:run_demo.val1",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 30,
+                "line": 16
+              },
+              "start": {
+                "character": 26,
+                "line": 16
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 18,
+                "character": 13
+              },
+              "end": {
+                "line": 18,
+                "character": 17
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 19,
+                "character": 13
+              },
+              "end": {
+                "line": 19,
+                "character": 17
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 17,
+                "character": 32
+              },
+              "end": {
+                "line": 17,
+                "character": 36
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[REFERENCES]->variable:src/main.py:run_demo.val2",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 36,
+                "line": 16
+              },
+              "start": {
+                "character": 32,
+                "line": 16
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 18,
+                "character": 22
+              },
+              "end": {
+                "line": 18,
+                "character": 26
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 19,
+                "character": 22
+              },
+              "end": {
+                "line": 19,
+                "character": 26
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 17,
+                "character": 38
+              },
+              "end": {
+                "line": 17,
+                "character": 42
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[REFERENCES]->variable:src/models/user.py:User.user_id",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 60,
+                "line": 40
+              },
+              "start": {
+                "character": 53,
+                "line": 40
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 47,
+                "character": 23
+              },
+              "end": {
+                "line": 47,
+                "character": 30
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[REFERENCES]->variable:src/services/user_service.py:UserService.create_user.email",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 56,
+                "line": 31
+              },
+              "start": {
+                "character": 51,
+                "line": 31
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 32,
+                "character": 49
+              },
+              "end": {
+                "line": 32,
+                "character": 54
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[REFERENCES]->variable:src/services/user_service.py:UserService.create_user.initial_balance",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 93,
+                "line": 31
+              },
+              "start": {
+                "character": 78,
+                "line": 31
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 32,
+                "character": 74
+              },
+              "end": {
+                "line": 32,
+                "character": 89
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main.py:run_demo%4013-[REFERENCES]->variable:src/services/user_service.py:UserService.create_user.name",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 41,
+                "line": 31
+              },
+              "start": {
+                "character": 37,
+                "line": 31
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 32,
+                "character": 37
+              },
+              "end": {
+                "line": 32,
+                "character": 41
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/models/user.py:User.deposit%4010-[REFERENCES]->variable:src/models/user.py:User.deposit.amount",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 17,
+                "line": 11
+              },
+              "start": {
+                "character": 11,
+                "line": 11
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 13,
+                "character": 24
+              },
+              "end": {
+                "line": 13,
+                "character": 30
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/models/user.py:User.withdraw%4016-[REFERENCES]->variable:src/models/user.py:User.balance",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 32,
+                "line": 19
+              },
+              "start": {
+                "character": 25,
+                "line": 19
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 21,
+                "character": 13
+              },
+              "end": {
+                "line": 21,
+                "character": 20
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/models/user.py:User.withdraw%4016-[REFERENCES]->variable:src/models/user.py:User.withdraw.amount",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 17,
+                "line": 17
+              },
+              "start": {
+                "character": 11,
+                "line": 17
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 19,
+                "character": 11
+              },
+              "end": {
+                "line": 19,
+                "character": 17
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 21,
+                "character": 24
+              },
+              "end": {
+                "line": 21,
+                "character": 30
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/repositories/user_repository.py:UserRepository.delete%4027-[REFERENCES]->variable:src/repositories/user_repository.py:UserRepository._users",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 33,
+                "line": 28
+              },
+              "start": {
+                "character": 27,
+                "line": 28
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 29,
+                "character": 21
+              },
+              "end": {
+                "line": 29,
+                "character": 27
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/repositories/user_repository.py:UserRepository.delete%4027-[REFERENCES]->variable:src/repositories/user_repository.py:UserRepository.delete.user_id",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 18,
+                "line": 28
+              },
+              "start": {
+                "character": 11,
+                "line": 28
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 29,
+                "character": 28
+              },
+              "end": {
+                "line": 29,
+                "character": 35
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/repositories/user_repository.py:UserRepository.save%4014-[REFERENCES]->variable:src/repositories/user_repository.py:UserRepository.save.user",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 24,
+                "line": 15
+              },
+              "start": {
+                "character": 20,
+                "line": 15
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 16,
+                "character": 15
+              },
+              "end": {
+                "line": 16,
+                "character": 19
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 15,
+                "character": 36
+              },
+              "end": {
+                "line": 15,
+                "character": 40
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/services/user_service.py:UserService.create_user%4017-[REFERENCES]->class:src/models/user.py:User%401",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 86,
+                "line": 16
+              },
+              "start": {
+                "character": 82,
+                "line": 16
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 20,
+                "character": 15
+              },
+              "end": {
+                "line": 20,
+                "character": 19
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/services/user_service.py:UserService.create_user%4017-[REFERENCES]->variable:src/services/user_service.py:UserService._next_id",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 31,
+                "line": 18
+              },
+              "start": {
+                "character": 23,
+                "line": 18
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 19,
+                "character": 13
+              },
+              "end": {
+                "line": 19,
+                "character": 21
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/services/user_service.py:UserService.deposit_funds%4028-[REFERENCES]->variable:src/services/user_service.py:UserService.deposit_funds.user",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 19,
+                "line": 30
+              },
+              "start": {
+                "character": 15,
+                "line": 30
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 32,
+                "character": 8
+              },
+              "end": {
+                "line": 32,
+                "character": 12
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 33,
+                "character": 41
+              },
+              "end": {
+                "line": 33,
+                "character": 45
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/services/user_service.py:UserService.deposit_funds%4028-[REFERENCES]->variable:src/services/user_service.py:UserService.deposit_funds.user_id",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 42,
+                "line": 29
+              },
+              "start": {
+                "character": 35,
+                "line": 29
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 31,
+                "character": 45
+              },
+              "end": {
+                "line": 31,
+                "character": 52
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/services/user_service.py:deposit_funds%4028-[CALLS]->function:src/services/user_service.py:get_user_by_id%4024",
+      "property": "confidence",
+      "values": {
+        "CodeGraphContext": 1.0,
+        "Graphify": "EXTRACTED"
+      }
+    },
+    {
+      "record_id": "edge:function:src/utils.py:validate_email%406-[REFERENCES]->variable:src/utils.py:validate_email.email",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 23,
+                "line": 7
+              },
+              "start": {
+                "character": 18,
+                "line": 7
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 7,
+                "character": 35
+              },
+              "end": {
+                "line": 7,
+                "character": 40
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:tests/test_calculator.py:TestCalculator.test_add%4017-[REFERENCES]->variable:tests/test_calculator.py:TestCalculator.calc",
+      "property": "locations",
+      "values": {
+        "LSP:python:pyright": [
+          [
+            {
+              "end": {
+                "character": 34,
+                "line": 17
+              },
+              "start": {
+                "character": 30,
+                "line": 17
+              }
+            }
+          ],
+          [
+            {
+              "start": {
+                "line": 18,
+                "character": 30
+              },
+              "end": {
+                "line": 18,
+                "character": 34
+              }
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:tests/test_calculator.py:test_add%4017-[CALLS]->function:src/calculator.py:add%404",
+      "property": "args",
+      "values": {
+        "CodeGraphContext": [
+          [
+            "-1",
+            "1"
+          ],
+          [
+            "2",
+            "3"
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:tests/test_calculator.py:test_add%4017-[CALLS]->function:src/calculator.py:add%404",
+      "property": "args_key",
+      "values": {
+        "CodeGraphContext": [
+          "[\"-1\", \"1\"]",
+          "[\"2\", \"3\"]"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:tests/test_calculator.py:test_add%4017-[CALLS]->function:src/calculator.py:add%404",
+      "property": "line_number",
+      "values": {
+        "CodeGraphContext": [
+          19,
+          18
+        ]
+      }
+    }
+  ],
+  "conflicting_fact_count": 67,
+  "entry_point_findings": [
+    {
+      "node_id": "function:src/main.py:run_demo%4013",
+      "name": "run_demo",
+      "file_path": "src/main.py",
+      "property": "entry_point",
+      "value": true,
+      "source": "Integration",
+      "evidence": "src/main.py:51 calls run_demo() under __main__ guard",
+      "confidence": "inferred"
+    }
+  ],
+  "unresolved_entry_points": [],
+  "unresolved_entry_point_count": 0,
+  "entry_point_unknown_count": 254,
+  "warnings": [],
+  "stage_durations_seconds": {
+    "codegraphcontext": 14.123717200000101,
+    "cgc_normalization": 0.22648560000016005,
+    "graphify": 3.23226539999996,
+    "graphify_normalization": 0.034771200000250246,
+    "lsp": 5.671024499999476,
+    "entry_point_detection": 0.010909899998296169,
+    "merge": 0.03225729999940086,
+    "persistence": 0.061642200000278535
+  },
+  "shared_graph_saved": true,
+  "deduplication_rules": [
+    "Node identity uses normalized file path and type, qualified name when available, and declaration line for functions/classes or owning-function line for parameters when available.",
+    "Relationships are deduplicated only when canonical source, normalized relationship type, and canonical target all match.",
+    "Properties are retained under their producing tool; differing values are listed as conflicts."
+  ],
+  "entry_point_detection": "Explicit analyzer facts are retained; Python functions called by module-level __main__ guards are added as inferred facts when a unique graph node matches.",
+  "skipped_records": [],
+  "skipped_record_count": 0,
+  "record_disposition": "No separate skip filter is applied; malformed records and unresolved endpoints are reported as invalid or unmatched.",
+  "lsp": {
+    "enabled": true,
+    "detected_languages": {
+      "python": {
+        "file_count": 11,
+        "project_markers": [
+          "requirements.txt"
+        ]
+      }
+    },
+    "unsupported_languages": [],
+    "source_status": {
+      "LSP:python:pyright": {
+        "success": true,
+        "server": "pyright",
+        "file_count": 11,
+        "node_count": 95,
+        "edge_count": 173,
+        "diagnostic_count": 1,
+        "capabilities": {
+          "document_symbols": true,
+          "definitions": true,
+          "references": true,
+          "diagnostics": true,
+          "call_hierarchy": true
+        },
+        "feature_errors": [],
+        "unreadable_files": [],
+        "unsupported_capabilities": [],
+        "partial": false,
+        "normalization_success": true
+      }
+    },
+    "stage_duration_seconds": 5.671024499999476
+  },
+  "shared_graph_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\shared_graph.json"
+}
