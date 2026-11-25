@@ -1,0 +1,232 @@
+{
+  "schema_version": "1.0",
+  "tool_status": {
+    "Graphify": {
+      "success": true,
+      "skipped": true,
+      "state": "skipped",
+      "reason": "Graphify has no verified support for Java."
+    },
+    "LSP": {
+      "success": false,
+      "unavailable": true,
+      "state": "unavailable",
+      "reason": "No language servers available for target languages: java"
+    },
+    "CodeGraphContext": {
+      "success": true,
+      "state": "success",
+      "raw_node_count": 177,
+      "raw_edge_count": 257,
+      "exported_edge_count": 257,
+      "truncated": false,
+      "normalization_success": true
+    }
+  },
+  "source_counts": {
+    "CodeGraphContext": {
+      "raw_nodes": 177,
+      "raw_edges": 257,
+      "normalized_nodes": 179,
+      "normalized_edges": 257
+    },
+    "Graphify": {
+      "raw_nodes": null,
+      "raw_edges": null,
+      "normalized_nodes": 0,
+      "normalized_edges": 0
+    },
+    "LSP": {
+      "raw_nodes": null,
+      "raw_edges": null,
+      "normalized_nodes": 0,
+      "normalized_edges": 0
+    }
+  },
+  "normalized_counts": {
+    "nodes": 179,
+    "edges": 257
+  },
+  "shared_counts": {
+    "unique_nodes": 179,
+    "unique_edges": 252
+  },
+  "merged_duplicates": {
+    "nodes": 0,
+    "edges": 5
+  },
+  "unmatched_records": [],
+  "unmatched_record_count": 0,
+  "invalid_records": [],
+  "invalid_record_count": 0,
+  "conflicting_facts": [
+    {
+      "record_id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:handleRuntimeException%4049-[CALLS]->class:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java:DummyError%4029",
+      "property": "args",
+      "values": {
+        "CodeGraphContext": [
+          [
+            "fieldError.getField()",
+            "fieldError.getDefaultMessage()",
+            "fieldError.getCode()"
+          ],
+          [
+            "violation.getPropertyPath().toString()",
+            "violation.getMessage()",
+            "violation.getMessageTemplate()"
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:handleRuntimeException%4049-[CALLS]->class:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java:DummyError%4029",
+      "property": "args_key",
+      "values": {
+        "CodeGraphContext": [
+          "[\"fieldError.getField()\", \"fieldError.getDefaultMessage()\", \"fieldError.getCode()\"]",
+          "[\"violation.getPropertyPath().toString()\", \"violation.getMessage()\", \"violation.getMessageTemplate()\"]"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:handleRuntimeException%4049-[CALLS]->class:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java:DummyError%4029",
+      "property": "line_number",
+      "values": {
+        "CodeGraphContext": [
+          67,
+          63,
+          71
+        ]
+      }
+    }
+  ],
+  "conflicting_fact_count": 3,
+  "entry_point_findings": [],
+  "unresolved_entry_points": [],
+  "unresolved_entry_point_count": 0,
+  "entry_point_unknown_count": 179,
+  "warnings": [
+    "LSP analysis did not complete successfully"
+  ],
+  "stage_durations_seconds": {
+    "codegraphcontext": 23.742285899999843,
+    "cgc_normalization": 0.7879599000007147,
+    "entry_point_detection": 0.014271399999415735,
+    "merge": 0.03438500000265776,
+    "persistence": 0.07175030000144034
+  },
+  "shared_graph_saved": true,
+  "deduplication_rules": [
+    "Node identity uses normalized file path and type, qualified name when available, and declaration line for functions/classes or owning-function line for parameters when available.",
+    "Relationships are deduplicated only when canonical source, normalized relationship type, and canonical target all match.",
+    "Properties are retained under their producing tool; differing values are listed as conflicts."
+  ],
+  "entry_point_detection": "Explicit analyzer facts are retained; Python functions called by module-level __main__ guards are added as inferred facts when a unique graph node matches.",
+  "skipped_records": [],
+  "skipped_record_count": 0,
+  "record_disposition": "No separate skip filter is applied; malformed records and unresolved endpoints are reported as invalid or unmatched.",
+  "lsp": {
+    "enabled": false,
+    "detected_languages": {},
+    "unsupported_languages": [],
+    "source_status": {}
+  },
+  "routing": {
+    "repository": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\repositories\\apache\\fineract\\fineract-command-test",
+    "policy": "selective",
+    "detected_languages": {
+      "primary_language": "java",
+      "detection_method": "extension_fallback",
+      "total_files": 18,
+      "ignored_files_count": 0,
+      "languages": {
+        "java": {
+          "name": "java",
+          "file_count": 15,
+          "detection_method": "extension_fallback",
+          "files": [
+            "src/main/java/org/apache/fineract/command/test/CommandBaseTest.java",
+            "src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java",
+            "src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java",
+            "src/main/java/org/apache/fineract/command/test/sample/command/DummyCommand.java",
+            "src/main/java/org/apache/fineract/command/test/sample/command/DummyErrorCommand.java",
+            "src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java",
+            "src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java",
+            "src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java",
+            "src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java",
+            "src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java",
+            "src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java",
+            "src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java",
+            "src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java",
+            "src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java",
+            "src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java"
+          ],
+          "confidence": 0.95,
+          "supporting_evidence": {
+            "project_markers": [
+              "build.gradle"
+            ],
+            "file_count": 15
+          }
+        }
+      },
+      "unknown_files": [
+        ".cgcignore",
+        "build.gradle",
+        "dependencies.gradle"
+      ]
+    },
+    "required_capabilities": [
+      "graph_generation",
+      "call_relationships",
+      "symbol_extraction"
+    ],
+    "available_analyzers": {
+      "Graphify": {
+        "name": "Graphify",
+        "is_available": true,
+        "reason": "Graphify CLI is available at %USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe",
+        "details": {
+          "executable": "%USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe"
+        }
+      },
+      "CodeGraphContext": {
+        "name": "CodeGraphContext",
+        "is_available": true,
+        "reason": "CodeGraphContext package and MCP client dependencies are installed and available.",
+        "details": {}
+      }
+    },
+    "selected_analyzers": [
+      "CodeGraphContext"
+    ],
+    "reasons": {
+      "CodeGraphContext": "CodeGraphContext provides verified whole-repository analysis for Java."
+    },
+    "scopes": {
+      "CodeGraphContext": {
+        "languages": [
+          "java"
+        ],
+        "scope": "whole_repository"
+      }
+    },
+    "skipped_analyzers": {
+      "Graphify": "Graphify has no verified support for Java.",
+      "LSP": "Not required by the selected routing policy."
+    },
+    "unavailable_analyzers": {
+      "LSP": "No language servers available for target languages: java"
+    },
+    "unsupported_capabilities": [],
+    "expected_outputs": [
+      "codegraphcontext_graph.json"
+    ],
+    "limitations": []
+  },
+  "routing_policy": "selective",
+  "cgc_timeout_seconds": 7200,
+  "limitations": [],
+  "unsupported_capabilities": [],
+  "shared_graph_path": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\shared_graph.json"
+}

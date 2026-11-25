@@ -1,0 +1,549 @@
+{
+  "schema_version": "1.0",
+  "tool_status": {
+    "Graphify": {
+      "success": true,
+      "skipped": true,
+      "state": "skipped",
+      "reason": "Not required by the selective policy; CodeGraphContext covers the full multi-language scope."
+    },
+    "LSP": {
+      "success": true,
+      "skipped": true,
+      "state": "skipped",
+      "reason": "No additional required capability requested."
+    },
+    "CodeGraphContext": {
+      "success": true,
+      "state": "success",
+      "raw_node_count": 135,
+      "raw_edge_count": 133,
+      "exported_edge_count": 133,
+      "truncated": false,
+      "normalization_success": true
+    }
+  },
+  "source_counts": {
+    "CodeGraphContext": {
+      "raw_nodes": 135,
+      "raw_edges": 133,
+      "normalized_nodes": 141,
+      "normalized_edges": 133
+    },
+    "Graphify": {
+      "raw_nodes": null,
+      "raw_edges": null,
+      "normalized_nodes": 0,
+      "normalized_edges": 0
+    },
+    "LSP": {
+      "raw_nodes": null,
+      "raw_edges": null,
+      "normalized_nodes": 0,
+      "normalized_edges": 0
+    }
+  },
+  "normalized_counts": {
+    "nodes": 141,
+    "edges": 133
+  },
+  "shared_counts": {
+    "unique_nodes": 141,
+    "unique_edges": 118
+  },
+  "merged_duplicates": {
+    "nodes": 0,
+    "edges": 15
+  },
+  "unmatched_records": [],
+  "unmatched_record_count": 0,
+  "invalid_records": [],
+  "invalid_record_count": 0,
+  "conflicting_facts": [],
+  "conflicting_fact_count": 0,
+  "entry_point_findings": [],
+  "unresolved_entry_points": [
+    {
+      "file_path": "scripts/scan-codebase.py",
+      "name": "main",
+      "line_number": 478,
+      "guard_line": 584,
+      "evidence": "scripts/scan-codebase.py:584 calls main() under __main__ guard",
+      "confidence": "inferred"
+    }
+  ],
+  "unresolved_entry_point_count": 1,
+  "entry_point_unknown_count": 141,
+  "warnings": [
+    "Routing limitation: COBOL detected (5 files): graph-generation analyzers do not model COBOL.",
+    "Routing limitation: JCL detected (1 files): job execution semantics are not modeled in the shared graph."
+  ],
+  "stage_durations_seconds": {
+    "codegraphcontext": 18.705953700000464,
+    "cgc_normalization": 0.24733759999980975,
+    "entry_point_detection": 0.35236280000026454,
+    "merge": 0.015306600000258186,
+    "persistence": 0.030050000000301225
+  },
+  "shared_graph_saved": true,
+  "deduplication_rules": [
+    "Node identity uses normalized file path and type, qualified name when available, and declaration line for functions/classes or owning-function line for parameters when available.",
+    "Relationships are deduplicated only when canonical source, normalized relationship type, and canonical target all match.",
+    "Properties are retained under their producing tool; differing values are listed as conflicts."
+  ],
+  "entry_point_detection": "Explicit analyzer facts are retained; Python functions called by module-level __main__ guards are added as inferred facts when a unique graph node matches.",
+  "skipped_records": [],
+  "skipped_record_count": 0,
+  "record_disposition": "No separate skip filter is applied; malformed records and unresolved endpoints are reported as invalid or unmatched.",
+  "lsp": {
+    "enabled": false,
+    "detected_languages": {},
+    "unsupported_languages": [],
+    "source_status": {}
+  },
+  "routing": {
+    "repository": "%USERPROFILE%\\Desktop\\code-understanding-project\\cobol-app-modernization",
+    "policy": "selective",
+    "detected_languages": {
+      "primary_language": "markdown",
+      "detection_method": "extension_fallback",
+      "total_files": 117,
+      "ignored_files_count": 1,
+      "languages": {
+        "markdown": {
+          "name": "markdown",
+          "file_count": 50,
+          "detection_method": "extension_fallback",
+          "files": [
+            ".github/ISSUE_TEMPLATE/cobol-conversion.md",
+            ".github/ISSUE_TEMPLATE/jcl-migration.md",
+            ".github/ISSUE_TEMPLATE/ui-conversion.md",
+            ".github/agents/cobol-analyzer.md",
+            ".github/agents/cobol-to-java-converter.md",
+            ".github/agents/jcl-migrator.md",
+            ".github/agents/migration-reviewer.md",
+            ".github/agents/react-scaffolder.md",
+            ".github/copilot-instructions.md",
+            ".github/skills/cobol-parser/SKILL.md",
+            ".github/skills/copybook-mapper/SKILL.md",
+            ".github/skills/test-parity/SKILL.md",
+            ".github/skills/vsam-to-sql/SKILL.md",
+            "QUICKSTART.md",
+            "README.md",
+            "architecture-diagram.md",
+            "copilot-config/copilot-instructions.md",
+            "copilot-config/copilot-setup-steps.md",
+            "custom-agents/cobol-analyzer.md",
+            "custom-agents/cobol-to-java-converter.md",
+            "custom-agents/jcl-migrator.md",
+            "custom-agents/migration-reviewer.md",
+            "custom-agents/react-scaffolder.md",
+            "custom-skills/cobol-parser-skill.md",
+            "custom-skills/copybook-mapper-skill.md",
+            "custom-skills/test-parity-skill.md",
+            "custom-skills/vsam-to-sql-skill.md",
+            "docs/governance/contribution-guide.md",
+            "docs/governance/definition-of-done.md",
+            "docs/governance/migration-kpis.md",
+            "docs/runbooks/metadata-refresh.md",
+            "docs/runbooks/parity-triage.md",
+            "docs/runbooks/rollback-strategy.md",
+            "docs/troubleshooting.md",
+            "mcp-servers/mainframe-context-server.md",
+            "phases/phase-1-discovery.md",
+            "phases/phase-2-cobol-to-java.md",
+            "phases/phase-3-jcl-migration.md",
+            "phases/phase-4-ui-modernization.md",
+            "phases/phase-5-data-migration.md",
+            "phases/phase-6-testing-validation.md",
+            "prompt-library/cobol-to-java-prompts.md",
+            "prompt-library/data-migration-prompts.md",
+            "prompt-library/discovery-prompts.md",
+            "prompt-library/jcl-migration-prompts.md",
+            "prompt-library/react-ui-prompts.md",
+            "prompt-library/testing-prompts.md",
+            "samples/expected-output/parity/README.md",
+            "samples/expected-output/parity/parity-report-template.md",
+            "samples/expected-output/sql/data-mapping.md"
+          ],
+          "confidence": 0.85,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 50
+          }
+        },
+        "yaml": {
+          "name": "yaml",
+          "file_count": 7,
+          "detection_method": "extension_fallback",
+          "files": [
+            ".github/copilot-setup-steps.yml",
+            ".github/dependabot.yml",
+            ".github/workflows/ci.yml",
+            ".github/workflows/dependency-audit.yml",
+            ".github/workflows/docs-lint.yml",
+            ".github/workflows/validate-metadata.yml",
+            "samples/expected-output/orchestration/customer-batch.yml"
+          ],
+          "confidence": 0.85,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 7
+          }
+        },
+        "json": {
+          "name": "json",
+          "file_count": 8,
+          "detection_method": "extension_fallback",
+          "files": [
+            "data/copybook-catalog.json",
+            "data/data-dictionary.json",
+            "data/jcl-catalog.json",
+            "data/program-inventory.json",
+            "mcp-servers/mainframe-context/package.json",
+            "samples/expected-output/react/package.json",
+            "samples/expected-output/react/tsconfig.json",
+            "samples/expected-output/react/tsconfig.node.json"
+          ],
+          "confidence": 0.85,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 8
+          }
+        },
+        "javascript": {
+          "name": "javascript",
+          "file_count": 4,
+          "detection_method": "extension_fallback",
+          "files": [
+            "mcp-servers/mainframe-context/index.js",
+            "mcp-servers/mainframe-context/schema.js",
+            "mcp-servers/mainframe-context/validate.js",
+            "samples/expected-output/react/tailwind.config.js"
+          ],
+          "confidence": 0.85,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 4
+          }
+        },
+        "cobol": {
+          "name": "cobol",
+          "file_count": 5,
+          "detection_method": "extension_fallback",
+          "files": [
+            "samples/cobol/CUST-REC.cpy",
+            "samples/cobol/CUSTLOAD.cbl",
+            "samples/cobol/CUSTMGMT.cbl",
+            "samples/cobol/CUSTRPT.cbl",
+            "samples/cobol/CUSTVAL.cbl"
+          ],
+          "confidence": 0.9,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 5
+          }
+        },
+        "xml": {
+          "name": "xml",
+          "file_count": 1,
+          "detection_method": "extension_fallback",
+          "files": [
+            "samples/expected-output/java/pom.xml"
+          ],
+          "confidence": 0.7,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 1
+          }
+        },
+        "java": {
+          "name": "java",
+          "file_count": 15,
+          "detection_method": "extension_fallback",
+          "files": [
+            "samples/expected-output/java/src/main/java/com/acme/customer/CustomerApplication.java",
+            "samples/expected-output/java/src/main/java/com/acme/customer/controller/CustomerController.java",
+            "samples/expected-output/java/src/main/java/com/acme/customer/dto/CustomerRequest.java",
+            "samples/expected-output/java/src/main/java/com/acme/customer/dto/CustomerResponse.java",
+            "samples/expected-output/java/src/main/java/com/acme/customer/exception/CustomerException.java",
+            "samples/expected-output/java/src/main/java/com/acme/customer/model/Customer.java",
+            "samples/expected-output/java/src/main/java/com/acme/customer/model/CustomerPhone.java",
+            "samples/expected-output/java/src/main/java/com/acme/customer/model/CustomerStatus.java",
+            "samples/expected-output/java/src/main/java/com/acme/customer/model/PhoneType.java",
+            "samples/expected-output/java/src/main/java/com/acme/customer/repository/CustomerRepository.java",
+            "samples/expected-output/java/src/main/java/com/acme/customer/service/CustomerService.java",
+            "samples/expected-output/java/src/test/java/com/acme/customer/controller/CustomerControllerTest.java",
+            "samples/expected-output/java/src/test/java/com/acme/customer/service/CustomerServiceTest.java",
+            "samples/expected-output/orchestration/CustomerBatchConfig.java",
+            "samples/expected-output/parity/CustomerParityTest.java"
+          ],
+          "confidence": 0.85,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 15
+          }
+        },
+        "html": {
+          "name": "html",
+          "file_count": 1,
+          "detection_method": "extension_fallback",
+          "files": [
+            "samples/expected-output/react/index.html"
+          ],
+          "confidence": 0.7,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 1
+          }
+        },
+        "typescript": {
+          "name": "typescript",
+          "file_count": 11,
+          "detection_method": "extension_fallback",
+          "files": [
+            "samples/expected-output/react/src/api/customerApi.ts",
+            "samples/expected-output/react/src/components/CustomerInquiry/CustomerInquiry.test.tsx",
+            "samples/expected-output/react/src/components/CustomerInquiry/CustomerInquiry.tsx",
+            "samples/expected-output/react/src/components/CustomerInquiry/customerInquirySchema.ts",
+            "samples/expected-output/react/src/components/CustomerInquiry/useCustomerInquiry.ts",
+            "samples/expected-output/react/src/components/shared/ActionBar.tsx",
+            "samples/expected-output/react/src/components/shared/MessageArea.tsx",
+            "samples/expected-output/react/src/main.tsx",
+            "samples/expected-output/react/src/test/setup.ts",
+            "samples/expected-output/react/src/types/customer.ts",
+            "samples/expected-output/react/vite.config.ts"
+          ],
+          "confidence": 0.85,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 11
+          }
+        },
+        "css": {
+          "name": "css",
+          "file_count": 1,
+          "detection_method": "extension_fallback",
+          "files": [
+            "samples/expected-output/react/src/index.css"
+          ],
+          "confidence": 0.7,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 1
+          }
+        },
+        "sql": {
+          "name": "sql",
+          "file_count": 3,
+          "detection_method": "extension_fallback",
+          "files": [
+            "samples/expected-output/sql/U1__drop_customer_tables.sql",
+            "samples/expected-output/sql/V1__create_customer_tables.sql",
+            "samples/expected-output/sql/V2__create_staging_table.sql"
+          ],
+          "confidence": 0.85,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 3
+          }
+        },
+        "jcl": {
+          "name": "jcl",
+          "file_count": 1,
+          "detection_method": "extension_fallback",
+          "files": [
+            "samples/jcl/CUSTBAT.jcl"
+          ],
+          "confidence": 0.9,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 1
+          }
+        },
+        "powershell": {
+          "name": "powershell",
+          "file_count": 1,
+          "detection_method": "extension_fallback",
+          "files": [
+            "scripts/bootstrap.ps1"
+          ],
+          "confidence": 0.7,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 1
+          }
+        },
+        "shell": {
+          "name": "shell",
+          "file_count": 1,
+          "detection_method": "extension_fallback",
+          "files": [
+            "scripts/bootstrap.sh"
+          ],
+          "confidence": 0.7,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 1
+          }
+        },
+        "python": {
+          "name": "python",
+          "file_count": 2,
+          "detection_method": "extension_fallback",
+          "files": [
+            "scripts/scan-codebase.py",
+            "scripts/test-parser.py"
+          ],
+          "confidence": 0.85,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 2
+          }
+        }
+      },
+      "unknown_files": [
+        ".gitignore",
+        "LICENSE",
+        "samples/bms/CUSTINQ.bms",
+        "samples/expected-output/java/src/main/resources/application.properties",
+        "samples/expected-output/parity/expected-output.csv",
+        "samples/expected-output/parity/input-data.csv"
+      ]
+    },
+    "required_capabilities": [
+      "graph_generation",
+      "call_relationships",
+      "symbol_extraction",
+      "diagnostics"
+    ],
+    "available_analyzers": {
+      "Graphify": {
+        "name": "Graphify",
+        "is_available": true,
+        "reason": "Graphify CLI is available at %USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe",
+        "details": {
+          "executable": "%USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe"
+        }
+      },
+      "CodeGraphContext": {
+        "name": "CodeGraphContext",
+        "is_available": true,
+        "reason": "CodeGraphContext package and MCP client dependencies are installed and available.",
+        "details": {}
+      },
+      "LSP": {
+        "name": "LSP",
+        "is_available": true,
+        "reason": "LSP available for: cobol, jcl, python",
+        "details": {
+          "available_servers": {
+            "cobol": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\.tools\\java\\jdk-21.0.13+9-jre\\bin\\java.exe",
+            "jcl": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\.tools\\java\\jdk-21.0.13+9-jre\\bin\\java.exe",
+            "python": "%USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\pyright-langserver.exe"
+          },
+          "missing_servers": {
+            "markdown": "No language server registered",
+            "yaml": "No language server registered",
+            "json": "No language server registered",
+            "javascript": "Executable 'typescript-language-server' not found",
+            "xml": "No language server registered",
+            "java": "Executable 'jdtls' not found",
+            "html": "No language server registered",
+            "typescript": "Executable 'typescript-language-server' not found",
+            "css": "No language server registered",
+            "sql": "No language server registered",
+            "powershell": "No language server registered",
+            "shell": "No language server registered"
+          }
+        }
+      }
+    },
+    "selected_analyzers": [
+      "CodeGraphContext"
+    ],
+    "reasons": {
+      "CodeGraphContext": "Covers both Java and other repository languages in a single verified run, avoiding duplicate whole-repository analysis."
+    },
+    "scopes": {
+      "CodeGraphContext": {
+        "languages": [
+          "markdown",
+          "yaml",
+          "json",
+          "javascript",
+          "xml",
+          "java",
+          "html",
+          "typescript",
+          "css",
+          "sql",
+          "powershell",
+          "shell",
+          "python"
+        ],
+        "scope": "whole_repository"
+      }
+    },
+    "skipped_analyzers": {
+      "Graphify": "Not required by the selective policy; CodeGraphContext covers the full multi-language scope.",
+      "LSP": "No additional required capability requested."
+    },
+    "unavailable_analyzers": {},
+    "unsupported_capabilities": [
+      {
+        "language": "cobol",
+        "file_count": 5,
+        "unsupported": [
+          "graph_generation",
+          "symbol_extraction"
+        ],
+        "reason": "IBM Z Open Editor LSP is available."
+      },
+      {
+        "language": "jcl",
+        "file_count": 1,
+        "unsupported": [
+          "graph_generation",
+          "job_semantics",
+          "symbol_extraction"
+        ],
+        "reason": "IBM Z Open Editor LSP is available."
+      }
+    ],
+    "expected_outputs": [
+      "codegraphcontext_graph.json"
+    ],
+    "limitations": [
+      "COBOL detected (5 files): graph-generation analyzers do not model COBOL.",
+      "JCL detected (1 files): job execution semantics are not modeled in the shared graph."
+    ]
+  },
+  "routing_policy": "selective",
+  "limitations": [
+    "COBOL detected (5 files): graph-generation analyzers do not model COBOL.",
+    "JCL detected (1 files): job execution semantics are not modeled in the shared graph."
+  ],
+  "unsupported_capabilities": [
+    {
+      "language": "cobol",
+      "file_count": 5,
+      "unsupported": [
+        "graph_generation",
+        "symbol_extraction"
+      ],
+      "reason": "IBM Z Open Editor LSP is available."
+    },
+    {
+      "language": "jcl",
+      "file_count": 1,
+      "unsupported": [
+        "graph_generation",
+        "job_semantics",
+        "symbol_extraction"
+      ],
+      "reason": "IBM Z Open Editor LSP is available."
+    }
+  ],
+  "shared_graph_path": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\cobol-app-modernization\\shared_graph.json"
+}

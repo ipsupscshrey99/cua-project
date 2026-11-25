@@ -1,0 +1,29 @@
+{
+  "scope": "src/Bank",
+  "languages": {
+    "primary_language": "java",
+    "detection_method": "extension_fallback",
+    "total_files": 5,
+    "ignored_files_count": 0,
+    "languages": {
+      "java": {
+        "name": "java",
+        "file_count": 5,
+        "detection_method": "extension_fallback",
+        "files": [
+          "Bank.java",
+          "BankAccount.java",
+          "CurrentAccount.java",
+          "SavingsAccount.java",
+          "StudentAccount.java"
+        ],
+        "confidence": 0.85,
+        "supporting_evidence": {
+          "project_markers": [],
+          "file_count": 5
+        }
+      }
+    },
+    "unknown_files": []
+  }
+}

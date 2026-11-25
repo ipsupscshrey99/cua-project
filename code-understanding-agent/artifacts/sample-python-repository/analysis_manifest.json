@@ -1,58 +1,185 @@
 {
-  "repository": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\sample-python-repository",
-  "analysis_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\sample-python-repository",
+  "dry_run": true,
+  "repository": "%USERPROFILE%\\Documents\\code-understanding-project\\sample-python-repository",
   "source_url": null,
   "source_branch": null,
-  "database": "ladybugdb",
-  "integration": "CodeGraphContext + Graphify shared graph",
-  "index_job_id": "98e4badb-06ea-43a6-a9f5-b22c9e942eec",
-  "index_status": "completed",
-  "edge_count": 203,
-  "total_edge_count": 203,
-  "graph_truncated": false,
-  "call_edge_count": 28,
-  "total_call_edge_count": 28,
-  "call_graph_truncated": false,
-  "node_count": 140,
-  "edge_limit": 2000,
-  "artifacts": {
-    "knowledge_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\knowledge_graph.mmd",
-    "call_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\call_graph.mmd",
-    "knowledge_graph_html": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\knowledge_graph.html",
-    "call_graph_html": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\call_graph.html",
-    "graph_data": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\knowledge_graph.json",
-    "native_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\codegraphcontext_graph.json",
-    "report": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\CGC_REPORT.md",
-    "shared_graph_visualization": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\shared_graph.html",
-    "index": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\index.html"
-  },
-  "tool_status": {
-    "CodeGraphContext": {
-      "success": true,
-      "raw_node_count": 140,
-      "raw_edge_count": 203,
-      "exported_edge_count": 203,
-      "truncated": false,
-      "normalization_success": true
+  "routing_policy": "selective",
+  "routing_plan": {
+    "repository": "%USERPROFILE%\\Documents\\code-understanding-project\\sample-python-repository",
+    "policy": "selective",
+    "detected_languages": {
+      "primary_language": "python",
+      "detection_method": "extension_fallback",
+      "total_files": 15,
+      "ignored_files_count": 0,
+      "languages": {
+        "markdown": {
+          "name": "markdown",
+          "file_count": 1,
+          "detection_method": "extension_fallback",
+          "files": [
+            "README.md"
+          ],
+          "confidence": 0.7,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 1
+          }
+        },
+        "python": {
+          "name": "python",
+          "file_count": 11,
+          "detection_method": "extension_fallback",
+          "files": [
+            "src/__init__.py",
+            "src/calculator.py",
+            "src/main.py",
+            "src/models/__init__.py",
+            "src/models/user.py",
+            "src/repositories/__init__.py",
+            "src/repositories/user_repository.py",
+            "src/services/__init__.py",
+            "src/services/user_service.py",
+            "src/utils.py",
+            "tests/test_calculator.py"
+          ],
+          "confidence": 0.95,
+          "supporting_evidence": {
+            "project_markers": [
+              "requirements.txt"
+            ],
+            "file_count": 11
+          }
+        }
+      },
+      "unknown_files": [
+        ".cgcignore",
+        ".graphifyignore",
+        "requirements.txt"
+      ]
     },
-    "Graphify": {
-      "success": true,
-      "raw_node_count": 64,
-      "raw_edge_count": 82,
-      "graph_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\graphify-out\\graph.json",
-      "analysis_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\graphify-out\\.graphify_analysis.json",
-      "normalization_success": true
-    }
+    "required_capabilities": [
+      "graph_generation",
+      "call_relationships",
+      "symbol_extraction"
+    ],
+    "available_analyzers": {
+      "Graphify": {
+        "name": "Graphify",
+        "is_available": true,
+        "reason": "Graphify CLI is available at %USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\.venv\\Scripts\\graphify.exe",
+        "details": {
+          "executable": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\.venv\\Scripts\\graphify.exe"
+        }
+      },
+      "CodeGraphContext": {
+        "name": "CodeGraphContext",
+        "is_available": true,
+        "reason": "CodeGraphContext package and MCP client dependencies are installed and available.",
+        "details": {}
+      },
+      "LSP": {
+        "name": "LSP",
+        "is_available": true,
+        "reason": "LSP available for: python",
+        "details": {
+          "available_servers": {
+            "python": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\.venv\\Scripts\\pyright-langserver.exe"
+          },
+          "missing_servers": {
+            "markdown": "No language server registered"
+          }
+        }
+      }
+    },
+    "selected_analyzers": [
+      "Graphify"
+    ],
+    "reasons": {
+      "Graphify": "Minimum suitable analyzer satisfying graph generation, call relationships, and symbol extraction for detected languages under selective policy."
+    },
+    "scopes": {
+      "Graphify": {
+        "languages": [
+          "markdown",
+          "python"
+        ],
+        "scope": "whole_repository"
+      }
+    },
+    "skipped_analyzers": {
+      "CodeGraphContext": "Not required by the selected routing policy; Graphify already satisfies the required capabilities.",
+      "LSP": "No additional required capability requested."
+    },
+    "unavailable_analyzers": {},
+    "unsupported_capabilities": [],
+    "expected_outputs": [
+      "graphify-out/graph.json"
+    ],
+    "limitations": []
   },
-  "stage_durations_seconds": {
-    "codegraphcontext": 10.00989860000118,
-    "cgc_normalization": 0.2320467000008648,
-    "graphify": 2.783120099998996,
-    "graphify_normalization": 0.032412399999884656,
-    "entry_point_detection": 0.010963300001094467,
-    "merge": 0.07873239999935322,
-    "persistence": 0.05861439999898721
+  "detected_languages": {
+    "primary_language": "python",
+    "detection_method": "extension_fallback",
+    "total_files": 15,
+    "ignored_files_count": 0,
+    "languages": {
+      "markdown": {
+        "name": "markdown",
+        "file_count": 1,
+        "detection_method": "extension_fallback",
+        "files": [
+          "README.md"
+        ],
+        "confidence": 0.7,
+        "supporting_evidence": {
+          "project_markers": [],
+          "file_count": 1
+        }
+      },
+      "python": {
+        "name": "python",
+        "file_count": 11,
+        "detection_method": "extension_fallback",
+        "files": [
+          "src/__init__.py",
+          "src/calculator.py",
+          "src/main.py",
+          "src/models/__init__.py",
+          "src/models/user.py",
+          "src/repositories/__init__.py",
+          "src/repositories/user_repository.py",
+          "src/services/__init__.py",
+          "src/services/user_service.py",
+          "src/utils.py",
+          "tests/test_calculator.py"
+        ],
+        "confidence": 0.95,
+        "supporting_evidence": {
+          "project_markers": [
+            "requirements.txt"
+          ],
+          "file_count": 11
+        }
+      }
+    },
+    "unknown_files": [
+      ".cgcignore",
+      ".graphifyignore",
+      "requirements.txt"
+    ]
   },
-  "shared_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\shared_graph.json",
-  "merge_report": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\merge_report.json"
+  "selected_analyzers": [
+    "Graphify"
+  ],
+  "skipped_analyzers": {
+    "CodeGraphContext": "Not required by the selected routing policy; Graphify already satisfies the required capabilities.",
+    "LSP": "No additional required capability requested."
+  },
+  "unavailable_analyzers": {},
+  "unsupported_capabilities": [],
+  "limitations": [],
+  "expected_outputs": [
+    "graphify-out/graph.json"
+  ]
 }

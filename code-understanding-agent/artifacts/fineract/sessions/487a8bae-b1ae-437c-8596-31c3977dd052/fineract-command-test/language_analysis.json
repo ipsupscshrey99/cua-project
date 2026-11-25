@@ -1,0 +1,45 @@
+{
+  "scope": "fineract-command-test",
+  "languages": {
+    "primary_language": "java",
+    "detection_method": "extension_fallback",
+    "total_files": 18,
+    "ignored_files_count": 0,
+    "languages": {
+      "java": {
+        "name": "java",
+        "file_count": 15,
+        "detection_method": "extension_fallback",
+        "files": [
+          "src/main/java/org/apache/fineract/command/test/CommandBaseTest.java",
+          "src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java",
+          "src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java",
+          "src/main/java/org/apache/fineract/command/test/sample/command/DummyCommand.java",
+          "src/main/java/org/apache/fineract/command/test/sample/command/DummyErrorCommand.java",
+          "src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java",
+          "src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java",
+          "src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java",
+          "src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java",
+          "src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java",
+          "src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java",
+          "src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java",
+          "src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java",
+          "src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java",
+          "src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java"
+        ],
+        "confidence": 0.95,
+        "supporting_evidence": {
+          "project_markers": [
+            "build.gradle"
+          ],
+          "file_count": 15
+        }
+      }
+    },
+    "unknown_files": [
+      ".cgcignore",
+      "build.gradle",
+      "dependencies.gradle"
+    ]
+  }
+}

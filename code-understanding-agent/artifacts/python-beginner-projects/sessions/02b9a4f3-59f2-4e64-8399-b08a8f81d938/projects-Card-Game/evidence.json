@@ -1,0 +1,286 @@
+{
+  "imports": [
+    {
+      "source_file": "projects/Card Game/card.py",
+      "source_line": 1,
+      "symbol": "random",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "from random import shuffle"
+    },
+    {
+      "source_file": "projects/Card Game/card.py",
+      "source_line": 2,
+      "symbol": "re",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "import re"
+    }
+  ],
+  "graph_edges": [
+    {
+      "id": "edge:class:card.py:Card%405-[METHOD]->function:card.py:__gt__%4041",
+      "type": "METHOD",
+      "source": "class:card.py:Card%405",
+      "target": "function:card.py:__gt__%4041",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:card.py:Card%405-[METHOD]->function:card.py:__init__%4026",
+      "type": "METHOD",
+      "source": "class:card.py:Card%405",
+      "target": "function:card.py:__init__%4026",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:card.py:Card%405-[METHOD]->function:card.py:__lt__%4031",
+      "type": "METHOD",
+      "source": "class:card.py:Card%405",
+      "target": "function:card.py:__lt__%4031",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:card.py:Card%405-[METHOD]->function:card.py:__repr__%4051",
+      "type": "METHOD",
+      "source": "class:card.py:Card%405",
+      "target": "function:card.py:__repr__%4051",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:card.py:Deck%4056-[METHOD]->function:card.py:__init__%4057",
+      "type": "METHOD",
+      "source": "class:card.py:Deck%4056",
+      "target": "function:card.py:__init__%4057",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:card.py:Deck%4056-[METHOD]->function:card.py:rm_card%4064",
+      "type": "METHOD",
+      "source": "class:card.py:Deck%4056",
+      "target": "function:card.py:rm_card%4064",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:card.py:Game%4077-[METHOD]->function:card.py:__init__%4078",
+      "type": "METHOD",
+      "source": "class:card.py:Game%4077",
+      "target": "function:card.py:__init__%4078",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:card.py:Game%4077-[METHOD]->function:card.py:display_winner%4092",
+      "type": "METHOD",
+      "source": "class:card.py:Game%4077",
+      "target": "function:card.py:display_winner%4092",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:card.py:Game%4077-[METHOD]->function:card.py:draw%4097",
+      "type": "METHOD",
+      "source": "class:card.py:Game%4077",
+      "target": "function:card.py:draw%4097",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:card.py:Game%4077-[METHOD]->function:card.py:play_game%40102",
+      "type": "METHOD",
+      "source": "class:card.py:Game%4077",
+      "target": "function:card.py:play_game%40102",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:card.py:Game%4077-[METHOD]->function:card.py:winner%40125",
+      "type": "METHOD",
+      "source": "class:card.py:Game%4077",
+      "target": "function:card.py:winner%40125",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:card.py:Player%4070-[METHOD]->function:card.py:__init__%4071",
+      "type": "METHOD",
+      "source": "class:card.py:Player%4070",
+      "target": "function:card.py:__init__%4071",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:card.py:__init__%4057-[CALLS]->class:card.py:Card%405",
+      "type": "CALLS",
+      "source": "function:card.py:__init__%4057",
+      "target": "class:card.py:Card%405",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:card.py:__init__%4078-[CALLS]->class:card.py:Deck%4056",
+      "type": "CALLS",
+      "source": "function:card.py:__init__%4078",
+      "target": "class:card.py:Deck%4056",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:card.py:__init__%4078-[CALLS]->class:card.py:Player%4070",
+      "type": "CALLS",
+      "source": "function:card.py:__init__%4078",
+      "target": "class:card.py:Player%4070",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:card.py:play_game%40102-[CALLS]->function:card.py:display_winner%4092",
+      "type": "CALLS",
+      "source": "function:card.py:play_game%40102",
+      "target": "function:card.py:display_winner%4092",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:card.py:play_game%40102-[CALLS]->function:card.py:draw%4097",
+      "type": "CALLS",
+      "source": "function:card.py:play_game%40102",
+      "target": "function:card.py:draw%4097",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:card.py:play_game%40102-[CALLS]->function:card.py:rm_card%4064",
+      "type": "CALLS",
+      "source": "function:card.py:play_game%40102",
+      "target": "function:card.py:rm_card%4064",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:card.py:play_game%40102-[CALLS]->function:card.py:winner%40125",
+      "type": "CALLS",
+      "source": "function:card.py:play_game%40102",
+      "target": "function:card.py:winner%40125",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[CONTAINS]->class:card.py:Card%405",
+      "type": "CONTAINS",
+      "source": "symbol:card.py:card.py",
+      "target": "class:card.py:Card%405",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[CONTAINS]->class:card.py:Deck%4056",
+      "type": "CONTAINS",
+      "source": "symbol:card.py:card.py",
+      "target": "class:card.py:Deck%4056",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[CONTAINS]->class:card.py:Game%4077",
+      "type": "CONTAINS",
+      "source": "symbol:card.py:card.py",
+      "target": "class:card.py:Game%4077",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[CONTAINS]->class:card.py:Player%4070",
+      "type": "CONTAINS",
+      "source": "symbol:card.py:card.py",
+      "target": "class:card.py:Player%4070",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[IMPORTS]->symbol:unlocated:re%40re",
+      "type": "IMPORTS",
+      "source": "symbol:card.py:card.py",
+      "target": "symbol:unlocated:re%40re",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[IMPORTS_FROM]->symbol:unlocated:random%40random",
+      "type": "IMPORTS_FROM",
+      "source": "symbol:card.py:card.py",
+      "target": "symbol:unlocated:random%40random",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:symbol:card.py:suit%20%2B%20value%20are%20ints-[RATIONALE_FOR]->function:card.py:__init__%4026",
+      "type": "RATIONALE_FOR",
+      "source": "symbol:card.py:suit%20%2B%20value%20are%20ints",
+      "target": "function:card.py:__init__%4026",
+      "sources": [
+        "Graphify"
+      ],
+      "source_facts": []
+    }
+  ]
+}

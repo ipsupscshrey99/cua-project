@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "metadata": {
-    "repository_root": "C:\\Users\\ShreyasRaut\\AppData\\Local\\Temp\\code-understanding-clone-16qyj9d_\\Jarvis-Desktop-Voice-Assistant",
+    "repository_root": "%USERPROFILE%\\AppData\\Local\\Temp\\code-understanding-clone-16qyj9d_\\Jarvis-Desktop-Voice-Assistant",
     "repository_name": "Jarvis-Desktop-Voice-Assistant",
     "analysis_sources": [
       "CodeGraphContext",
@@ -21,8 +21,8 @@
         "success": true,
         "raw_node_count": 24,
         "raw_edge_count": 38,
-        "graph_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\graphify-out\\graph.json",
-        "analysis_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\graphify-out\\.graphify_analysis.json",
+        "graph_path": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\graphify-out\\graph.json",
+        "analysis_path": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\graphify-out\\.graphify_analysis.json",
         "normalization_success": true
       },
       "LSP:python:pyright": {

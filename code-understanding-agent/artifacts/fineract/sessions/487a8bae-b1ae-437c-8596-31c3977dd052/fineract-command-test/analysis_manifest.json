@@ -1,0 +1,249 @@
+{
+  "repository": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\repositories\\apache\\fineract",
+  "analysis_path": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\repositories\\apache\\fineract\\fineract-command-test",
+  "source_url": null,
+  "source_branch": null,
+  "database": "ladybugdb",
+  "integration": "Intelligent Selective Routing Shared Graph",
+  "index_job_id": "7cc7cea7-cd12-40af-a06c-f3e3fa0e4865",
+  "index_status": "completed",
+  "edge_count": 257,
+  "total_edge_count": 257,
+  "graph_truncated": false,
+  "call_edge_count": 10,
+  "total_call_edge_count": 10,
+  "call_graph_truncated": false,
+  "node_count": 177,
+  "edge_limit": 2000,
+  "artifacts": {
+    "knowledge_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\knowledge_graph.mmd",
+    "call_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\call_graph.json",
+    "knowledge_graph_html": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\knowledge_graph.html",
+    "call_graph_html": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\call_graph.html",
+    "graph_data": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\knowledge_graph.json",
+    "native_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\codegraphcontext_graph.json",
+    "report": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\CGC_REPORT.md",
+    "shared_graph_visualization": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\shared_graph.html",
+    "index": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\index.html",
+    "graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\graph.json",
+    "dependency_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\dependency_graph.json",
+    "symbols": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\symbols.json",
+    "external_dependencies": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\external_dependencies.json",
+    "internal_dependencies": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\internal_dependencies.json",
+    "language_analysis": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\language_analysis.json",
+    "evidence": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\evidence.json"
+  },
+  "routing_policy": "selective",
+  "cgc_timeout_seconds": 7200,
+  "routing_plan": {
+    "repository": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\repositories\\apache\\fineract\\fineract-command-test",
+    "policy": "selective",
+    "detected_languages": {
+      "primary_language": "java",
+      "detection_method": "extension_fallback",
+      "total_files": 18,
+      "ignored_files_count": 0,
+      "languages": {
+        "java": {
+          "name": "java",
+          "file_count": 15,
+          "detection_method": "extension_fallback",
+          "files": [
+            "src/main/java/org/apache/fineract/command/test/CommandBaseTest.java",
+            "src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java",
+            "src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java",
+            "src/main/java/org/apache/fineract/command/test/sample/command/DummyCommand.java",
+            "src/main/java/org/apache/fineract/command/test/sample/command/DummyErrorCommand.java",
+            "src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java",
+            "src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java",
+            "src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java",
+            "src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java",
+            "src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java",
+            "src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java",
+            "src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java",
+            "src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java",
+            "src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java",
+            "src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java"
+          ],
+          "confidence": 0.95,
+          "supporting_evidence": {
+            "project_markers": [
+              "build.gradle"
+            ],
+            "file_count": 15
+          }
+        }
+      },
+      "unknown_files": [
+        ".cgcignore",
+        "build.gradle",
+        "dependencies.gradle"
+      ]
+    },
+    "required_capabilities": [
+      "graph_generation",
+      "call_relationships",
+      "symbol_extraction"
+    ],
+    "available_analyzers": {
+      "Graphify": {
+        "name": "Graphify",
+        "is_available": true,
+        "reason": "Graphify CLI is available at %USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe",
+        "details": {
+          "executable": "%USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe"
+        }
+      },
+      "CodeGraphContext": {
+        "name": "CodeGraphContext",
+        "is_available": true,
+        "reason": "CodeGraphContext package and MCP client dependencies are installed and available.",
+        "details": {}
+      }
+    },
+    "selected_analyzers": [
+      "CodeGraphContext"
+    ],
+    "reasons": {
+      "CodeGraphContext": "CodeGraphContext provides verified whole-repository analysis for Java."
+    },
+    "scopes": {
+      "CodeGraphContext": {
+        "languages": [
+          "java"
+        ],
+        "scope": "whole_repository"
+      }
+    },
+    "skipped_analyzers": {
+      "Graphify": "Graphify has no verified support for Java.",
+      "LSP": "Not required by the selected routing policy."
+    },
+    "unavailable_analyzers": {
+      "LSP": "No language servers available for target languages: java"
+    },
+    "unsupported_capabilities": [],
+    "expected_outputs": [
+      "codegraphcontext_graph.json"
+    ],
+    "limitations": []
+  },
+  "detected_languages": {
+    "primary_language": "java",
+    "detection_method": "extension_fallback",
+    "total_files": 18,
+    "ignored_files_count": 0,
+    "languages": {
+      "java": {
+        "name": "java",
+        "file_count": 15,
+        "detection_method": "extension_fallback",
+        "files": [
+          "src/main/java/org/apache/fineract/command/test/CommandBaseTest.java",
+          "src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java",
+          "src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java",
+          "src/main/java/org/apache/fineract/command/test/sample/command/DummyCommand.java",
+          "src/main/java/org/apache/fineract/command/test/sample/command/DummyErrorCommand.java",
+          "src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java",
+          "src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java",
+          "src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java",
+          "src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java",
+          "src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java",
+          "src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java",
+          "src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java",
+          "src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java",
+          "src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java",
+          "src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java"
+        ],
+        "confidence": 0.95,
+        "supporting_evidence": {
+          "project_markers": [
+            "build.gradle"
+          ],
+          "file_count": 15
+        }
+      }
+    },
+    "unknown_files": [
+      ".cgcignore",
+      "build.gradle",
+      "dependencies.gradle"
+    ]
+  },
+  "selected_analyzers": [
+    "CodeGraphContext"
+  ],
+  "skipped_analyzers": {
+    "Graphify": "Graphify has no verified support for Java.",
+    "LSP": "Not required by the selected routing policy."
+  },
+  "unavailable_analyzers": {
+    "LSP": "No language servers available for target languages: java"
+  },
+  "unsupported_capabilities": [],
+  "limitations": [],
+  "tool_status": {
+    "Graphify": {
+      "success": true,
+      "skipped": true,
+      "state": "skipped",
+      "reason": "Graphify has no verified support for Java."
+    },
+    "LSP": {
+      "success": false,
+      "unavailable": true,
+      "state": "unavailable",
+      "reason": "No language servers available for target languages: java"
+    },
+    "CodeGraphContext": {
+      "success": true,
+      "state": "success",
+      "raw_node_count": 177,
+      "raw_edge_count": 257,
+      "exported_edge_count": 257,
+      "truncated": false,
+      "normalization_success": true
+    }
+  },
+  "stage_durations_seconds": {
+    "codegraphcontext": 23.742285899999843,
+    "cgc_normalization": 0.7879599000007147,
+    "entry_point_detection": 0.014271399999415735,
+    "merge": 0.03438500000265776,
+    "persistence": 0.07175030000144034
+  },
+  "lsp": {
+    "enabled": false,
+    "detected_languages": {},
+    "unsupported_languages": [],
+    "source_status": {}
+  },
+  "shared_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\shared_graph.json",
+  "merge_report": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\fineract\\sessions\\487a8bae-b1ae-437c-8596-31c3977dd052\\fineract-command-test\\merge_report.json",
+  "repository_name": "fineract",
+  "selected_module": "fineract-command-test",
+  "selected_path": "fineract-command-test",
+  "scope": {
+    "path": "fineract-command-test",
+    "type": "directory",
+    "source_files": 15,
+    "analyzed_file_count": 15,
+    "skipped_file_count": 7629,
+    "selection_restricted": true,
+    "external_dependency_search": "targeted imports and selected type-name references"
+  },
+  "analysis_started_at": "2026-11-25T09:48:37.233963+00:00",
+  "analysis_duration_seconds": 39.725,
+  "analysis_status": "partial",
+  "selected_tools": [
+    "CodeGraphContext"
+  ],
+  "tool_errors": {
+    "LSP": "No language servers available for target languages: java"
+  },
+  "cross_boundary_reference_search": {
+    "indexed_source_file_count": 7644,
+    "incoming_search_truncated": false,
+    "file_index_truncated": false
+  }
+}

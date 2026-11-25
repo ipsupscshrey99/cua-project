@@ -1,0 +1,2280 @@
+{
+  "analyses": {
+    "LSP:cobol:ibm-zopeneditor-cobol": {
+      "nodes": [
+        {
+          "id": "file:cobol/CUST-REC.cpy",
+          "kind": "file",
+          "name": "CUST-REC.cpy",
+          "file_path": "cobol/CUST-REC.cpy",
+          "properties": {
+            "name": "CUST-REC.cpy",
+            "path": "cobol/CUST-REC.cpy",
+            "kind": "file",
+            "language": "cobol",
+            "diagnostics": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:5:0:01  CUST-DATA.",
+          "kind": "symbol",
+          "name": "01  CUST-DATA.",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 6,
+          "qualified_name": "01  CUST-DATA.",
+          "properties": {
+            "name": "01  CUST-DATA.",
+            "kind": "symbol",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 6,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:6:0:01  CUST-DATA..05 CUST-ID",
+          "kind": "variable",
+          "name": "05 CUST-ID",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 7,
+          "qualified_name": "01  CUST-DATA..05 CUST-ID",
+          "properties": {
+            "name": "05 CUST-ID",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 7,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-ID",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:7:0:01  CUST-DATA..05 CUST-NAME",
+          "kind": "variable",
+          "name": "05 CUST-NAME",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 8,
+          "qualified_name": "01  CUST-DATA..05 CUST-NAME",
+          "properties": {
+            "name": "05 CUST-NAME",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 8,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-NAME",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:8:0:01  CUST-DATA..05 CUST-ADDR",
+          "kind": "variable",
+          "name": "05 CUST-ADDR",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 9,
+          "qualified_name": "01  CUST-DATA..05 CUST-ADDR",
+          "properties": {
+            "name": "05 CUST-ADDR",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 9,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-ADDR",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:9:0:01  CUST-DATA..05 CUST-CITY",
+          "kind": "variable",
+          "name": "05 CUST-CITY",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 10,
+          "qualified_name": "01  CUST-DATA..05 CUST-CITY",
+          "properties": {
+            "name": "05 CUST-CITY",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 10,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-CITY",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:10:0:01  CUST-DATA..05 CUST-STATE",
+          "kind": "variable",
+          "name": "05 CUST-STATE",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 11,
+          "qualified_name": "01  CUST-DATA..05 CUST-STATE",
+          "properties": {
+            "name": "05 CUST-STATE",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 11,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-STATE",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:11:0:01  CUST-DATA..05 CUST-ZIP",
+          "kind": "variable",
+          "name": "05 CUST-ZIP",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 12,
+          "qualified_name": "01  CUST-DATA..05 CUST-ZIP",
+          "properties": {
+            "name": "05 CUST-ZIP",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 12,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-ZIP",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:12:0:01  CUST-DATA..05 CUST-BALANCE",
+          "kind": "variable",
+          "name": "05 CUST-BALANCE",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 13,
+          "qualified_name": "01  CUST-DATA..05 CUST-BALANCE",
+          "properties": {
+            "name": "05 CUST-BALANCE",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 13,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-BALANCE",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:13:0:01  CUST-DATA..05 CUST-STATUS",
+          "kind": "variable",
+          "name": "05 CUST-STATUS",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 14,
+          "qualified_name": "01  CUST-DATA..05 CUST-STATUS",
+          "properties": {
+            "name": "05 CUST-STATUS",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 14,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-STATUS",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:14:0:01  CUST-DATA..05 CUST-STATUS.88 CUST-ACTIVE",
+          "kind": "variable",
+          "name": "88 CUST-ACTIVE",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 15,
+          "qualified_name": "01  CUST-DATA..05 CUST-STATUS.88 CUST-ACTIVE",
+          "properties": {
+            "name": "88 CUST-ACTIVE",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 15,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-STATUS.88 CUST-ACTIVE",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:15:0:01  CUST-DATA..05 CUST-STATUS.88 CUST-INACTIVE",
+          "kind": "variable",
+          "name": "88 CUST-INACTIVE",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 16,
+          "qualified_name": "01  CUST-DATA..05 CUST-STATUS.88 CUST-INACTIVE",
+          "properties": {
+            "name": "88 CUST-INACTIVE",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 16,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-STATUS.88 CUST-INACTIVE",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:16:0:01  CUST-DATA..05 CUST-STATUS.88 CUST-SUSPENDED",
+          "kind": "variable",
+          "name": "88 CUST-SUSPENDED",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 17,
+          "qualified_name": "01  CUST-DATA..05 CUST-STATUS.88 CUST-SUSPENDED",
+          "properties": {
+            "name": "88 CUST-SUSPENDED",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 17,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-STATUS.88 CUST-SUSPENDED",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:17:0:01  CUST-DATA..05 CUST-LAST-UPDATE",
+          "kind": "variable",
+          "name": "05 CUST-LAST-UPDATE",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 18,
+          "qualified_name": "01  CUST-DATA..05 CUST-LAST-UPDATE",
+          "properties": {
+            "name": "05 CUST-LAST-UPDATE",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 18,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-LAST-UPDATE",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:18:0:01  CUST-DATA..05 CUST-PHONE-COUNT",
+          "kind": "variable",
+          "name": "05 CUST-PHONE-COUNT",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 19,
+          "qualified_name": "01  CUST-DATA..05 CUST-PHONE-COUNT",
+          "properties": {
+            "name": "05 CUST-PHONE-COUNT",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 19,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-PHONE-COUNT",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:19:0:01  CUST-DATA..05 CUST-PHONES",
+          "kind": "variable",
+          "name": "05 CUST-PHONES",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 20,
+          "qualified_name": "01  CUST-DATA..05 CUST-PHONES",
+          "properties": {
+            "name": "05 CUST-PHONES",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 20,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-PHONES",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:20:0:01  CUST-DATA..05 CUST-PHONES.10 PHONE-TYPE",
+          "kind": "variable",
+          "name": "10 PHONE-TYPE",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 21,
+          "qualified_name": "01  CUST-DATA..05 CUST-PHONES.10 PHONE-TYPE",
+          "properties": {
+            "name": "10 PHONE-TYPE",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 21,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-PHONES.10 PHONE-TYPE",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:21:0:01  CUST-DATA..05 CUST-PHONES.10 PHONE-TYPE.88 PHONE-HOME",
+          "kind": "variable",
+          "name": "88 PHONE-HOME",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 22,
+          "qualified_name": "01  CUST-DATA..05 CUST-PHONES.10 PHONE-TYPE.88 PHONE-HOME",
+          "properties": {
+            "name": "88 PHONE-HOME",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 22,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-PHONES.10 PHONE-TYPE.88 PHONE-HOME",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:22:0:01  CUST-DATA..05 CUST-PHONES.10 PHONE-TYPE.88 PHONE-WORK",
+          "kind": "variable",
+          "name": "88 PHONE-WORK",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 23,
+          "qualified_name": "01  CUST-DATA..05 CUST-PHONES.10 PHONE-TYPE.88 PHONE-WORK",
+          "properties": {
+            "name": "88 PHONE-WORK",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 23,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-PHONES.10 PHONE-TYPE.88 PHONE-WORK",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:23:0:01  CUST-DATA..05 CUST-PHONES.10 PHONE-TYPE.88 PHONE-MOBILE",
+          "kind": "variable",
+          "name": "88 PHONE-MOBILE",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 24,
+          "qualified_name": "01  CUST-DATA..05 CUST-PHONES.10 PHONE-TYPE.88 PHONE-MOBILE",
+          "properties": {
+            "name": "88 PHONE-MOBILE",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 24,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-PHONES.10 PHONE-TYPE.88 PHONE-MOBILE",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:24:0:01  CUST-DATA..05 CUST-PHONES.10 PHONE-NUMBER",
+          "kind": "variable",
+          "name": "10 PHONE-NUMBER",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 25,
+          "qualified_name": "01  CUST-DATA..05 CUST-PHONES.10 PHONE-NUMBER",
+          "properties": {
+            "name": "10 PHONE-NUMBER",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 25,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 CUST-PHONES.10 PHONE-NUMBER",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUST-REC.cpy:25:0:01  CUST-DATA..05 FILLER",
+          "kind": "variable",
+          "name": "05 FILLER",
+          "file_path": "cobol/CUST-REC.cpy",
+          "line_number": 26,
+          "qualified_name": "01  CUST-DATA..05 FILLER",
+          "properties": {
+            "name": "05 FILLER",
+            "kind": "variable",
+            "path": "cobol/CUST-REC.cpy",
+            "line_number": 26,
+            "column": 0,
+            "qualified_name": "01  CUST-DATA..05 FILLER",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "file:cobol/CUSTMGMT.cbl",
+          "kind": "file",
+          "name": "CUSTMGMT.cbl",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "properties": {
+            "name": "CUSTMGMT.cbl",
+            "path": "cobol/CUSTMGMT.cbl",
+            "kind": "file",
+            "language": "cobol",
+            "diagnostics": [
+              {
+                "range": {
+                  "start": {
+                    "line": 26,
+                    "character": 16
+                  },
+                  "end": {
+                    "line": 26,
+                    "character": 24
+                  }
+                },
+                "severity": 1,
+                "code": 15,
+                "source": "lexing",
+                "message": "Unable to find copybook CUST-REC",
+                "data": [
+                  "Unable to find copybook CUST-REC"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 19,
+                    "character": 29
+                  },
+                  "end": {
+                    "line": 19,
+                    "character": 36
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-ID",
+                "data": [
+                  "Unable to resolve reference to CUST-ID"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 90,
+                    "character": 30
+                  },
+                  "end": {
+                    "line": 90,
+                    "character": 37
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-ID",
+                "data": [
+                  "Unable to resolve reference to CUST-ID"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 111,
+                    "character": 30
+                  },
+                  "end": {
+                    "line": 111,
+                    "character": 37
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-ID",
+                "data": [
+                  "Unable to resolve reference to CUST-ID"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 131,
+                    "character": 30
+                  },
+                  "end": {
+                    "line": 131,
+                    "character": 37
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-ID",
+                "data": [
+                  "Unable to resolve reference to CUST-ID"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 148,
+                    "character": 30
+                  },
+                  "end": {
+                    "line": 148,
+                    "character": 37
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-ID",
+                "data": [
+                  "Unable to resolve reference to CUST-ID"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 156,
+                    "character": 16
+                  },
+                  "end": {
+                    "line": 156,
+                    "character": 25
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-NAME",
+                "data": [
+                  "Unable to resolve reference to CUST-NAME"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 157,
+                    "character": 16
+                  },
+                  "end": {
+                    "line": 157,
+                    "character": 25
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-ADDR",
+                "data": [
+                  "Unable to resolve reference to CUST-ADDR"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 158,
+                    "character": 16
+                  },
+                  "end": {
+                    "line": 158,
+                    "character": 25
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-CITY",
+                "data": [
+                  "Unable to resolve reference to CUST-CITY"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 159,
+                    "character": 16
+                  },
+                  "end": {
+                    "line": 159,
+                    "character": 26
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-STATE",
+                "data": [
+                  "Unable to resolve reference to CUST-STATE"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 160,
+                    "character": 16
+                  },
+                  "end": {
+                    "line": 160,
+                    "character": 24
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-ZIP",
+                "data": [
+                  "Unable to resolve reference to CUST-ZIP"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 161,
+                    "character": 16
+                  },
+                  "end": {
+                    "line": 161,
+                    "character": 28
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-BALANCE",
+                "data": [
+                  "Unable to resolve reference to CUST-BALANCE"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 162,
+                    "character": 16
+                  },
+                  "end": {
+                    "line": 162,
+                    "character": 27
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-STATUS",
+                "data": [
+                  "Unable to resolve reference to CUST-STATUS"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 167,
+                    "character": 35
+                  },
+                  "end": {
+                    "line": 167,
+                    "character": 44
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-NAME",
+                "data": [
+                  "Unable to resolve reference to CUST-NAME"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 168,
+                    "character": 35
+                  },
+                  "end": {
+                    "line": 168,
+                    "character": 44
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-ADDR",
+                "data": [
+                  "Unable to resolve reference to CUST-ADDR"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 169,
+                    "character": 35
+                  },
+                  "end": {
+                    "line": 169,
+                    "character": 44
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-CITY",
+                "data": [
+                  "Unable to resolve reference to CUST-CITY"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 170,
+                    "character": 35
+                  },
+                  "end": {
+                    "line": 170,
+                    "character": 45
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-STATE",
+                "data": [
+                  "Unable to resolve reference to CUST-STATE"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 171,
+                    "character": 35
+                  },
+                  "end": {
+                    "line": 171,
+                    "character": 43
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-ZIP",
+                "data": [
+                  "Unable to resolve reference to CUST-ZIP"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 172,
+                    "character": 35
+                  },
+                  "end": {
+                    "line": 172,
+                    "character": 47
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-BALANCE",
+                "data": [
+                  "Unable to resolve reference to CUST-BALANCE"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 173,
+                    "character": 35
+                  },
+                  "end": {
+                    "line": 173,
+                    "character": 46
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-STATUS",
+                "data": [
+                  "Unable to resolve reference to CUST-STATUS"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 180,
+                    "character": 14
+                  },
+                  "end": {
+                    "line": 180,
+                    "character": 26
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-BALANCE",
+                "data": [
+                  "Unable to resolve reference to CUST-BALANCE"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 182,
+                    "character": 19
+                  },
+                  "end": {
+                    "line": 182,
+                    "character": 31
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-BALANCE",
+                "data": [
+                  "Unable to resolve reference to CUST-BALANCE"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 183,
+                    "character": 48
+                  },
+                  "end": {
+                    "line": 183,
+                    "character": 60
+                  }
+                },
+                "severity": 1,
+                "code": 14,
+                "source": "symbol",
+                "message": "Unable to resolve reference to CUST-BALANCE",
+                "data": [
+                  "Unable to resolve reference to CUST-BALANCE"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 99,
+                    "character": 11
+                  },
+                  "end": {
+                    "line": 100,
+                    "character": 38
+                  }
+                },
+                "severity": 2,
+                "code": 13,
+                "source": "symbol",
+                "message": "Unreachable code",
+                "data": [
+                  "Unreachable code"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 102,
+                    "character": 11
+                  },
+                  "end": {
+                    "line": 106,
+                    "character": 18
+                  }
+                },
+                "severity": 2,
+                "code": 13,
+                "source": "symbol",
+                "message": "Unreachable code",
+                "data": [
+                  "Unreachable code"
+                ]
+              },
+              {
+                "range": {
+                  "start": {
+                    "line": 43,
+                    "character": 11
+                  },
+                  "end": {
+                    "line": 43,
+                    "character": 27
+                  }
+                },
+                "severity": 2,
+                "code": 13,
+                "source": "symbol",
+                "message": "Unused variable",
+                "tags": [
+                  1
+                ],
+                "data": [
+                  "Unused variable"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:8:0:PROGRAM: CUSTMGMT",
+          "kind": "package",
+          "name": "PROGRAM: CUSTMGMT",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 9,
+          "qualified_name": "PROGRAM: CUSTMGMT",
+          "properties": {
+            "name": "PROGRAM: CUSTMGMT",
+            "kind": "package",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 9,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:8:0:PROGRAM: CUSTMGMT.IDENTIFICATION DIVISION.",
+          "kind": "property",
+          "name": "IDENTIFICATION DIVISION.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 9,
+          "qualified_name": "PROGRAM: CUSTMGMT.IDENTIFICATION DIVISION.",
+          "properties": {
+            "name": "IDENTIFICATION DIVISION.",
+            "kind": "property",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 9,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.IDENTIFICATION DIVISION.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:12:0:PROGRAM: CUSTMGMT.ENVIRONMENT DIVISION.",
+          "kind": "interface",
+          "name": "ENVIRONMENT DIVISION.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 13,
+          "qualified_name": "PROGRAM: CUSTMGMT.ENVIRONMENT DIVISION.",
+          "properties": {
+            "name": "ENVIRONMENT DIVISION.",
+            "kind": "interface",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 13,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.ENVIRONMENT DIVISION.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:13:0:PROGRAM: CUSTMGMT.ENVIRONMENT DIVISION..INPUT-OUTPUT SECTION.",
+          "kind": "symbol",
+          "name": "INPUT-OUTPUT SECTION.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 14,
+          "qualified_name": "PROGRAM: CUSTMGMT.ENVIRONMENT DIVISION..INPUT-OUTPUT SECTION.",
+          "properties": {
+            "name": "INPUT-OUTPUT SECTION.",
+            "kind": "symbol",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 14,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.ENVIRONMENT DIVISION..INPUT-OUTPUT SECTION.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:14:0:PROGRAM: CUSTMGMT.ENVIRONMENT DIVISION..INPUT-OUTPUT SECTION..FILE-CONTROL.",
+          "kind": "function",
+          "name": "FILE-CONTROL.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 15,
+          "qualified_name": "PROGRAM: CUSTMGMT.ENVIRONMENT DIVISION..INPUT-OUTPUT SECTION..FILE-CONTROL.",
+          "properties": {
+            "name": "FILE-CONTROL.",
+            "kind": "function",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 15,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.ENVIRONMENT DIVISION..INPUT-OUTPUT SECTION..FILE-CONTROL.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:22:0:PROGRAM: CUSTMGMT.DATA DIVISION.",
+          "kind": "constructor",
+          "name": "DATA DIVISION.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 23,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION.",
+          "properties": {
+            "name": "DATA DIVISION.",
+            "kind": "constructor",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 23,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:23:0:PROGRAM: CUSTMGMT.DATA DIVISION..FILE SECTION.",
+          "kind": "struct",
+          "name": "FILE SECTION.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 24,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..FILE SECTION.",
+          "properties": {
+            "name": "FILE SECTION.",
+            "kind": "struct",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 24,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..FILE SECTION.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:24:0:PROGRAM: CUSTMGMT.DATA DIVISION..FILE SECTION..FD  CUSTOMER-FILE.",
+          "kind": "symbol",
+          "name": "FD  CUSTOMER-FILE.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 25,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..FILE SECTION..FD  CUSTOMER-FILE.",
+          "properties": {
+            "name": "FD  CUSTOMER-FILE.",
+            "kind": "symbol",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 25,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..FILE SECTION..FD  CUSTOMER-FILE.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:25:0:PROGRAM: CUSTMGMT.DATA DIVISION..FILE SECTION..FD  CUSTOMER-FILE..01  CUSTOMER-RECORD.",
+          "kind": "variable",
+          "name": "01  CUSTOMER-RECORD.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 26,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..FILE SECTION..FD  CUSTOMER-FILE..01  CUSTOMER-RECORD.",
+          "properties": {
+            "name": "01  CUSTOMER-RECORD.",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 26,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..FILE SECTION..FD  CUSTOMER-FILE..01  CUSTOMER-RECORD.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:26:0:PROGRAM: CUSTMGMT.DATA DIVISION..FILE SECTION..COPY CUST-REC.",
+          "kind": "namespace",
+          "name": "COPY CUST-REC.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 27,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..FILE SECTION..COPY CUST-REC.",
+          "properties": {
+            "name": "COPY CUST-REC.",
+            "kind": "namespace",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 27,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..FILE SECTION..COPY CUST-REC.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:28:0:PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION.",
+          "kind": "symbol",
+          "name": "WORKING-STORAGE SECTION.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 29,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION.",
+          "properties": {
+            "name": "WORKING-STORAGE SECTION.",
+            "kind": "symbol",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 29,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:29:0:PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-FILE-STATUS",
+          "kind": "symbol",
+          "name": "01  WS-FILE-STATUS",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 30,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-FILE-STATUS",
+          "properties": {
+            "name": "01  WS-FILE-STATUS",
+            "kind": "symbol",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 30,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-FILE-STATUS",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:30:0:PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-FILE-STATUS.88 WS-SUCCESS",
+          "kind": "variable",
+          "name": "88 WS-SUCCESS",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 31,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-FILE-STATUS.88 WS-SUCCESS",
+          "properties": {
+            "name": "88 WS-SUCCESS",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 31,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-FILE-STATUS.88 WS-SUCCESS",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:31:0:PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-FILE-STATUS.88 WS-EOF",
+          "kind": "variable",
+          "name": "88 WS-EOF",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 32,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-FILE-STATUS.88 WS-EOF",
+          "properties": {
+            "name": "88 WS-EOF",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 32,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-FILE-STATUS.88 WS-EOF",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:32:0:PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-FILE-STATUS.88 WS-NOT-FOUND",
+          "kind": "variable",
+          "name": "88 WS-NOT-FOUND",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 33,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-FILE-STATUS.88 WS-NOT-FOUND",
+          "properties": {
+            "name": "88 WS-NOT-FOUND",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 33,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-FILE-STATUS.88 WS-NOT-FOUND",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:33:0:PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-FILE-STATUS.88 WS-DUPLICATE",
+          "kind": "variable",
+          "name": "88 WS-DUPLICATE",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 34,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-FILE-STATUS.88 WS-DUPLICATE",
+          "properties": {
+            "name": "88 WS-DUPLICATE",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 34,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-FILE-STATUS.88 WS-DUPLICATE",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:35:0:PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TRANSACTION-TYPE",
+          "kind": "symbol",
+          "name": "01  WS-TRANSACTION-TYPE",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 36,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TRANSACTION-TYPE",
+          "properties": {
+            "name": "01  WS-TRANSACTION-TYPE",
+            "kind": "symbol",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 36,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TRANSACTION-TYPE",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:36:0:PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TRANSACTION-TYPE.88 WS-ADD",
+          "kind": "variable",
+          "name": "88 WS-ADD",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 37,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TRANSACTION-TYPE.88 WS-ADD",
+          "properties": {
+            "name": "88 WS-ADD",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 37,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TRANSACTION-TYPE.88 WS-ADD",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:37:0:PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TRANSACTION-TYPE.88 WS-UPDATE",
+          "kind": "variable",
+          "name": "88 WS-UPDATE",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 38,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TRANSACTION-TYPE.88 WS-UPDATE",
+          "properties": {
+            "name": "88 WS-UPDATE",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 38,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TRANSACTION-TYPE.88 WS-UPDATE",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:38:0:PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TRANSACTION-TYPE.88 WS-DELETE",
+          "kind": "variable",
+          "name": "88 WS-DELETE",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 39,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TRANSACTION-TYPE.88 WS-DELETE",
+          "properties": {
+            "name": "88 WS-DELETE",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 39,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TRANSACTION-TYPE.88 WS-DELETE",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:39:0:PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TRANSACTION-TYPE.88 WS-INQUIRY",
+          "kind": "variable",
+          "name": "88 WS-INQUIRY",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 40,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TRANSACTION-TYPE.88 WS-INQUIRY",
+          "properties": {
+            "name": "88 WS-INQUIRY",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 40,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TRANSACTION-TYPE.88 WS-INQUIRY",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:41:0:PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-RETURN-CODE",
+          "kind": "variable",
+          "name": "01  WS-RETURN-CODE",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 42,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-RETURN-CODE",
+          "properties": {
+            "name": "01  WS-RETURN-CODE",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 42,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-RETURN-CODE",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:42:0:PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-ERROR-MSG",
+          "kind": "variable",
+          "name": "01  WS-ERROR-MSG",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 43,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-ERROR-MSG",
+          "properties": {
+            "name": "01  WS-ERROR-MSG",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 43,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-ERROR-MSG",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:43:0:PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TOTAL-BALANCE",
+          "kind": "variable",
+          "name": "01  WS-TOTAL-BALANCE",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 44,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TOTAL-BALANCE",
+          "properties": {
+            "name": "01  WS-TOTAL-BALANCE",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 44,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-TOTAL-BALANCE",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:44:0:PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-DISCOUNT-RATE",
+          "kind": "variable",
+          "name": "01  WS-DISCOUNT-RATE",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 45,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-DISCOUNT-RATE",
+          "properties": {
+            "name": "01  WS-DISCOUNT-RATE",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 45,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-DISCOUNT-RATE",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:45:0:PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-DISCOUNT-AMOUNT",
+          "kind": "variable",
+          "name": "01  WS-DISCOUNT-AMOUNT",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 46,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-DISCOUNT-AMOUNT",
+          "properties": {
+            "name": "01  WS-DISCOUNT-AMOUNT",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 46,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..WORKING-STORAGE SECTION..01  WS-DISCOUNT-AMOUNT",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:47:0:PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION.",
+          "kind": "enum",
+          "name": "LINKAGE SECTION.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 48,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION.",
+          "properties": {
+            "name": "LINKAGE SECTION.",
+            "kind": "enum",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 48,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:48:0:PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST.",
+          "kind": "symbol",
+          "name": "01  LS-REQUEST.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 49,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST.",
+          "properties": {
+            "name": "01  LS-REQUEST.",
+            "kind": "symbol",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 49,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:49:0:PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-TRANS-TYPE",
+          "kind": "variable",
+          "name": "05 LS-TRANS-TYPE",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 50,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-TRANS-TYPE",
+          "properties": {
+            "name": "05 LS-TRANS-TYPE",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 50,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-TRANS-TYPE",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:50:0:PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-ID",
+          "kind": "variable",
+          "name": "05 LS-CUST-ID",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 51,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-ID",
+          "properties": {
+            "name": "05 LS-CUST-ID",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 51,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-ID",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:51:0:PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA.",
+          "kind": "variable",
+          "name": "05 LS-CUST-DATA.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 52,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA.",
+          "properties": {
+            "name": "05 LS-CUST-DATA.",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 52,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:52:0:PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-NAME",
+          "kind": "variable",
+          "name": "10 LS-CUST-NAME",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 53,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-NAME",
+          "properties": {
+            "name": "10 LS-CUST-NAME",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 53,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-NAME",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:53:0:PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-ADDR",
+          "kind": "variable",
+          "name": "10 LS-CUST-ADDR",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 54,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-ADDR",
+          "properties": {
+            "name": "10 LS-CUST-ADDR",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 54,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-ADDR",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:54:0:PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-CITY",
+          "kind": "variable",
+          "name": "10 LS-CUST-CITY",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 55,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-CITY",
+          "properties": {
+            "name": "10 LS-CUST-CITY",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 55,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-CITY",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:55:0:PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-STATE",
+          "kind": "variable",
+          "name": "10 LS-CUST-STATE",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 56,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-STATE",
+          "properties": {
+            "name": "10 LS-CUST-STATE",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 56,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-STATE",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:56:0:PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-ZIP",
+          "kind": "variable",
+          "name": "10 LS-CUST-ZIP",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 57,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-ZIP",
+          "properties": {
+            "name": "10 LS-CUST-ZIP",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 57,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-ZIP",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:57:0:PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-BAL",
+          "kind": "variable",
+          "name": "10 LS-CUST-BAL",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 58,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-BAL",
+          "properties": {
+            "name": "10 LS-CUST-BAL",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 58,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-BAL",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:58:0:PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-STATUS",
+          "kind": "variable",
+          "name": "10 LS-CUST-STATUS",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 59,
+          "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-STATUS",
+          "properties": {
+            "name": "10 LS-CUST-STATUS",
+            "kind": "variable",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 59,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.DATA DIVISION..LINKAGE SECTION..01  LS-REQUEST..05 LS-CUST-DATA..10 LS-CUST-STATUS",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:60:0:PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST.",
+          "kind": "symbol",
+          "name": "PROCEDURE DIVISION USING LS-REQUEST.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 61,
+          "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST.",
+          "properties": {
+            "name": "PROCEDURE DIVISION USING LS-REQUEST.",
+            "kind": "symbol",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 61,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:62:0:PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..0000-MAIN.",
+          "kind": "function",
+          "name": "0000-MAIN.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 63,
+          "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..0000-MAIN.",
+          "properties": {
+            "name": "0000-MAIN.",
+            "kind": "function",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 63,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..0000-MAIN.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:89:0:PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..1000-ADD-CUSTOMER.",
+          "kind": "function",
+          "name": "1000-ADD-CUSTOMER.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 90,
+          "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..1000-ADD-CUSTOMER.",
+          "properties": {
+            "name": "1000-ADD-CUSTOMER.",
+            "kind": "function",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 90,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..1000-ADD-CUSTOMER.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:107:0:PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..1000-EXIT.",
+          "kind": "function",
+          "name": "1000-EXIT.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 108,
+          "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..1000-EXIT.",
+          "properties": {
+            "name": "1000-EXIT.",
+            "kind": "function",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 108,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..1000-EXIT.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:110:0:PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..2000-UPDATE-CUSTOMER.",
+          "kind": "function",
+          "name": "2000-UPDATE-CUSTOMER.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 111,
+          "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..2000-UPDATE-CUSTOMER.",
+          "properties": {
+            "name": "2000-UPDATE-CUSTOMER.",
+            "kind": "function",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 111,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..2000-UPDATE-CUSTOMER.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:127:0:PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..2000-EXIT.",
+          "kind": "function",
+          "name": "2000-EXIT.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 128,
+          "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..2000-EXIT.",
+          "properties": {
+            "name": "2000-EXIT.",
+            "kind": "function",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 128,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..2000-EXIT.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:130:0:PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..3000-DELETE-CUSTOMER.",
+          "kind": "function",
+          "name": "3000-DELETE-CUSTOMER.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 131,
+          "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..3000-DELETE-CUSTOMER.",
+          "properties": {
+            "name": "3000-DELETE-CUSTOMER.",
+            "kind": "function",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 131,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..3000-DELETE-CUSTOMER.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:144:0:PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..3000-EXIT.",
+          "kind": "function",
+          "name": "3000-EXIT.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 145,
+          "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..3000-EXIT.",
+          "properties": {
+            "name": "3000-EXIT.",
+            "kind": "function",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 145,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..3000-EXIT.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:147:0:PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..4000-INQUIRE-CUSTOMER.",
+          "kind": "function",
+          "name": "4000-INQUIRE-CUSTOMER.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 148,
+          "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..4000-INQUIRE-CUSTOMER.",
+          "properties": {
+            "name": "4000-INQUIRE-CUSTOMER.",
+            "kind": "function",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 148,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..4000-INQUIRE-CUSTOMER.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:163:0:PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..4000-EXIT.",
+          "kind": "function",
+          "name": "4000-EXIT.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 164,
+          "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..4000-EXIT.",
+          "properties": {
+            "name": "4000-EXIT.",
+            "kind": "function",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 164,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..4000-EXIT.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:166:0:PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..5000-POPULATE-RECORD.",
+          "kind": "function",
+          "name": "5000-POPULATE-RECORD.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 167,
+          "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..5000-POPULATE-RECORD.",
+          "properties": {
+            "name": "5000-POPULATE-RECORD.",
+            "kind": "function",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 167,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..5000-POPULATE-RECORD.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        },
+        {
+          "id": "cobol/CUSTMGMT.cbl:179:0:PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..6000-APPLY-DISCOUNT.",
+          "kind": "function",
+          "name": "6000-APPLY-DISCOUNT.",
+          "file_path": "cobol/CUSTMGMT.cbl",
+          "line_number": 180,
+          "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..6000-APPLY-DISCOUNT.",
+          "properties": {
+            "name": "6000-APPLY-DISCOUNT.",
+            "kind": "function",
+            "path": "cobol/CUSTMGMT.cbl",
+            "line_number": 180,
+            "column": 0,
+            "qualified_name": "PROGRAM: CUSTMGMT.PROCEDURE DIVISION USING LS-REQUEST..6000-APPLY-DISCOUNT.",
+            "language": "cobol",
+            "definitions": [],
+            "references": []
+          }
+        }
+      ],
+      "edges": [],
+      "invalid_records": [],
+      "unmatched_records": [],
+      "analysis": {
+        "language": "cobol",
+        "server": "ibm-zopeneditor-cobol",
+        "features": {
+          "document_symbols": true,
+          "definitions": true,
+          "references": true,
+          "diagnostics": true,
+          "call_hierarchy": false
+        },
+        "feature_errors": [],
+        "unreadable_files": [],
+        "diagnostic_count": 26,
+        "document_count": 2
+      }
+    },
+    "LSP:jcl:ibm-zopeneditor-jcl": {
+      "nodes": [
+        {
+          "id": "file:jcl/CUSTBAT.jcl",
+          "kind": "file",
+          "name": "CUSTBAT.jcl",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "properties": {
+            "name": "CUSTBAT.jcl",
+            "path": "jcl/CUSTBAT.jcl",
+            "kind": "file",
+            "language": "jcl",
+            "diagnostics": []
+          }
+        },
+        {
+          "id": "jcl/CUSTBAT.jcl:0:0:CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,",
+          "kind": "symbol",
+          "name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "line_number": 1,
+          "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,",
+          "properties": {
+            "name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,",
+            "kind": "symbol",
+            "path": "jcl/CUSTBAT.jcl",
+            "line_number": 1,
+            "column": 0,
+            "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,",
+            "language": "jcl"
+          }
+        },
+        {
+          "id": "jcl/CUSTBAT.jcl:11:0:CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD",
+          "kind": "interface",
+          "name": "STEP1    EXEC PGM=CUSTLOAD",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "line_number": 12,
+          "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD",
+          "properties": {
+            "name": "STEP1    EXEC PGM=CUSTLOAD",
+            "kind": "interface",
+            "path": "jcl/CUSTBAT.jcl",
+            "line_number": 12,
+            "column": 0,
+            "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD",
+            "language": "jcl"
+          }
+        },
+        {
+          "id": "jcl/CUSTBAT.jcl:12:0:CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD.STEPLIB  DD DSN=PROD.LOADLIB,DISP=SHR",
+          "kind": "field",
+          "name": "STEPLIB  DD DSN=PROD.LOADLIB,DISP=SHR",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "line_number": 13,
+          "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD.STEPLIB  DD DSN=PROD.LOADLIB,DISP=SHR",
+          "properties": {
+            "name": "STEPLIB  DD DSN=PROD.LOADLIB,DISP=SHR",
+            "kind": "field",
+            "path": "jcl/CUSTBAT.jcl",
+            "line_number": 13,
+            "column": 0,
+            "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD.STEPLIB  DD DSN=PROD.LOADLIB,DISP=SHR",
+            "language": "jcl"
+          }
+        },
+        {
+          "id": "jcl/CUSTBAT.jcl:13:0:CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD.INPUT    DD DSN=PROD.CUST.DAILY.UPDATES,DISP=SHR",
+          "kind": "field",
+          "name": "INPUT    DD DSN=PROD.CUST.DAILY.UPDATES,DISP=SHR",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "line_number": 14,
+          "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD.INPUT    DD DSN=PROD.CUST.DAILY.UPDATES,DISP=SHR",
+          "properties": {
+            "name": "INPUT    DD DSN=PROD.CUST.DAILY.UPDATES,DISP=SHR",
+            "kind": "field",
+            "path": "jcl/CUSTBAT.jcl",
+            "line_number": 14,
+            "column": 0,
+            "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD.INPUT    DD DSN=PROD.CUST.DAILY.UPDATES,DISP=SHR",
+            "language": "jcl"
+          }
+        },
+        {
+          "id": "jcl/CUSTBAT.jcl:14:0:CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD.MASTER   DD DSN=PROD.CUST.MASTER,DISP=OLD",
+          "kind": "field",
+          "name": "MASTER   DD DSN=PROD.CUST.MASTER,DISP=OLD",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "line_number": 15,
+          "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD.MASTER   DD DSN=PROD.CUST.MASTER,DISP=OLD",
+          "properties": {
+            "name": "MASTER   DD DSN=PROD.CUST.MASTER,DISP=OLD",
+            "kind": "field",
+            "path": "jcl/CUSTBAT.jcl",
+            "line_number": 15,
+            "column": 0,
+            "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD.MASTER   DD DSN=PROD.CUST.MASTER,DISP=OLD",
+            "language": "jcl"
+          }
+        },
+        {
+          "id": "jcl/CUSTBAT.jcl:15:0:CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD.SYSOUT   DD SYSOUT=*",
+          "kind": "field",
+          "name": "SYSOUT   DD SYSOUT=*",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "line_number": 16,
+          "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD.SYSOUT   DD SYSOUT=*",
+          "properties": {
+            "name": "SYSOUT   DD SYSOUT=*",
+            "kind": "field",
+            "path": "jcl/CUSTBAT.jcl",
+            "line_number": 16,
+            "column": 0,
+            "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD.SYSOUT   DD SYSOUT=*",
+            "language": "jcl"
+          }
+        },
+        {
+          "id": "jcl/CUSTBAT.jcl:16:0:CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD.SYSPRINT DD SYSOUT=*",
+          "kind": "field",
+          "name": "SYSPRINT DD SYSOUT=*",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "line_number": 17,
+          "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD.SYSPRINT DD SYSOUT=*",
+          "properties": {
+            "name": "SYSPRINT DD SYSOUT=*",
+            "kind": "field",
+            "path": "jcl/CUSTBAT.jcl",
+            "line_number": 17,
+            "column": 0,
+            "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP1    EXEC PGM=CUSTLOAD.SYSPRINT DD SYSOUT=*",
+            "language": "jcl"
+          }
+        },
+        {
+          "id": "jcl/CUSTBAT.jcl:21:0:CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP2    EXEC PGM=CUSTVAL,COND=(0,NE,STEP1)",
+          "kind": "interface",
+          "name": "STEP2    EXEC PGM=CUSTVAL,COND=(0,NE,STEP1)",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "line_number": 22,
+          "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP2    EXEC PGM=CUSTVAL,COND=(0,NE,STEP1)",
+          "properties": {
+            "name": "STEP2    EXEC PGM=CUSTVAL,COND=(0,NE,STEP1)",
+            "kind": "interface",
+            "path": "jcl/CUSTBAT.jcl",
+            "line_number": 22,
+            "column": 0,
+            "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP2    EXEC PGM=CUSTVAL,COND=(0,NE,STEP1)",
+            "language": "jcl"
+          }
+        },
+        {
+          "id": "jcl/CUSTBAT.jcl:22:0:CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP2    EXEC PGM=CUSTVAL,COND=(0,NE,STEP1).STEPLIB  DD DSN=PROD.LOADLIB,DISP=SHR",
+          "kind": "field",
+          "name": "STEPLIB  DD DSN=PROD.LOADLIB,DISP=SHR",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "line_number": 23,
+          "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP2    EXEC PGM=CUSTVAL,COND=(0,NE,STEP1).STEPLIB  DD DSN=PROD.LOADLIB,DISP=SHR",
+          "properties": {
+            "name": "STEPLIB  DD DSN=PROD.LOADLIB,DISP=SHR",
+            "kind": "field",
+            "path": "jcl/CUSTBAT.jcl",
+            "line_number": 23,
+            "column": 0,
+            "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP2    EXEC PGM=CUSTVAL,COND=(0,NE,STEP1).STEPLIB  DD DSN=PROD.LOADLIB,DISP=SHR",
+            "language": "jcl"
+          }
+        },
+        {
+          "id": "jcl/CUSTBAT.jcl:23:0:CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP2    EXEC PGM=CUSTVAL,COND=(0,NE,STEP1).INPUT    DD DSN=PROD.CUST.MASTER,DISP=SHR",
+          "kind": "field",
+          "name": "INPUT    DD DSN=PROD.CUST.MASTER,DISP=SHR",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "line_number": 24,
+          "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP2    EXEC PGM=CUSTVAL,COND=(0,NE,STEP1).INPUT    DD DSN=PROD.CUST.MASTER,DISP=SHR",
+          "properties": {
+            "name": "INPUT    DD DSN=PROD.CUST.MASTER,DISP=SHR",
+            "kind": "field",
+            "path": "jcl/CUSTBAT.jcl",
+            "line_number": 24,
+            "column": 0,
+            "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP2    EXEC PGM=CUSTVAL,COND=(0,NE,STEP1).INPUT    DD DSN=PROD.CUST.MASTER,DISP=SHR",
+            "language": "jcl"
+          }
+        },
+        {
+          "id": "jcl/CUSTBAT.jcl:24:0:CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP2    EXEC PGM=CUSTVAL,COND=(0,NE,STEP1).ERRFILE  DD DSN=PROD.CUST.ERRORS,DISP=(NEW,CATLG),",
+          "kind": "field",
+          "name": "ERRFILE  DD DSN=PROD.CUST.ERRORS,DISP=(NEW,CATLG),",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "line_number": 25,
+          "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP2    EXEC PGM=CUSTVAL,COND=(0,NE,STEP1).ERRFILE  DD DSN=PROD.CUST.ERRORS,DISP=(NEW,CATLG),",
+          "properties": {
+            "name": "ERRFILE  DD DSN=PROD.CUST.ERRORS,DISP=(NEW,CATLG),",
+            "kind": "field",
+            "path": "jcl/CUSTBAT.jcl",
+            "line_number": 25,
+            "column": 0,
+            "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP2    EXEC PGM=CUSTVAL,COND=(0,NE,STEP1).ERRFILE  DD DSN=PROD.CUST.ERRORS,DISP=(NEW,CATLG),",
+            "language": "jcl"
+          }
+        },
+        {
+          "id": "jcl/CUSTBAT.jcl:26:0:CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP2    EXEC PGM=CUSTVAL,COND=(0,NE,STEP1).SYSOUT   DD SYSOUT=*",
+          "kind": "field",
+          "name": "SYSOUT   DD SYSOUT=*",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "line_number": 27,
+          "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP2    EXEC PGM=CUSTVAL,COND=(0,NE,STEP1).SYSOUT   DD SYSOUT=*",
+          "properties": {
+            "name": "SYSOUT   DD SYSOUT=*",
+            "kind": "field",
+            "path": "jcl/CUSTBAT.jcl",
+            "line_number": 27,
+            "column": 0,
+            "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP2    EXEC PGM=CUSTVAL,COND=(0,NE,STEP1).SYSOUT   DD SYSOUT=*",
+            "language": "jcl"
+          }
+        },
+        {
+          "id": "jcl/CUSTBAT.jcl:31:0:CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP3    EXEC PGM=CUSTRPT,COND=(4,LT,STEP2)",
+          "kind": "interface",
+          "name": "STEP3    EXEC PGM=CUSTRPT,COND=(4,LT,STEP2)",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "line_number": 32,
+          "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP3    EXEC PGM=CUSTRPT,COND=(4,LT,STEP2)",
+          "properties": {
+            "name": "STEP3    EXEC PGM=CUSTRPT,COND=(4,LT,STEP2)",
+            "kind": "interface",
+            "path": "jcl/CUSTBAT.jcl",
+            "line_number": 32,
+            "column": 0,
+            "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP3    EXEC PGM=CUSTRPT,COND=(4,LT,STEP2)",
+            "language": "jcl"
+          }
+        },
+        {
+          "id": "jcl/CUSTBAT.jcl:32:0:CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP3    EXEC PGM=CUSTRPT,COND=(4,LT,STEP2).STEPLIB  DD DSN=PROD.LOADLIB,DISP=SHR",
+          "kind": "field",
+          "name": "STEPLIB  DD DSN=PROD.LOADLIB,DISP=SHR",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "line_number": 33,
+          "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP3    EXEC PGM=CUSTRPT,COND=(4,LT,STEP2).STEPLIB  DD DSN=PROD.LOADLIB,DISP=SHR",
+          "properties": {
+            "name": "STEPLIB  DD DSN=PROD.LOADLIB,DISP=SHR",
+            "kind": "field",
+            "path": "jcl/CUSTBAT.jcl",
+            "line_number": 33,
+            "column": 0,
+            "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP3    EXEC PGM=CUSTRPT,COND=(4,LT,STEP2).STEPLIB  DD DSN=PROD.LOADLIB,DISP=SHR",
+            "language": "jcl"
+          }
+        },
+        {
+          "id": "jcl/CUSTBAT.jcl:33:0:CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP3    EXEC PGM=CUSTRPT,COND=(4,LT,STEP2).INPUT    DD DSN=PROD.CUST.MASTER,DISP=SHR",
+          "kind": "field",
+          "name": "INPUT    DD DSN=PROD.CUST.MASTER,DISP=SHR",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "line_number": 34,
+          "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP3    EXEC PGM=CUSTRPT,COND=(4,LT,STEP2).INPUT    DD DSN=PROD.CUST.MASTER,DISP=SHR",
+          "properties": {
+            "name": "INPUT    DD DSN=PROD.CUST.MASTER,DISP=SHR",
+            "kind": "field",
+            "path": "jcl/CUSTBAT.jcl",
+            "line_number": 34,
+            "column": 0,
+            "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP3    EXEC PGM=CUSTRPT,COND=(4,LT,STEP2).INPUT    DD DSN=PROD.CUST.MASTER,DISP=SHR",
+            "language": "jcl"
+          }
+        },
+        {
+          "id": "jcl/CUSTBAT.jcl:34:0:CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP3    EXEC PGM=CUSTRPT,COND=(4,LT,STEP2).REPORT   DD SYSOUT=*,DCB=(RECFM=FBA,LRECL=133)",
+          "kind": "field",
+          "name": "REPORT   DD SYSOUT=*,DCB=(RECFM=FBA,LRECL=133)",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "line_number": 35,
+          "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP3    EXEC PGM=CUSTRPT,COND=(4,LT,STEP2).REPORT   DD SYSOUT=*,DCB=(RECFM=FBA,LRECL=133)",
+          "properties": {
+            "name": "REPORT   DD SYSOUT=*,DCB=(RECFM=FBA,LRECL=133)",
+            "kind": "field",
+            "path": "jcl/CUSTBAT.jcl",
+            "line_number": 35,
+            "column": 0,
+            "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP3    EXEC PGM=CUSTRPT,COND=(4,LT,STEP2).REPORT   DD SYSOUT=*,DCB=(RECFM=FBA,LRECL=133)",
+            "language": "jcl"
+          }
+        },
+        {
+          "id": "jcl/CUSTBAT.jcl:35:0:CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP3    EXEC PGM=CUSTRPT,COND=(4,LT,STEP2).SYSOUT   DD SYSOUT=*",
+          "kind": "field",
+          "name": "SYSOUT   DD SYSOUT=*",
+          "file_path": "jcl/CUSTBAT.jcl",
+          "line_number": 36,
+          "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP3    EXEC PGM=CUSTRPT,COND=(4,LT,STEP2).SYSOUT   DD SYSOUT=*",
+          "properties": {
+            "name": "SYSOUT   DD SYSOUT=*",
+            "kind": "field",
+            "path": "jcl/CUSTBAT.jcl",
+            "line_number": 36,
+            "column": 0,
+            "qualified_name": "CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,.STEP3    EXEC PGM=CUSTRPT,COND=(4,LT,STEP2).SYSOUT   DD SYSOUT=*",
+            "language": "jcl"
+          }
+        }
+      ],
+      "edges": [],
+      "invalid_records": [],
+      "unmatched_records": [],
+      "analysis": {
+        "language": "jcl",
+        "server": "ibm-zopeneditor-jcl",
+        "features": {
+          "document_symbols": true,
+          "definitions": false,
+          "references": false,
+          "diagnostics": true,
+          "call_hierarchy": false
+        },
+        "feature_errors": [],
+        "unreadable_files": [],
+        "diagnostic_count": 0,
+        "document_count": 1
+      }
+    }
+  },
+  "tool_status": {
+    "LSP:cobol:ibm-zopeneditor-cobol": {
+      "success": true,
+      "server": "ibm-zopeneditor-cobol",
+      "file_count": 2,
+      "node_count": 73,
+      "edge_count": 0,
+      "diagnostic_count": 26,
+      "capabilities": {
+        "document_symbols": true,
+        "definitions": true,
+        "references": true,
+        "diagnostics": true,
+        "call_hierarchy": false
+      },
+      "feature_errors": [],
+      "unreadable_files": [],
+      "unsupported_capabilities": [
+        "call_hierarchy"
+      ],
+      "partial": true
+    },
+    "LSP:jcl:ibm-zopeneditor-jcl": {
+      "success": true,
+      "server": "ibm-zopeneditor-jcl",
+      "file_count": 1,
+      "node_count": 18,
+      "edge_count": 0,
+      "diagnostic_count": 0,
+      "capabilities": {
+        "document_symbols": true,
+        "definitions": false,
+        "references": false,
+        "diagnostics": true,
+        "call_hierarchy": false
+      },
+      "feature_errors": [],
+      "unreadable_files": [],
+      "unsupported_capabilities": [
+        "definitions",
+        "references",
+        "call_hierarchy"
+      ],
+      "partial": true
+    }
+  },
+  "detected_languages": {
+    "cobol": {
+      "file_count": 2,
+      "project_markers": []
+    },
+    "jcl": {
+      "file_count": 1,
+      "project_markers": []
+    }
+  },
+  "unsupported_languages": []
+}

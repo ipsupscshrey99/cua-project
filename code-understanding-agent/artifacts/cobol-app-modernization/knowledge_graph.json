@@ -1,0 +1,2670 @@
+{
+  "nodes": [
+    "/src/main.tsx",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/ISSUE_TEMPLATE",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/ISSUE_TEMPLATE/cobol-conversion.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/ISSUE_TEMPLATE/jcl-migration.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/ISSUE_TEMPLATE/ui-conversion.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents/cobol-analyzer.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents/cobol-to-java-converter.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents/jcl-migrator.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents/migration-reviewer.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents/react-scaffolder.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/copilot-instructions.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/copilot-setup-steps.yml",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/dependabot.yml",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/cobol-parser",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/cobol-parser/SKILL.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/copybook-mapper",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/copybook-mapper/SKILL.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/test-parity",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/test-parity/SKILL.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/vsam-to-sql",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/vsam-to-sql/SKILL.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/workflows",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/workflows/ci.yml",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/workflows/dependency-audit.yml",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/workflows/docs-lint.yml",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/workflows/validate-metadata.yml",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.gitignore",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/QUICKSTART.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/README.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/architecture-diagram.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/copilot-config",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/copilot-config/copilot-instructions.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/copilot-config/copilot-setup-steps.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents/cobol-analyzer.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents/cobol-to-java-converter.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents/jcl-migrator.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents/migration-reviewer.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents/react-scaffolder.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-skills",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-skills/cobol-parser-skill.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-skills/copybook-mapper-skill.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-skills/test-parity-skill.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-skills/vsam-to-sql-skill.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/data",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/data/copybook-catalog.json",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/data/data-dictionary.json",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/data/jcl-catalog.json",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/data/program-inventory.json",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/governance",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/governance/contribution-guide.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/governance/definition-of-done.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/governance/migration-kpis.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/runbooks",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/runbooks/metadata-refresh.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/runbooks/parity-triage.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/runbooks/rollback-strategy.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/troubleshooting.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/mcp-servers",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/mcp-servers/mainframe-context",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/mcp-servers/mainframe-context-server.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/mcp-servers/mainframe-context/package-lock.json",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/mcp-servers/mainframe-context/package.json",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-1-discovery.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-2-cobol-to-java.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-3-jcl-migration.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-4-ui-modernization.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-5-data-migration.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-6-testing-validation.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/cobol-to-java-prompts.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/data-migration-prompts.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/discovery-prompts.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/jcl-migration-prompts.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/react-ui-prompts.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/testing-prompts.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/orchestration",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/orchestration/customer-batch.yml",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/parity",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/parity/README.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/parity/parity-report-template.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react/index.html",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react/package.json",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react/tsconfig.json",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react/tsconfig.node.json",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/sql",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/sql/data-mapping.md",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/bootstrap.ps1",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/bootstrap.sh",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/scan-codebase.py",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+    "%USERPROFILE%\\Desktop\\code-understanding-project\\cobol-app-modernization\\samples\\expected-output\\java\\pom.xml",
+    "re"
+  ],
+  "node_details": [
+    {
+      "id": "node-d39a0a984f58",
+      "name": "cobol-app-modernization",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization",
+      "kind": "Repository",
+      "line_number": null,
+      "properties": {
+        "name": "cobol-app-modernization",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization",
+        "is_dependency": false,
+        "indexed_at": "2026-11-17T09:08:21.590831+00:00",
+        "commit_hash": "e197b8c36ef614c0da1f73799f86bf5dc5be9249"
+      }
+    },
+    {
+      "id": "node-33062d22c6d7",
+      "name": ".github",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": ".github",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github"
+      }
+    },
+    {
+      "id": "node-e0674c9b7f4d",
+      "name": ".gitignore",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.gitignore",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": ".gitignore",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.gitignore",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-4eeb93d5d691",
+      "name": "QUICKSTART.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/QUICKSTART.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "QUICKSTART.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/QUICKSTART.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-68200dd6601d",
+      "name": "README.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/README.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "README.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/README.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-d9a3d226821b",
+      "name": "architecture-diagram.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/architecture-diagram.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "architecture-diagram.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/architecture-diagram.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-2e83389a015a",
+      "name": "copilot-config",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/copilot-config",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "copilot-config",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/copilot-config"
+      }
+    },
+    {
+      "id": "node-0bf138ed2bb2",
+      "name": "custom-agents",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "custom-agents",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents"
+      }
+    },
+    {
+      "id": "node-cfaae70cf0b5",
+      "name": "custom-skills",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-skills",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "custom-skills",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-skills"
+      }
+    },
+    {
+      "id": "node-8cba7f068b5f",
+      "name": "data",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/data",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "data",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/data"
+      }
+    },
+    {
+      "id": "node-fea5631ba969",
+      "name": "docs",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "docs",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs"
+      }
+    },
+    {
+      "id": "node-c08b8db1568b",
+      "name": "mcp-servers",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/mcp-servers",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "mcp-servers",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/mcp-servers"
+      }
+    },
+    {
+      "id": "node-8c30f390b40d",
+      "name": "phases",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "phases",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases"
+      }
+    },
+    {
+      "id": "node-def039e408fe",
+      "name": "prompt-library",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "prompt-library",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library"
+      }
+    },
+    {
+      "id": "node-ac759e186fa8",
+      "name": "samples",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "samples",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples"
+      }
+    },
+    {
+      "id": "node-28e5733c516a",
+      "name": "scripts",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "scripts",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts"
+      }
+    },
+    {
+      "id": "node-85b9279e77a0",
+      "name": "ISSUE_TEMPLATE",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/ISSUE_TEMPLATE",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "ISSUE_TEMPLATE",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/ISSUE_TEMPLATE"
+      }
+    },
+    {
+      "id": "node-4a2659708953",
+      "name": "agents",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "agents",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents"
+      }
+    },
+    {
+      "id": "node-9363691ea796",
+      "name": "copilot-instructions.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/copilot-instructions.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "copilot-instructions.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/copilot-instructions.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-ed9918dc636a",
+      "name": "copilot-setup-steps.yml",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/copilot-setup-steps.yml",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "copilot-setup-steps.yml",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/copilot-setup-steps.yml",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-d77e8a43ab70",
+      "name": "dependabot.yml",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/dependabot.yml",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "dependabot.yml",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/dependabot.yml",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-6c93cab951ef",
+      "name": "skills",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "skills",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills"
+      }
+    },
+    {
+      "id": "node-20b65287e381",
+      "name": "workflows",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/workflows",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "workflows",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/workflows"
+      }
+    },
+    {
+      "id": "node-8cbfcf8a40cf",
+      "name": "cobol-conversion.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/ISSUE_TEMPLATE/cobol-conversion.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "cobol-conversion.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/ISSUE_TEMPLATE/cobol-conversion.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-798c6ea3e0de",
+      "name": "jcl-migration.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/ISSUE_TEMPLATE/jcl-migration.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "jcl-migration.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/ISSUE_TEMPLATE/jcl-migration.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-ef6b1eb5ad1d",
+      "name": "ui-conversion.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/ISSUE_TEMPLATE/ui-conversion.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "ui-conversion.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/ISSUE_TEMPLATE/ui-conversion.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-1283a9668d01",
+      "name": "cobol-analyzer.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents/cobol-analyzer.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "cobol-analyzer.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents/cobol-analyzer.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-1ca8f5a84f99",
+      "name": "cobol-to-java-converter.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents/cobol-to-java-converter.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "cobol-to-java-converter.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents/cobol-to-java-converter.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-154025e992ea",
+      "name": "jcl-migrator.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents/jcl-migrator.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "jcl-migrator.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents/jcl-migrator.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-5baf82a4215b",
+      "name": "migration-reviewer.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents/migration-reviewer.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "migration-reviewer.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents/migration-reviewer.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-c06e6b3f5a1a",
+      "name": "react-scaffolder.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents/react-scaffolder.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "react-scaffolder.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/agents/react-scaffolder.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-17a35d3a5e75",
+      "name": "cobol-parser",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/cobol-parser",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "cobol-parser",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/cobol-parser"
+      }
+    },
+    {
+      "id": "node-8d0c00e28c78",
+      "name": "copybook-mapper",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/copybook-mapper",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "copybook-mapper",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/copybook-mapper"
+      }
+    },
+    {
+      "id": "node-7f3eb2d6f7a0",
+      "name": "test-parity",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/test-parity",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "test-parity",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/test-parity"
+      }
+    },
+    {
+      "id": "node-d02908b9b094",
+      "name": "vsam-to-sql",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/vsam-to-sql",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "vsam-to-sql",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/vsam-to-sql"
+      }
+    },
+    {
+      "id": "node-fc40a8a1bb24",
+      "name": "SKILL.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/cobol-parser/SKILL.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "SKILL.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/cobol-parser/SKILL.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-f5be5d61d39b",
+      "name": "SKILL.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/copybook-mapper/SKILL.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "SKILL.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/copybook-mapper/SKILL.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-17123b97fbcf",
+      "name": "SKILL.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/test-parity/SKILL.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "SKILL.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/test-parity/SKILL.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-0dfd21e699e5",
+      "name": "SKILL.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/vsam-to-sql/SKILL.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "SKILL.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/skills/vsam-to-sql/SKILL.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-01aca9aa90f7",
+      "name": "ci.yml",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/workflows/ci.yml",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "ci.yml",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/workflows/ci.yml",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-7f8cac4da218",
+      "name": "dependency-audit.yml",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/workflows/dependency-audit.yml",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "dependency-audit.yml",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/workflows/dependency-audit.yml",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-645daaef3949",
+      "name": "docs-lint.yml",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/workflows/docs-lint.yml",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "docs-lint.yml",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/workflows/docs-lint.yml",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-7d59bf3210e5",
+      "name": "validate-metadata.yml",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/workflows/validate-metadata.yml",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "validate-metadata.yml",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/.github/workflows/validate-metadata.yml",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-08bce368b77c",
+      "name": "copilot-instructions.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/copilot-config/copilot-instructions.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "copilot-instructions.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/copilot-config/copilot-instructions.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-c657f6a639d6",
+      "name": "copilot-setup-steps.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/copilot-config/copilot-setup-steps.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "copilot-setup-steps.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/copilot-config/copilot-setup-steps.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-a904e42f9dd0",
+      "name": "cobol-analyzer.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents/cobol-analyzer.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "cobol-analyzer.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents/cobol-analyzer.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-b4f648e18ca4",
+      "name": "cobol-to-java-converter.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents/cobol-to-java-converter.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "cobol-to-java-converter.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents/cobol-to-java-converter.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-e67b9c1f4c7b",
+      "name": "jcl-migrator.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents/jcl-migrator.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "jcl-migrator.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents/jcl-migrator.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-2bc3a34f77e7",
+      "name": "migration-reviewer.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents/migration-reviewer.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "migration-reviewer.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents/migration-reviewer.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-f1b19f05e439",
+      "name": "react-scaffolder.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents/react-scaffolder.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "react-scaffolder.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-agents/react-scaffolder.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-658fd582b07b",
+      "name": "cobol-parser-skill.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-skills/cobol-parser-skill.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "cobol-parser-skill.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-skills/cobol-parser-skill.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-42ff7c7d0dff",
+      "name": "copybook-mapper-skill.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-skills/copybook-mapper-skill.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "copybook-mapper-skill.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-skills/copybook-mapper-skill.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-83f77b25d527",
+      "name": "test-parity-skill.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-skills/test-parity-skill.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "test-parity-skill.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-skills/test-parity-skill.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-3381e8ec4619",
+      "name": "vsam-to-sql-skill.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-skills/vsam-to-sql-skill.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "vsam-to-sql-skill.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/custom-skills/vsam-to-sql-skill.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-0cb2c3f4adc2",
+      "name": "copybook-catalog.json",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/data/copybook-catalog.json",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "copybook-catalog.json",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/data/copybook-catalog.json",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-6b8d9e531db1",
+      "name": "data-dictionary.json",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/data/data-dictionary.json",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "data-dictionary.json",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/data/data-dictionary.json",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-fcde4a4b3c5a",
+      "name": "jcl-catalog.json",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/data/jcl-catalog.json",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "jcl-catalog.json",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/data/jcl-catalog.json",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-de0bc8e06220",
+      "name": "program-inventory.json",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/data/program-inventory.json",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "program-inventory.json",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/data/program-inventory.json",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-9c8c7497eea4",
+      "name": "governance",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/governance",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "governance",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/governance"
+      }
+    },
+    {
+      "id": "node-6e8591857a23",
+      "name": "runbooks",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/runbooks",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "runbooks",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/runbooks"
+      }
+    },
+    {
+      "id": "node-4d3323fe4210",
+      "name": "troubleshooting.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/troubleshooting.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "troubleshooting.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/troubleshooting.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-dff15301300f",
+      "name": "contribution-guide.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/governance/contribution-guide.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "contribution-guide.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/governance/contribution-guide.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-f8aca641c053",
+      "name": "definition-of-done.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/governance/definition-of-done.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "definition-of-done.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/governance/definition-of-done.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-6cf1ea0de4d5",
+      "name": "migration-kpis.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/governance/migration-kpis.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "migration-kpis.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/governance/migration-kpis.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-e6422e783b6b",
+      "name": "metadata-refresh.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/runbooks/metadata-refresh.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "metadata-refresh.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/runbooks/metadata-refresh.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-2d52fee9c5d9",
+      "name": "parity-triage.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/runbooks/parity-triage.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "parity-triage.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/runbooks/parity-triage.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-f70d05de250a",
+      "name": "rollback-strategy.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/runbooks/rollback-strategy.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "rollback-strategy.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/docs/runbooks/rollback-strategy.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-66a5426086ac",
+      "name": "mainframe-context",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/mcp-servers/mainframe-context",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "mainframe-context",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/mcp-servers/mainframe-context"
+      }
+    },
+    {
+      "id": "node-1be48d87d2b3",
+      "name": "mainframe-context-server.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/mcp-servers/mainframe-context-server.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "mainframe-context-server.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/mcp-servers/mainframe-context-server.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-5cdfaa010ccb",
+      "name": "package-lock.json",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/mcp-servers/mainframe-context/package-lock.json",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "package-lock.json",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/mcp-servers/mainframe-context/package-lock.json",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-2e491224f40b",
+      "name": "package.json",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/mcp-servers/mainframe-context/package.json",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "package.json",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/mcp-servers/mainframe-context/package.json",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-d0ee9267d89e",
+      "name": "phase-1-discovery.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-1-discovery.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "phase-1-discovery.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-1-discovery.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-cdb9f9f77918",
+      "name": "phase-2-cobol-to-java.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-2-cobol-to-java.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "phase-2-cobol-to-java.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-2-cobol-to-java.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-718ed54931df",
+      "name": "phase-3-jcl-migration.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-3-jcl-migration.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "phase-3-jcl-migration.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-3-jcl-migration.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-12e6a5b09b52",
+      "name": "phase-4-ui-modernization.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-4-ui-modernization.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "phase-4-ui-modernization.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-4-ui-modernization.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-3c198d820ab9",
+      "name": "phase-5-data-migration.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-5-data-migration.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "phase-5-data-migration.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-5-data-migration.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-a451391c48dc",
+      "name": "phase-6-testing-validation.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-6-testing-validation.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "phase-6-testing-validation.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/phases/phase-6-testing-validation.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-f7dde6a0189a",
+      "name": "cobol-to-java-prompts.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/cobol-to-java-prompts.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "cobol-to-java-prompts.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/cobol-to-java-prompts.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-dda7cad5dda8",
+      "name": "data-migration-prompts.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/data-migration-prompts.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "data-migration-prompts.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/data-migration-prompts.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-ff620f273cd0",
+      "name": "discovery-prompts.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/discovery-prompts.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "discovery-prompts.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/discovery-prompts.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-8f26bb0498b5",
+      "name": "jcl-migration-prompts.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/jcl-migration-prompts.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "jcl-migration-prompts.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/jcl-migration-prompts.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-e8f1b5220264",
+      "name": "react-ui-prompts.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/react-ui-prompts.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "react-ui-prompts.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/react-ui-prompts.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-c3341f982e86",
+      "name": "testing-prompts.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/testing-prompts.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "testing-prompts.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/prompt-library/testing-prompts.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-cb1bee81d72c",
+      "name": "expected-output",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "expected-output",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output"
+      }
+    },
+    {
+      "id": "node-8699e9b6958a",
+      "name": "orchestration",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/orchestration",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "orchestration",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/orchestration"
+      }
+    },
+    {
+      "id": "node-2ed49116d48c",
+      "name": "parity",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/parity",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "parity",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/parity"
+      }
+    },
+    {
+      "id": "node-40aabc9b4392",
+      "name": "react",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "react",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react"
+      }
+    },
+    {
+      "id": "node-6cc317778765",
+      "name": "sql",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/sql",
+      "kind": "Directory",
+      "line_number": null,
+      "properties": {
+        "name": "sql",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/sql"
+      }
+    },
+    {
+      "id": "node-4f4bbf95fb6d",
+      "name": "customer-batch.yml",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/orchestration/customer-batch.yml",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "customer-batch.yml",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/orchestration/customer-batch.yml",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-a3dfdfa38d29",
+      "name": "README.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/parity/README.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "README.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/parity/README.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-155f7ccfa2d5",
+      "name": "parity-report-template.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/parity/parity-report-template.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "parity-report-template.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/parity/parity-report-template.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-d39baa8b2423",
+      "name": "index.html",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react/index.html",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "index.html",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react/index.html",
+        "relative_path": "samples/expected-output/react/index.html",
+        "is_dependency": false,
+        "language": "html"
+      }
+    },
+    {
+      "id": "node-7ae9c537d26a",
+      "name": "package.json",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react/package.json",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "package.json",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react/package.json",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-a3a39c95c70f",
+      "name": "tsconfig.json",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react/tsconfig.json",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "tsconfig.json",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react/tsconfig.json",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-9a5abdc23545",
+      "name": "tsconfig.node.json",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react/tsconfig.node.json",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "tsconfig.node.json",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react/tsconfig.node.json",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-011c3f6050ed",
+      "name": "root",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react/index.html",
+      "kind": "Variable",
+      "line_number": 10,
+      "properties": {
+        "uid": "rootC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react/index.html100",
+        "name": "root",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/react/index.html",
+        "line_number": 10,
+        "occurrence_index": 0,
+        "lang": "html",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-864c10b213c3",
+      "name": "/src/main.tsx",
+      "path": "",
+      "kind": "Module",
+      "line_number": null,
+      "properties": {
+        "name": "/src/main.tsx",
+        "lang": "html",
+        "full_import_name": "/src/main.tsx"
+      }
+    },
+    {
+      "id": "node-f024187c6072",
+      "name": "data-mapping.md",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/sql/data-mapping.md",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "data-mapping.md",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/samples/expected-output/sql/data-mapping.md",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-c3865823e6c4",
+      "name": "bootstrap.ps1",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/bootstrap.ps1",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "bootstrap.ps1",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/bootstrap.ps1",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-70a2c99ac381",
+      "name": "bootstrap.sh",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/bootstrap.sh",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "bootstrap.sh",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/bootstrap.sh",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-a8681fd65310",
+      "name": "scan-codebase.py",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/scan-codebase.py",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "scan-codebase.py",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/scan-codebase.py",
+        "relative_path": "scripts/scan-codebase.py",
+        "is_dependency": false,
+        "language": "python"
+      }
+    },
+    {
+      "id": "node-04e4aac052b2",
+      "name": "test-parser.py",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "test-parser.py",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "relative_path": "scripts/test-parser.py",
+        "is_dependency": false,
+        "language": "python"
+      }
+    },
+    {
+      "id": "node-5fea68ce53b3",
+      "name": "<module>",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Function",
+      "line_number": 1,
+      "properties": {
+        "uid": "<module>C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py10",
+        "name": "<module>",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 1,
+        "occurrence_index": 0,
+        "end_line": 83,
+        "lang": "python",
+        "cyclomatic_complexity": 1,
+        "context_type": "module",
+        "is_dependency": false,
+        "decorators": [],
+        "args": []
+      }
+    },
+    {
+      "id": "node-b1d88a0443da",
+      "name": "content",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 3,
+      "properties": {
+        "uid": "contentC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py30",
+        "name": "content",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 3,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "\"\"\"//CUSTBAT  JOB (ACCT),'CUSTOMER BATCH',CLASS=A,MSGCLASS=X,\n//         NOTIFY=&SYSUID,TIME=(,30)\n//*\n//* DAILY CUSTOMER BATCH PROCESSING\n//* SCHEDULE: DAILY 06:00 UTC\n//* SLA: COMPLETE BY 08:00 UTC\n//* DEPENDENCIES: CUSTEXTRACT MUST COMPLETE FIRST\n//*               JOBB; JOBC,\n//*               NONE\n//* AFTER: JOBX\n//*\n//*-----------------------------------------------------------\n//* STEP 1: LOAD DAILY CUSTOMER UPDATES\n//*-----------------------------------------------------------\n//STEP1    EXEC PGM=CUSTLOAD\n//STEPLIB  DD DSN=PROD.LOADLIB,DISP=SHR\n//STEPX    EXEC PROC1,COND=(0,NE)\n//STEPY    EXEC PROC=PROC2,PARM='XYZ'\n\"\"\""
+      }
+    },
+    {
+      "id": "node-e354af3f96c5",
+      "name": "dependencies",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 24,
+      "properties": {
+        "uid": "dependenciesC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py240",
+        "name": "dependencies",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 24,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "[]"
+      }
+    },
+    {
+      "id": "node-2b7dd6e73156",
+      "name": "deps_text",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 53,
+      "properties": {
+        "uid": "deps_textC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py530",
+        "name": "deps_text",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 53,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "match.group(1).strip()"
+      }
+    },
+    {
+      "id": "node-f7f6e86b632d",
+      "name": "deps_text",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 59,
+      "properties": {
+        "uid": "deps_textC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py590",
+        "name": "deps_text",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 59,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "text"
+      }
+    },
+    {
+      "id": "node-69db1dd121a6",
+      "name": "entries",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 64,
+      "properties": {
+        "uid": "entriesC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py640",
+        "name": "entries",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 64,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "re.split(r'[,;]', deps_text)"
+      }
+    },
+    {
+      "id": "node-f4105c1e19a3",
+      "name": "entry",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 66,
+      "properties": {
+        "uid": "entryC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py660",
+        "name": "entry",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 66,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "entry.strip()"
+      }
+    },
+    {
+      "id": "node-caf8daeff9a0",
+      "name": "first_token",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 72,
+      "properties": {
+        "uid": "first_tokenC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py720",
+        "name": "first_token",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 72,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "tokens[0]"
+      }
+    },
+    {
+      "id": "node-f8f819ee2e6d",
+      "name": "in_deps",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 25,
+      "properties": {
+        "uid": "in_depsC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py250",
+        "name": "in_deps",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 25,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "False"
+      }
+    },
+    {
+      "id": "node-a8d30741ee7f",
+      "name": "in_deps",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 79,
+      "properties": {
+        "uid": "in_depsC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py790",
+        "name": "in_deps",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 79,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "False"
+      }
+    },
+    {
+      "id": "node-54dfcb14a2d3",
+      "name": "in_deps",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 56,
+      "properties": {
+        "uid": "in_depsC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py560",
+        "name": "in_deps",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 56,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "False"
+      }
+    },
+    {
+      "id": "node-2c5fd5385399",
+      "name": "in_deps",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 52,
+      "properties": {
+        "uid": "in_depsC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py520",
+        "name": "in_deps",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 52,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "True"
+      }
+    },
+    {
+      "id": "node-c56a75db7dde",
+      "name": "line_upper",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 28,
+      "properties": {
+        "uid": "line_upperC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py280",
+        "name": "line_upper",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 28,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "line.strip().upper()"
+      }
+    },
+    {
+      "id": "node-03254375f395",
+      "name": "match",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 32,
+      "properties": {
+        "uid": "matchC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py320",
+        "name": "match",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 32,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "re.match(r'^//[A-Z0-9@#$]*\\s+EXEC\\s+(.*)', line_upper)"
+      }
+    },
+    {
+      "id": "node-adcead65bd71",
+      "name": "match",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 50,
+      "properties": {
+        "uid": "matchC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py500",
+        "name": "match",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 50,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "re.match(r'^(?:DEPENDENCIES|DEPENDENCY|AFTER|PRED|PREDECESSOR)S?:(.*)', text)"
+      }
+    },
+    {
+      "id": "node-821d2c5ff067",
+      "name": "proc_name",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 39,
+      "properties": {
+        "uid": "proc_nameC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py390",
+        "name": "proc_name",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 39,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "re.split(r'[, \\t]', rest)[0]"
+      }
+    },
+    {
+      "id": "node-a308c0110d50",
+      "name": "proc_name",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 37,
+      "properties": {
+        "uid": "proc_nameC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py370",
+        "name": "proc_name",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 37,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "re.split(r'[, \\t]', rest[5:])[0]"
+      }
+    },
+    {
+      "id": "node-1799a965738b",
+      "name": "procedures",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 23,
+      "properties": {
+        "uid": "proceduresC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py230",
+        "name": "procedures",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 23,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "[]"
+      }
+    },
+    {
+      "id": "node-88613f13347e",
+      "name": "rest",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 34,
+      "properties": {
+        "uid": "restC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py340",
+        "name": "rest",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 34,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "match.group(1).strip()"
+      }
+    },
+    {
+      "id": "node-e41461ff4e57",
+      "name": "text",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 48,
+      "properties": {
+        "uid": "textC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py480",
+        "name": "text",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 48,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "line.lstrip('/*').strip().upper()"
+      }
+    },
+    {
+      "id": "node-4c2fc36e0ff7",
+      "name": "tokens",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+      "kind": "Variable",
+      "line_number": 69,
+      "properties": {
+        "uid": "tokensC:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py690",
+        "name": "tokens",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization/scripts/test-parser.py",
+        "line_number": 69,
+        "occurrence_index": 0,
+        "lang": "python",
+        "is_dependency": false,
+        "value": "entry.split()"
+      }
+    },
+    {
+      "id": "node-623fd67718b6",
+      "name": "re",
+      "path": "",
+      "kind": "Module",
+      "line_number": null,
+      "properties": {
+        "name": "re",
+        "lang": "python",
+        "full_import_name": "re"
+      }
+    },
+    {
+      "id": "node-1106cfed268e",
+      "name": "unknown",
+      "path": "%USERPROFILE%\\Desktop\\code-understanding-project\\cobol-app-modernization\\samples\\expected-output\\java\\pom.xml",
+      "kind": "MavenModule",
+      "line_number": null,
+      "properties": {
+        "uid": "com.acmecustomer-service",
+        "path": "%USERPROFILE%\\Desktop\\code-understanding-project\\cobol-app-modernization\\samples\\expected-output\\java\\pom.xml",
+        "repo_path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/cobol-app-modernization",
+        "group_id": "com.acme",
+        "artifact_id": "customer-service",
+        "version": "1.0.0-SNAPSHOT",
+        "packaging": "jar"
+      }
+    },
+    {
+      "id": "node-77aaa7b3f9a6",
+      "name": "unknown",
+      "path": "",
+      "kind": "ExternalLibrary",
+      "line_number": null,
+      "properties": {
+        "uid": "org.springframework.bootspring-boot-starter-web",
+        "group_id": "org.springframework.boot",
+        "artifact_id": "spring-boot-starter-web",
+        "version": ""
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-0",
+      "from": "node-d39a0a984f58",
+      "to": "node-33062d22c6d7",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-1",
+      "from": "node-d39a0a984f58",
+      "to": "node-e0674c9b7f4d",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-2",
+      "from": "node-d39a0a984f58",
+      "to": "node-4eeb93d5d691",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-3",
+      "from": "node-d39a0a984f58",
+      "to": "node-68200dd6601d",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-4",
+      "from": "node-d39a0a984f58",
+      "to": "node-d9a3d226821b",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-5",
+      "from": "node-d39a0a984f58",
+      "to": "node-2e83389a015a",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-6",
+      "from": "node-d39a0a984f58",
+      "to": "node-0bf138ed2bb2",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-7",
+      "from": "node-d39a0a984f58",
+      "to": "node-cfaae70cf0b5",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-8",
+      "from": "node-d39a0a984f58",
+      "to": "node-8cba7f068b5f",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-9",
+      "from": "node-d39a0a984f58",
+      "to": "node-fea5631ba969",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-10",
+      "from": "node-d39a0a984f58",
+      "to": "node-c08b8db1568b",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-11",
+      "from": "node-d39a0a984f58",
+      "to": "node-8c30f390b40d",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-12",
+      "from": "node-d39a0a984f58",
+      "to": "node-def039e408fe",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-13",
+      "from": "node-d39a0a984f58",
+      "to": "node-ac759e186fa8",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-14",
+      "from": "node-d39a0a984f58",
+      "to": "node-28e5733c516a",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-15",
+      "from": "node-33062d22c6d7",
+      "to": "node-85b9279e77a0",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-16",
+      "from": "node-33062d22c6d7",
+      "to": "node-4a2659708953",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-17",
+      "from": "node-33062d22c6d7",
+      "to": "node-9363691ea796",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-18",
+      "from": "node-33062d22c6d7",
+      "to": "node-ed9918dc636a",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-19",
+      "from": "node-33062d22c6d7",
+      "to": "node-d77e8a43ab70",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-20",
+      "from": "node-33062d22c6d7",
+      "to": "node-6c93cab951ef",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-21",
+      "from": "node-33062d22c6d7",
+      "to": "node-20b65287e381",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-22",
+      "from": "node-85b9279e77a0",
+      "to": "node-8cbfcf8a40cf",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-23",
+      "from": "node-85b9279e77a0",
+      "to": "node-798c6ea3e0de",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-24",
+      "from": "node-85b9279e77a0",
+      "to": "node-ef6b1eb5ad1d",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-25",
+      "from": "node-4a2659708953",
+      "to": "node-1283a9668d01",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-26",
+      "from": "node-4a2659708953",
+      "to": "node-1ca8f5a84f99",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-27",
+      "from": "node-4a2659708953",
+      "to": "node-154025e992ea",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-28",
+      "from": "node-4a2659708953",
+      "to": "node-5baf82a4215b",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-29",
+      "from": "node-4a2659708953",
+      "to": "node-c06e6b3f5a1a",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-30",
+      "from": "node-6c93cab951ef",
+      "to": "node-17a35d3a5e75",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-31",
+      "from": "node-6c93cab951ef",
+      "to": "node-8d0c00e28c78",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-32",
+      "from": "node-6c93cab951ef",
+      "to": "node-7f3eb2d6f7a0",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-33",
+      "from": "node-6c93cab951ef",
+      "to": "node-d02908b9b094",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-34",
+      "from": "node-17a35d3a5e75",
+      "to": "node-fc40a8a1bb24",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-35",
+      "from": "node-8d0c00e28c78",
+      "to": "node-f5be5d61d39b",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-36",
+      "from": "node-7f3eb2d6f7a0",
+      "to": "node-17123b97fbcf",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-37",
+      "from": "node-d02908b9b094",
+      "to": "node-0dfd21e699e5",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-38",
+      "from": "node-20b65287e381",
+      "to": "node-01aca9aa90f7",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-39",
+      "from": "node-20b65287e381",
+      "to": "node-7f8cac4da218",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-40",
+      "from": "node-20b65287e381",
+      "to": "node-645daaef3949",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-41",
+      "from": "node-20b65287e381",
+      "to": "node-7d59bf3210e5",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-42",
+      "from": "node-2e83389a015a",
+      "to": "node-08bce368b77c",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-43",
+      "from": "node-2e83389a015a",
+      "to": "node-c657f6a639d6",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-44",
+      "from": "node-0bf138ed2bb2",
+      "to": "node-a904e42f9dd0",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-45",
+      "from": "node-0bf138ed2bb2",
+      "to": "node-b4f648e18ca4",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-46",
+      "from": "node-0bf138ed2bb2",
+      "to": "node-e67b9c1f4c7b",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-47",
+      "from": "node-0bf138ed2bb2",
+      "to": "node-2bc3a34f77e7",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-48",
+      "from": "node-0bf138ed2bb2",
+      "to": "node-f1b19f05e439",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-49",
+      "from": "node-cfaae70cf0b5",
+      "to": "node-658fd582b07b",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-50",
+      "from": "node-cfaae70cf0b5",
+      "to": "node-42ff7c7d0dff",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-51",
+      "from": "node-cfaae70cf0b5",
+      "to": "node-83f77b25d527",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-52",
+      "from": "node-cfaae70cf0b5",
+      "to": "node-3381e8ec4619",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-53",
+      "from": "node-8cba7f068b5f",
+      "to": "node-0cb2c3f4adc2",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-54",
+      "from": "node-8cba7f068b5f",
+      "to": "node-6b8d9e531db1",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-55",
+      "from": "node-8cba7f068b5f",
+      "to": "node-fcde4a4b3c5a",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-56",
+      "from": "node-8cba7f068b5f",
+      "to": "node-de0bc8e06220",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-57",
+      "from": "node-fea5631ba969",
+      "to": "node-9c8c7497eea4",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-58",
+      "from": "node-fea5631ba969",
+      "to": "node-6e8591857a23",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-59",
+      "from": "node-fea5631ba969",
+      "to": "node-4d3323fe4210",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-60",
+      "from": "node-9c8c7497eea4",
+      "to": "node-dff15301300f",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-61",
+      "from": "node-9c8c7497eea4",
+      "to": "node-f8aca641c053",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-62",
+      "from": "node-9c8c7497eea4",
+      "to": "node-6cf1ea0de4d5",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-63",
+      "from": "node-6e8591857a23",
+      "to": "node-e6422e783b6b",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-64",
+      "from": "node-6e8591857a23",
+      "to": "node-2d52fee9c5d9",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-65",
+      "from": "node-6e8591857a23",
+      "to": "node-f70d05de250a",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-66",
+      "from": "node-c08b8db1568b",
+      "to": "node-66a5426086ac",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-67",
+      "from": "node-c08b8db1568b",
+      "to": "node-1be48d87d2b3",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-68",
+      "from": "node-66a5426086ac",
+      "to": "node-5cdfaa010ccb",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-69",
+      "from": "node-66a5426086ac",
+      "to": "node-2e491224f40b",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-70",
+      "from": "node-8c30f390b40d",
+      "to": "node-d0ee9267d89e",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-71",
+      "from": "node-8c30f390b40d",
+      "to": "node-cdb9f9f77918",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-72",
+      "from": "node-8c30f390b40d",
+      "to": "node-718ed54931df",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-73",
+      "from": "node-8c30f390b40d",
+      "to": "node-12e6a5b09b52",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-74",
+      "from": "node-8c30f390b40d",
+      "to": "node-3c198d820ab9",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-75",
+      "from": "node-8c30f390b40d",
+      "to": "node-a451391c48dc",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-76",
+      "from": "node-def039e408fe",
+      "to": "node-f7dde6a0189a",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-77",
+      "from": "node-def039e408fe",
+      "to": "node-dda7cad5dda8",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-78",
+      "from": "node-def039e408fe",
+      "to": "node-ff620f273cd0",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-79",
+      "from": "node-def039e408fe",
+      "to": "node-8f26bb0498b5",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-80",
+      "from": "node-def039e408fe",
+      "to": "node-e8f1b5220264",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-81",
+      "from": "node-def039e408fe",
+      "to": "node-c3341f982e86",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-82",
+      "from": "node-ac759e186fa8",
+      "to": "node-cb1bee81d72c",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-83",
+      "from": "node-cb1bee81d72c",
+      "to": "node-8699e9b6958a",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-84",
+      "from": "node-cb1bee81d72c",
+      "to": "node-2ed49116d48c",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-85",
+      "from": "node-cb1bee81d72c",
+      "to": "node-40aabc9b4392",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-86",
+      "from": "node-cb1bee81d72c",
+      "to": "node-6cc317778765",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-87",
+      "from": "node-8699e9b6958a",
+      "to": "node-4f4bbf95fb6d",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-88",
+      "from": "node-2ed49116d48c",
+      "to": "node-a3dfdfa38d29",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-89",
+      "from": "node-2ed49116d48c",
+      "to": "node-155f7ccfa2d5",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-90",
+      "from": "node-40aabc9b4392",
+      "to": "node-d39baa8b2423",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-91",
+      "from": "node-40aabc9b4392",
+      "to": "node-7ae9c537d26a",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-92",
+      "from": "node-40aabc9b4392",
+      "to": "node-a3a39c95c70f",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-93",
+      "from": "node-40aabc9b4392",
+      "to": "node-9a5abdc23545",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-94",
+      "from": "node-d39baa8b2423",
+      "to": "node-011c3f6050ed",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-95",
+      "from": "node-d39baa8b2423",
+      "to": "node-864c10b213c3",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 11,
+        "alias": "",
+        "full_import_name": "/src/main.tsx",
+        "imported_name": "/src/main.tsx",
+        "lang": "html"
+      }
+    },
+    {
+      "id": "edge-96",
+      "from": "node-6cc317778765",
+      "to": "node-f024187c6072",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-97",
+      "from": "node-28e5733c516a",
+      "to": "node-c3865823e6c4",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-98",
+      "from": "node-28e5733c516a",
+      "to": "node-70a2c99ac381",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-99",
+      "from": "node-28e5733c516a",
+      "to": "node-a8681fd65310",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-100",
+      "from": "node-28e5733c516a",
+      "to": "node-04e4aac052b2",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-101",
+      "from": "node-04e4aac052b2",
+      "to": "node-5fea68ce53b3",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-102",
+      "from": "node-04e4aac052b2",
+      "to": "node-b1d88a0443da",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-103",
+      "from": "node-04e4aac052b2",
+      "to": "node-e354af3f96c5",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-104",
+      "from": "node-04e4aac052b2",
+      "to": "node-2b7dd6e73156",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-105",
+      "from": "node-04e4aac052b2",
+      "to": "node-f7f6e86b632d",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-106",
+      "from": "node-04e4aac052b2",
+      "to": "node-69db1dd121a6",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-107",
+      "from": "node-04e4aac052b2",
+      "to": "node-f4105c1e19a3",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-108",
+      "from": "node-04e4aac052b2",
+      "to": "node-caf8daeff9a0",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-109",
+      "from": "node-04e4aac052b2",
+      "to": "node-f8f819ee2e6d",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-110",
+      "from": "node-04e4aac052b2",
+      "to": "node-a8d30741ee7f",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-111",
+      "from": "node-04e4aac052b2",
+      "to": "node-54dfcb14a2d3",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-112",
+      "from": "node-04e4aac052b2",
+      "to": "node-2c5fd5385399",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-113",
+      "from": "node-04e4aac052b2",
+      "to": "node-c56a75db7dde",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-114",
+      "from": "node-04e4aac052b2",
+      "to": "node-03254375f395",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-115",
+      "from": "node-04e4aac052b2",
+      "to": "node-adcead65bd71",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-116",
+      "from": "node-04e4aac052b2",
+      "to": "node-821d2c5ff067",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-117",
+      "from": "node-04e4aac052b2",
+      "to": "node-a308c0110d50",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-118",
+      "from": "node-04e4aac052b2",
+      "to": "node-1799a965738b",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-119",
+      "from": "node-04e4aac052b2",
+      "to": "node-88613f13347e",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-120",
+      "from": "node-04e4aac052b2",
+      "to": "node-e41461ff4e57",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-121",
+      "from": "node-04e4aac052b2",
+      "to": "node-4c2fc36e0ff7",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-122",
+      "from": "node-04e4aac052b2",
+      "to": "node-623fd67718b6",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 1,
+        "alias": "",
+        "full_import_name": "re",
+        "imported_name": "re",
+        "lang": "python"
+      }
+    },
+    {
+      "id": "edge-123",
+      "from": "node-1106cfed268e",
+      "to": "node-77aaa7b3f9a6",
+      "relation": "USES_LIBRARY",
+      "properties": {}
+    },
+    {
+      "id": "edge-124",
+      "from": "node-1106cfed268e",
+      "to": "node-77aaa7b3f9a6",
+      "relation": "USES_LIBRARY",
+      "properties": {}
+    },
+    {
+      "id": "edge-125",
+      "from": "node-1106cfed268e",
+      "to": "node-77aaa7b3f9a6",
+      "relation": "USES_LIBRARY",
+      "properties": {}
+    },
+    {
+      "id": "edge-126",
+      "from": "node-1106cfed268e",
+      "to": "node-77aaa7b3f9a6",
+      "relation": "USES_LIBRARY",
+      "properties": {}
+    },
+    {
+      "id": "edge-127",
+      "from": "node-1106cfed268e",
+      "to": "node-77aaa7b3f9a6",
+      "relation": "USES_LIBRARY",
+      "properties": {}
+    },
+    {
+      "id": "edge-128",
+      "from": "node-1106cfed268e",
+      "to": "node-77aaa7b3f9a6",
+      "relation": "USES_LIBRARY",
+      "properties": {}
+    },
+    {
+      "id": "edge-129",
+      "from": "node-1106cfed268e",
+      "to": "node-77aaa7b3f9a6",
+      "relation": "USES_LIBRARY",
+      "properties": {}
+    },
+    {
+      "id": "edge-130",
+      "from": "node-1106cfed268e",
+      "to": "node-77aaa7b3f9a6",
+      "relation": "USES_LIBRARY",
+      "properties": {}
+    },
+    {
+      "id": "edge-131",
+      "from": "node-1106cfed268e",
+      "to": "node-77aaa7b3f9a6",
+      "relation": "USES_LIBRARY",
+      "properties": {}
+    },
+    {
+      "id": "edge-132",
+      "from": "node-1106cfed268e",
+      "to": "node-77aaa7b3f9a6",
+      "relation": "USES_LIBRARY",
+      "properties": {}
+    }
+  ],
+  "total_edge_count": 133,
+  "total_call_edge_count": 0,
+  "edge_limit": 2000,
+  "truncated": false,
+  "call_graph_truncated": false
+}

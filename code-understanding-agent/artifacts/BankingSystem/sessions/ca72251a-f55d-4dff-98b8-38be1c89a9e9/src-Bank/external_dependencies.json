@@ -1,0 +1,380 @@
+{
+  "outgoing": [
+    {
+      "source_file": "src/Bank/Bank.java",
+      "source_line": 4,
+      "symbol": "Exceptions.AccNotFound",
+      "reference_type": "import",
+      "target_file": "src/Exceptions/AccNotFound.java",
+      "resolution_status": "resolved",
+      "boundary": "outgoing",
+      "evidence": "import Exceptions.AccNotFound;"
+    },
+    {
+      "source_file": "src/Bank/Bank.java",
+      "source_line": 5,
+      "symbol": "Exceptions.InvalidAmount",
+      "reference_type": "import",
+      "target_file": "src/Exceptions/InvalidAmount.java",
+      "resolution_status": "resolved",
+      "boundary": "outgoing",
+      "evidence": "import Exceptions.InvalidAmount;"
+    },
+    {
+      "source_file": "src/Bank/Bank.java",
+      "source_line": 6,
+      "symbol": "Exceptions.MaxBalance",
+      "reference_type": "import",
+      "target_file": "src/Exceptions/MaxBalance.java",
+      "resolution_status": "resolved",
+      "boundary": "outgoing",
+      "evidence": "import Exceptions.MaxBalance;"
+    },
+    {
+      "source_file": "src/Bank/Bank.java",
+      "source_line": 7,
+      "symbol": "Exceptions.MaxWithdraw",
+      "reference_type": "import",
+      "target_file": "src/Exceptions/MaxWithdraw.java",
+      "resolution_status": "resolved",
+      "boundary": "outgoing",
+      "evidence": "import Exceptions.MaxWithdraw;"
+    },
+    {
+      "source_file": "src/Bank/Bank.java",
+      "source_line": 2,
+      "symbol": "java.io.Serializable",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "import java.io.Serializable;"
+    },
+    {
+      "source_file": "src/Bank/Bank.java",
+      "source_line": 3,
+      "symbol": "javax.swing.DefaultListModel",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "import javax.swing.DefaultListModel;"
+    },
+    {
+      "source_file": "src/Bank/BankAccount.java",
+      "source_line": 3,
+      "symbol": "Exceptions.MaxBalance",
+      "reference_type": "import",
+      "target_file": "src/Exceptions/MaxBalance.java",
+      "resolution_status": "resolved",
+      "boundary": "outgoing",
+      "evidence": ""
+    },
+    {
+      "source_file": "src/Bank/BankAccount.java",
+      "source_line": 5,
+      "symbol": "Exceptions.MaxWithdraw",
+      "reference_type": "import",
+      "target_file": "src/Exceptions/MaxWithdraw.java",
+      "resolution_status": "resolved",
+      "boundary": "outgoing",
+      "evidence": "import Exceptions.MaxWithdraw;"
+    },
+    {
+      "source_file": "src/Bank/BankAccount.java",
+      "source_line": 2,
+      "symbol": "java.io.Serializable",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "import java.io.Serializable;"
+    },
+    {
+      "source_file": "src/Bank/SavingsAccount.java",
+      "source_line": 2,
+      "symbol": "Exceptions.MaxBalance",
+      "reference_type": "import",
+      "target_file": "src/Exceptions/MaxBalance.java",
+      "resolution_status": "resolved",
+      "boundary": "outgoing",
+      "evidence": "import Exceptions.MaxBalance;"
+    },
+    {
+      "source_file": "src/Bank/SavingsAccount.java",
+      "source_line": 3,
+      "symbol": "Exceptions.MaxWithdraw",
+      "reference_type": "import",
+      "target_file": "src/Exceptions/MaxWithdraw.java",
+      "resolution_status": "resolved",
+      "boundary": "outgoing",
+      "evidence": "import Exceptions.MaxWithdraw;"
+    },
+    {
+      "id": "edge:class:BankAccount.java:BankAccount%407-[INHERITS]->external_class:unlocated:Serializable%40unlocated",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "confidence_label": "INFERRED"
+        }
+      },
+      "source": "class:BankAccount.java:BankAccount%407",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "external_class:unlocated:Serializable%40unlocated",
+      "type": "INHERITS"
+    },
+    {
+      "id": "edge:file:BankAccount.java-[IMPORTS]->module:unlocated:Exceptions.MaxBalance%40unlocated",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "alias": "",
+          "full_import_name": "Exceptions.MaxBalance",
+          "imported_name": "Exceptions.MaxBalance",
+          "lang": "java",
+          "line_number": 4
+        }
+      },
+      "source": "file:BankAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "module:unlocated:Exceptions.MaxBalance%40unlocated",
+      "type": "IMPORTS"
+    },
+    {
+      "id": "edge:file:BankAccount.java-[IMPORTS]->module:unlocated:Exceptions.MaxWithdraw%40unlocated",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "alias": "",
+          "full_import_name": "Exceptions.MaxWithdraw",
+          "imported_name": "Exceptions.MaxWithdraw",
+          "lang": "java",
+          "line_number": 5
+        }
+      },
+      "source": "file:BankAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "module:unlocated:Exceptions.MaxWithdraw%40unlocated",
+      "type": "IMPORTS"
+    },
+    {
+      "id": "edge:file:BankAccount.java-[IMPORTS]->module:unlocated:java.io.Serializable%40unlocated",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "alias": "",
+          "full_import_name": "java.io.Serializable",
+          "imported_name": "java.io.Serializable",
+          "lang": "java",
+          "line_number": 2
+        }
+      },
+      "source": "file:BankAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "module:unlocated:java.io.Serializable%40unlocated",
+      "type": "IMPORTS"
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[IMPORTS]->module:unlocated:Exceptions.MaxBalance%40unlocated",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "alias": "",
+          "full_import_name": "Exceptions.MaxBalance",
+          "imported_name": "Exceptions.MaxBalance",
+          "lang": "java",
+          "line_number": 2
+        }
+      },
+      "source": "file:SavingsAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "module:unlocated:Exceptions.MaxBalance%40unlocated",
+      "type": "IMPORTS"
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[IMPORTS]->module:unlocated:Exceptions.MaxWithdraw%40unlocated",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "alias": "",
+          "full_import_name": "Exceptions.MaxWithdraw",
+          "imported_name": "Exceptions.MaxWithdraw",
+          "lang": "java",
+          "line_number": 3
+        }
+      },
+      "source": "file:SavingsAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "module:unlocated:Exceptions.MaxWithdraw%40unlocated",
+      "type": "IMPORTS"
+    }
+  ],
+  "incoming": [
+    {
+      "source_file": "src/Data/FileIO.java",
+      "source_line": 8,
+      "symbol": "Bank",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "src/Bank/Bank.java",
+      "target_candidates": [
+        "src/Bank/Bank.java"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "import Bank.*;"
+    },
+    {
+      "source_file": "src/Data/FileIO.java",
+      "source_line": 13,
+      "symbol": "Bank",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "src/Bank/Bank.java",
+      "target_candidates": [
+        "src/Bank/Bank.java"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "public static Bank bank=null;"
+    },
+    {
+      "source_file": "src/Data/FileIO.java",
+      "source_line": 18,
+      "symbol": "Bank",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "src/Bank/Bank.java",
+      "target_candidates": [
+        "src/Bank/Bank.java"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "//\t\tBank bank =null;"
+    },
+    {
+      "source_file": "src/Data/FileIO.java",
+      "source_line": 24,
+      "symbol": "Bank",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "src/Bank/Bank.java",
+      "target_candidates": [
+        "src/Bank/Bank.java"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "FileIO.bank=(Bank)oin.readObject();"
+    },
+    {
+      "source_file": "src/Data/FileIO.java",
+      "source_line": 28,
+      "symbol": "Bank",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "src/Bank/Bank.java",
+      "target_candidates": [
+        "src/Bank/Bank.java"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "FileIO.bank=new Bank();"
+    },
+    {
+      "source_file": "src/GUI/AddCurrentAccount.java",
+      "source_line": 81,
+      "symbol": "Bank",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "src/Bank/Bank.java",
+      "target_candidates": [
+        "src/Bank/Bank.java"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "//Bank bank=file.Read();"
+    },
+    {
+      "source_file": "src/GUI/AddSavingsAccount.java",
+      "source_line": 80,
+      "symbol": "Bank",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "src/Bank/Bank.java",
+      "target_candidates": [
+        "src/Bank/Bank.java"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "//Bank bank =file.Read();"
+    },
+    {
+      "source_file": "src/GUI/AddStudentAccount.java",
+      "source_line": 80,
+      "symbol": "Bank",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "src/Bank/Bank.java",
+      "target_candidates": [
+        "src/Bank/Bank.java"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "//Bank bank =file.Read();"
+    },
+    {
+      "source_file": "src/GUI/DepositAcc.java",
+      "source_line": 75,
+      "symbol": "Bank",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "src/Bank/Bank.java",
+      "target_candidates": [
+        "src/Bank/Bank.java"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "//Bank bank =file.Read();"
+    }
+  ],
+  "indexed_source_file_count": 21,
+  "incoming_search_scope": "source files in repository, names of declared selected-scope types only",
+  "incoming_search_truncated": false,
+  "file_index_truncated": false,
+  "limitations": [
+    "Incoming references are text matches for selected type names; they are candidates, not compiler-resolved references."
+  ]
+}

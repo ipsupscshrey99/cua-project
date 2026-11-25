@@ -1,0 +1,1825 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "repository_root": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\repositories\\Mrinank-Bhowmick\\python-beginner-projects\\projects\\Card Game",
+    "repository_name": "Card Game",
+    "analysis_sources": [
+      "Graphify"
+    ],
+    "tool_status": {
+      "CodeGraphContext": {
+        "success": true,
+        "skipped": true,
+        "state": "skipped",
+        "reason": "Not required by the selected routing policy; Graphify already satisfies the required capabilities."
+      },
+      "LSP": {
+        "success": true,
+        "skipped": true,
+        "state": "skipped",
+        "reason": "No additional required capability requested."
+      },
+      "Graphify": {
+        "success": true,
+        "state": "success",
+        "raw_node_count": 20,
+        "raw_edge_count": 26,
+        "graph_path": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\python-beginner-projects\\sessions\\02b9a4f3-59f2-4e64-8399-b08a8f81d938\\projects-Card-Game\\graphify-out\\graph.json",
+        "analysis_path": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\python-beginner-projects\\sessions\\02b9a4f3-59f2-4e64-8399-b08a8f81d938\\projects-Card-Game\\graphify-out\\.graphify_analysis.json",
+        "normalization_success": true
+      }
+    },
+    "stage_durations_seconds": {
+      "graphify": 7.619307500001014,
+      "graphify_normalization": 0.06867269999929704,
+      "entry_point_detection": 0.03216900000006717,
+      "merge": 0.02148030000171275,
+      "persistence": 0.041720600000189734
+    },
+    "analysis": {
+      "Graphify": {
+        "communities": {
+          "0": [
+            "card_card",
+            "card_card_gt",
+            "card_card_init",
+            "card_card_lt",
+            "card_card_repr",
+            "card_rationale_27"
+          ],
+          "1": [
+            "card_game",
+            "card_game_display_winner",
+            "card_game_draw",
+            "card_game_play_game",
+            "card_game_winner"
+          ],
+          "2": [
+            "card",
+            "random",
+            "re"
+          ],
+          "3": [
+            "card_deck",
+            "card_deck_init",
+            "card_deck_rm_card"
+          ],
+          "4": [
+            "card_game_init",
+            "card_player",
+            "card_player_init"
+          ]
+        },
+        "cohesion": {
+          "0": 0.3333333333333333,
+          "1": 0.7,
+          "2": 0.6666666666666666,
+          "3": 0.6666666666666666,
+          "4": 0.6666666666666666
+        },
+        "gods": [
+          {
+            "id": "card_card",
+            "label": "Card",
+            "degree": 6
+          },
+          {
+            "id": "card_game",
+            "label": "Game",
+            "degree": 6
+          },
+          {
+            "id": "card_deck",
+            "label": "Deck",
+            "degree": 4
+          },
+          {
+            "id": "card_player",
+            "label": "Player",
+            "degree": 3
+          },
+          {
+            "id": "card_rationale_27",
+            "label": "suit + value are ints",
+            "degree": 1
+          }
+        ],
+        "surprises": [],
+        "tokens": {
+          "input": 0,
+          "output": 0
+        }
+      }
+    },
+    "warnings": [],
+    "errors": {},
+    "lsp": {
+      "enabled": false,
+      "detected_languages": {},
+      "unsupported_languages": [],
+      "source_status": {}
+    },
+    "routing": {
+      "repository": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\repositories\\Mrinank-Bhowmick\\python-beginner-projects\\projects\\Card Game",
+      "policy": "selective",
+      "detected_languages": {
+        "primary_language": "python",
+        "detection_method": "extension_fallback",
+        "total_files": 2,
+        "ignored_files_count": 0,
+        "languages": {
+          "python": {
+            "name": "python",
+            "file_count": 1,
+            "detection_method": "extension_fallback",
+            "files": [
+              "card.py"
+            ],
+            "confidence": 0.7,
+            "supporting_evidence": {
+              "project_markers": [],
+              "file_count": 1
+            }
+          },
+          "markdown": {
+            "name": "markdown",
+            "file_count": 1,
+            "detection_method": "extension_fallback",
+            "files": [
+              "Readme.md"
+            ],
+            "confidence": 0.7,
+            "supporting_evidence": {
+              "project_markers": [],
+              "file_count": 1
+            }
+          }
+        },
+        "unknown_files": []
+      },
+      "required_capabilities": [
+        "graph_generation",
+        "call_relationships",
+        "symbol_extraction"
+      ],
+      "available_analyzers": {
+        "Graphify": {
+          "name": "Graphify",
+          "is_available": true,
+          "reason": "Graphify CLI is available at %USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe",
+          "details": {
+            "executable": "%USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe"
+          }
+        },
+        "CodeGraphContext": {
+          "name": "CodeGraphContext",
+          "is_available": true,
+          "reason": "CodeGraphContext package and MCP client dependencies are installed and available.",
+          "details": {}
+        },
+        "LSP": {
+          "name": "LSP",
+          "is_available": true,
+          "reason": "LSP available for: python",
+          "details": {
+            "available_servers": {
+              "python": "%USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\pyright-langserver.EXE"
+            },
+            "missing_servers": {
+              "markdown": "No language server registered"
+            }
+          }
+        }
+      },
+      "selected_analyzers": [
+        "Graphify"
+      ],
+      "reasons": {
+        "Graphify": "Minimum suitable analyzer satisfying graph generation, call relationships, and symbol extraction for detected languages under selective policy."
+      },
+      "scopes": {
+        "Graphify": {
+          "languages": [
+            "python",
+            "markdown"
+          ],
+          "scope": "whole_repository"
+        }
+      },
+      "skipped_analyzers": {
+        "CodeGraphContext": "Not required by the selected routing policy; Graphify already satisfies the required capabilities.",
+        "LSP": "No additional required capability requested."
+      },
+      "unavailable_analyzers": {},
+      "unsupported_capabilities": [],
+      "expected_outputs": [
+        "graphify-out/graph.json"
+      ],
+      "limitations": []
+    },
+    "routing_policy": "selective",
+    "limitations": [],
+    "unsupported_capabilities": []
+  },
+  "nodes": [
+    {
+      "file_path": "card.py",
+      "id": "class:card.py:Card%405",
+      "line_number": 5,
+      "name": "Card",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card_card"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_callable": true,
+          "_callable_class": true,
+          "_origin": "ast",
+          "community": 0,
+          "file_type": "code",
+          "id": "card_card",
+          "label": "Card",
+          "norm_label": "card",
+          "source_file": "card.py",
+          "source_location": "L5"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "class",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "card.py",
+      "id": "class:card.py:Deck%4056",
+      "line_number": 56,
+      "name": "Deck",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card_deck"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_callable": true,
+          "_callable_class": true,
+          "_origin": "ast",
+          "community": 3,
+          "file_type": "code",
+          "id": "card_deck",
+          "label": "Deck",
+          "norm_label": "deck",
+          "source_file": "card.py",
+          "source_location": "L56"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "class",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "card.py",
+      "id": "class:card.py:Game%4077",
+      "line_number": 77,
+      "name": "Game",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card_game"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_callable": true,
+          "_callable_class": true,
+          "_origin": "ast",
+          "community": 1,
+          "file_type": "code",
+          "id": "card_game",
+          "label": "Game",
+          "norm_label": "game",
+          "source_file": "card.py",
+          "source_location": "L77"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "class",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "card.py",
+      "id": "class:card.py:Player%4070",
+      "line_number": 70,
+      "name": "Player",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card_player"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_callable": true,
+          "_callable_class": true,
+          "_origin": "ast",
+          "community": 4,
+          "file_type": "code",
+          "id": "card_player",
+          "label": "Player",
+          "norm_label": "player",
+          "source_file": "card.py",
+          "source_location": "L70"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "class",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "card.py",
+      "id": "function:card.py:__gt__%4041",
+      "line_number": 41,
+      "name": "__gt__",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card_card_gt"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_callable": true,
+          "_origin": "ast",
+          "community": 0,
+          "file_type": "code",
+          "id": "card_card_gt",
+          "label": ".__gt__()",
+          "norm_label": ".__gt__()",
+          "source_file": "card.py",
+          "source_location": "L41"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "card.py",
+      "id": "function:card.py:__init__%4026",
+      "line_number": 26,
+      "name": "__init__",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card_card_init"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_callable": true,
+          "_origin": "ast",
+          "community": 0,
+          "file_type": "code",
+          "id": "card_card_init",
+          "label": ".__init__()",
+          "norm_label": ".__init__()",
+          "source_file": "card.py",
+          "source_location": "L26"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "card.py",
+      "id": "function:card.py:__init__%4057",
+      "line_number": 57,
+      "name": "__init__",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card_deck_init"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_callable": true,
+          "_origin": "ast",
+          "community": 3,
+          "file_type": "code",
+          "id": "card_deck_init",
+          "label": ".__init__()",
+          "norm_label": ".__init__()",
+          "source_file": "card.py",
+          "source_location": "L57"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "card.py",
+      "id": "function:card.py:__init__%4071",
+      "line_number": 71,
+      "name": "__init__",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card_player_init"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_callable": true,
+          "_origin": "ast",
+          "community": 4,
+          "file_type": "code",
+          "id": "card_player_init",
+          "label": ".__init__()",
+          "norm_label": ".__init__()",
+          "source_file": "card.py",
+          "source_location": "L71"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "card.py",
+      "id": "function:card.py:__init__%4078",
+      "line_number": 78,
+      "name": "__init__",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card_game_init"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_callable": true,
+          "_origin": "ast",
+          "community": 4,
+          "file_type": "code",
+          "id": "card_game_init",
+          "label": ".__init__()",
+          "norm_label": ".__init__()",
+          "source_file": "card.py",
+          "source_location": "L78"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "card.py",
+      "id": "function:card.py:__lt__%4031",
+      "line_number": 31,
+      "name": "__lt__",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card_card_lt"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_callable": true,
+          "_origin": "ast",
+          "community": 0,
+          "file_type": "code",
+          "id": "card_card_lt",
+          "label": ".__lt__()",
+          "norm_label": ".__lt__()",
+          "source_file": "card.py",
+          "source_location": "L31"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "card.py",
+      "id": "function:card.py:__repr__%4051",
+      "line_number": 51,
+      "name": "__repr__",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card_card_repr"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_callable": true,
+          "_origin": "ast",
+          "community": 0,
+          "file_type": "code",
+          "id": "card_card_repr",
+          "label": ".__repr__()",
+          "norm_label": ".__repr__()",
+          "source_file": "card.py",
+          "source_location": "L51"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "card.py",
+      "id": "function:card.py:display_winner%4092",
+      "line_number": 92,
+      "name": "display_winner",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card_game_display_winner"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_callable": true,
+          "_origin": "ast",
+          "community": 1,
+          "file_type": "code",
+          "id": "card_game_display_winner",
+          "label": ".display_winner()",
+          "norm_label": ".display_winner()",
+          "source_file": "card.py",
+          "source_location": "L92"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "card.py",
+      "id": "function:card.py:draw%4097",
+      "line_number": 97,
+      "name": "draw",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card_game_draw"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_callable": true,
+          "_origin": "ast",
+          "community": 1,
+          "file_type": "code",
+          "id": "card_game_draw",
+          "label": ".draw()",
+          "norm_label": ".draw()",
+          "source_file": "card.py",
+          "source_location": "L97"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "card.py",
+      "id": "function:card.py:play_game%40102",
+      "line_number": 102,
+      "name": "play_game",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card_game_play_game"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_callable": true,
+          "_origin": "ast",
+          "community": 1,
+          "file_type": "code",
+          "id": "card_game_play_game",
+          "label": ".play_game()",
+          "norm_label": ".play_game()",
+          "source_file": "card.py",
+          "source_location": "L102"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "card.py",
+      "id": "function:card.py:rm_card%4064",
+      "line_number": 64,
+      "name": "rm_card",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card_deck_rm_card"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_callable": true,
+          "_origin": "ast",
+          "community": 3,
+          "file_type": "code",
+          "id": "card_deck_rm_card",
+          "label": ".rm_card()",
+          "norm_label": ".rm_card()",
+          "source_file": "card.py",
+          "source_location": "L64"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "card.py",
+      "id": "function:card.py:winner%40125",
+      "line_number": 125,
+      "name": "winner",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card_game_winner"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_callable": true,
+          "_origin": "ast",
+          "community": 1,
+          "file_type": "code",
+          "id": "card_game_winner",
+          "label": ".winner()",
+          "norm_label": ".winner()",
+          "source_file": "card.py",
+          "source_location": "L125"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "card.py",
+      "id": "symbol:card.py:card.py",
+      "line_number": 1,
+      "name": "card.py",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "community": 2,
+          "file_type": "code",
+          "id": "card",
+          "label": "card.py",
+          "norm_label": "card.py",
+          "source_file": "card.py",
+          "source_location": "L1"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "symbol",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "card.py",
+      "id": "symbol:card.py:suit%20%2B%20value%20are%20ints",
+      "line_number": 27,
+      "name": "suit + value are ints",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "card_rationale_27"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "community": 0,
+          "file_type": "rationale",
+          "id": "card_rationale_27",
+          "label": "suit + value are ints",
+          "norm_label": "suit + value are ints",
+          "source_file": "card.py",
+          "source_location": "L27"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "symbol",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": null,
+      "id": "symbol:unlocated:random%40random",
+      "line_number": null,
+      "name": "random",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "random"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "community": 2,
+          "external": true,
+          "file_type": "concept",
+          "id": "random",
+          "label": "random",
+          "norm_label": "random",
+          "source_file": "",
+          "type": "external"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "symbol",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": null,
+      "id": "symbol:unlocated:re%40re",
+      "line_number": null,
+      "name": "re",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "Graphify": [
+          "re"
+        ]
+      },
+      "properties": {
+        "Graphify": {
+          "community": 2,
+          "external": true,
+          "file_type": "concept",
+          "id": "re",
+          "label": "re",
+          "norm_label": "re",
+          "source_file": "",
+          "type": "external"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "Graphify"
+      ],
+      "type": "symbol",
+      "entry_point_status": "unknown"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge:class:card.py:Card%405-[METHOD]->function:card.py:__gt__%4041",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_card",
+          "source_file": "card.py",
+          "source_location": "L41",
+          "target": "card_card_gt",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Card%405",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:__gt__%4041",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Card%405-[METHOD]->function:card.py:__init__%4026",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_card",
+          "source_file": "card.py",
+          "source_location": "L26",
+          "target": "card_card_init",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Card%405",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:__init__%4026",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Card%405-[METHOD]->function:card.py:__lt__%4031",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_card",
+          "source_file": "card.py",
+          "source_location": "L31",
+          "target": "card_card_lt",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Card%405",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:__lt__%4031",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Card%405-[METHOD]->function:card.py:__repr__%4051",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_card",
+          "source_file": "card.py",
+          "source_location": "L51",
+          "target": "card_card_repr",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Card%405",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:__repr__%4051",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Deck%4056-[METHOD]->function:card.py:__init__%4057",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_deck",
+          "source_file": "card.py",
+          "source_location": "L57",
+          "target": "card_deck_init",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Deck%4056",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:__init__%4057",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Deck%4056-[METHOD]->function:card.py:rm_card%4064",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_deck",
+          "source_file": "card.py",
+          "source_location": "L64",
+          "target": "card_deck_rm_card",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Deck%4056",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:rm_card%4064",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Game%4077-[METHOD]->function:card.py:__init__%4078",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_game",
+          "source_file": "card.py",
+          "source_location": "L78",
+          "target": "card_game_init",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Game%4077",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:__init__%4078",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Game%4077-[METHOD]->function:card.py:display_winner%4092",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_game",
+          "source_file": "card.py",
+          "source_location": "L92",
+          "target": "card_game_display_winner",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Game%4077",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:display_winner%4092",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Game%4077-[METHOD]->function:card.py:draw%4097",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_game",
+          "source_file": "card.py",
+          "source_location": "L97",
+          "target": "card_game_draw",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Game%4077",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:draw%4097",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Game%4077-[METHOD]->function:card.py:play_game%40102",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_game",
+          "source_file": "card.py",
+          "source_location": "L102",
+          "target": "card_game_play_game",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Game%4077",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:play_game%40102",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Game%4077-[METHOD]->function:card.py:winner%40125",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_game",
+          "source_file": "card.py",
+          "source_location": "L125",
+          "target": "card_game_winner",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Game%4077",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:winner%40125",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Player%4070-[METHOD]->function:card.py:__init__%4071",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_player",
+          "source_file": "card.py",
+          "source_location": "L71",
+          "target": "card_player_init",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Player%4070",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:__init__%4071",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:function:card.py:__init__%4057-[CALLS]->class:card.py:Card%405",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "call",
+          "relation": "calls",
+          "source": "card_deck_init",
+          "source_file": "card.py",
+          "source_location": "L61",
+          "target": "card_card",
+          "weight": 1.0
+        }
+      },
+      "source": "function:card.py:__init__%4057",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "class:card.py:Card%405",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:card.py:__init__%4078-[CALLS]->class:card.py:Deck%4056",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "call",
+          "relation": "calls",
+          "source": "card_game_init",
+          "source_file": "card.py",
+          "source_location": "L88",
+          "target": "card_deck",
+          "weight": 1.0
+        }
+      },
+      "source": "function:card.py:__init__%4078",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "class:card.py:Deck%4056",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:card.py:__init__%4078-[CALLS]->class:card.py:Player%4070",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "call",
+          "relation": "calls",
+          "source": "card_game_init",
+          "source_file": "card.py",
+          "source_location": "L89",
+          "target": "card_player",
+          "weight": 1.0
+        }
+      },
+      "source": "function:card.py:__init__%4078",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "class:card.py:Player%4070",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:card.py:play_game%40102-[CALLS]->function:card.py:display_winner%4092",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "call",
+          "relation": "calls",
+          "source": "card_game_play_game",
+          "source_file": "card.py",
+          "source_location": "L117",
+          "target": "card_game_display_winner",
+          "weight": 1.0
+        }
+      },
+      "source": "function:card.py:play_game%40102",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:display_winner%4092",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:card.py:play_game%40102-[CALLS]->function:card.py:draw%4097",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "call",
+          "relation": "calls",
+          "source": "card_game_play_game",
+          "source_file": "card.py",
+          "source_location": "L114",
+          "target": "card_game_draw",
+          "weight": 1.0
+        }
+      },
+      "source": "function:card.py:play_game%40102",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:draw%4097",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:card.py:play_game%40102-[CALLS]->function:card.py:rm_card%4064",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "INFERRED",
+          "confidence_score": 0.85,
+          "context": "call",
+          "relation": "calls",
+          "source": "card_game_play_game",
+          "source_file": "card.py",
+          "source_location": "L110",
+          "target": "card_deck_rm_card",
+          "weight": 1.0
+        }
+      },
+      "source": "function:card.py:play_game%40102",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:rm_card%4064",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:card.py:play_game%40102-[CALLS]->function:card.py:winner%40125",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "call",
+          "relation": "calls",
+          "source": "card_game_play_game",
+          "source_file": "card.py",
+          "source_location": "L122",
+          "target": "card_game_winner",
+          "weight": 1.0
+        }
+      },
+      "source": "function:card.py:play_game%40102",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:winner%40125",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[CONTAINS]->class:card.py:Card%405",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "contains",
+          "source": "card",
+          "source_file": "card.py",
+          "source_location": "L5",
+          "target": "card_card",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:card.py:card.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "class:card.py:Card%405",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[CONTAINS]->class:card.py:Deck%4056",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "contains",
+          "source": "card",
+          "source_file": "card.py",
+          "source_location": "L56",
+          "target": "card_deck",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:card.py:card.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "class:card.py:Deck%4056",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[CONTAINS]->class:card.py:Game%4077",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "contains",
+          "source": "card",
+          "source_file": "card.py",
+          "source_location": "L77",
+          "target": "card_game",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:card.py:card.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "class:card.py:Game%4077",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[CONTAINS]->class:card.py:Player%4070",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "contains",
+          "source": "card",
+          "source_file": "card.py",
+          "source_location": "L70",
+          "target": "card_player",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:card.py:card.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "class:card.py:Player%4070",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[IMPORTS]->symbol:unlocated:re%40re",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "import",
+          "relation": "imports",
+          "source": "card",
+          "source_file": "card.py",
+          "source_location": "L2",
+          "target": "re",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:card.py:card.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:unlocated:re%40re",
+      "type": "IMPORTS"
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[IMPORTS_FROM]->symbol:unlocated:random%40random",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "import",
+          "relation": "imports_from",
+          "source": "card",
+          "source_file": "card.py",
+          "source_location": "L1",
+          "target": "random",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:card.py:card.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:unlocated:random%40random",
+      "type": "IMPORTS_FROM"
+    },
+    {
+      "id": "edge:symbol:card.py:suit%20%2B%20value%20are%20ints-[RATIONALE_FOR]->function:card.py:__init__%4026",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "rationale_for",
+          "source": "card_rationale_27",
+          "source_file": "card.py",
+          "source_location": "L27",
+          "target": "card_card_init",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:card.py:suit%20%2B%20value%20are%20ints",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:__init__%4026",
+      "type": "RATIONALE_FOR"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "communities": {
+    "0": [
+      "card_card",
+      "card_card_gt",
+      "card_card_init",
+      "card_card_lt",
+      "card_card_repr",
+      "card_rationale_27"
+    ],
+    "1": [
+      "card_game",
+      "card_game_display_winner",
+      "card_game_draw",
+      "card_game_play_game",
+      "card_game_winner"
+    ],
+    "2": [
+      "card",
+      "random",
+      "re"
+    ],
+    "3": [
+      "card_deck",
+      "card_deck_init",
+      "card_deck_rm_card"
+    ],
+    "4": [
+      "card_game_init",
+      "card_player",
+      "card_player_init"
+    ]
+  },
+  "cohesion": {
+    "0": 0.3333333333333333,
+    "1": 0.7,
+    "2": 0.6666666666666666,
+    "3": 0.6666666666666666,
+    "4": 0.6666666666666666
+  },
+  "gods": [
+    {
+      "id": "card_card",
+      "label": "Card",
+      "degree": 6
+    },
+    {
+      "id": "card_game",
+      "label": "Game",
+      "degree": 6
+    },
+    {
+      "id": "card_deck",
+      "label": "Deck",
+      "degree": 4
+    },
+    {
+      "id": "card_player",
+      "label": "Player",
+      "degree": 3
+    },
+    {
+      "id": "card_rationale_27",
+      "label": "suit + value are ints",
+      "degree": 1
+    }
+  ],
+  "surprises": [],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

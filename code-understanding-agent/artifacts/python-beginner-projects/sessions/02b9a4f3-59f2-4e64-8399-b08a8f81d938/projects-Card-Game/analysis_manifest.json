@@ -1,0 +1,224 @@
+{
+  "repository": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\repositories\\Mrinank-Bhowmick\\python-beginner-projects",
+  "integration": "Intelligent Selective Routing Shared Graph",
+  "routing_policy": "selective",
+  "cgc_timeout_seconds": 7200,
+  "routing_plan": {
+    "repository": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\repositories\\Mrinank-Bhowmick\\python-beginner-projects\\projects\\Card Game",
+    "policy": "selective",
+    "detected_languages": {
+      "primary_language": "python",
+      "detection_method": "extension_fallback",
+      "total_files": 2,
+      "ignored_files_count": 0,
+      "languages": {
+        "python": {
+          "name": "python",
+          "file_count": 1,
+          "detection_method": "extension_fallback",
+          "files": [
+            "card.py"
+          ],
+          "confidence": 0.7,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 1
+          }
+        },
+        "markdown": {
+          "name": "markdown",
+          "file_count": 1,
+          "detection_method": "extension_fallback",
+          "files": [
+            "Readme.md"
+          ],
+          "confidence": 0.7,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 1
+          }
+        }
+      },
+      "unknown_files": []
+    },
+    "required_capabilities": [
+      "graph_generation",
+      "call_relationships",
+      "symbol_extraction"
+    ],
+    "available_analyzers": {
+      "Graphify": {
+        "name": "Graphify",
+        "is_available": true,
+        "reason": "Graphify CLI is available at %USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe",
+        "details": {
+          "executable": "%USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe"
+        }
+      },
+      "CodeGraphContext": {
+        "name": "CodeGraphContext",
+        "is_available": true,
+        "reason": "CodeGraphContext package and MCP client dependencies are installed and available.",
+        "details": {}
+      },
+      "LSP": {
+        "name": "LSP",
+        "is_available": true,
+        "reason": "LSP available for: python",
+        "details": {
+          "available_servers": {
+            "python": "%USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\pyright-langserver.EXE"
+          },
+          "missing_servers": {
+            "markdown": "No language server registered"
+          }
+        }
+      }
+    },
+    "selected_analyzers": [
+      "Graphify"
+    ],
+    "reasons": {
+      "Graphify": "Minimum suitable analyzer satisfying graph generation, call relationships, and symbol extraction for detected languages under selective policy."
+    },
+    "scopes": {
+      "Graphify": {
+        "languages": [
+          "python",
+          "markdown"
+        ],
+        "scope": "whole_repository"
+      }
+    },
+    "skipped_analyzers": {
+      "CodeGraphContext": "Not required by the selected routing policy; Graphify already satisfies the required capabilities.",
+      "LSP": "No additional required capability requested."
+    },
+    "unavailable_analyzers": {},
+    "unsupported_capabilities": [],
+    "expected_outputs": [
+      "graphify-out/graph.json"
+    ],
+    "limitations": []
+  },
+  "detected_languages": {
+    "primary_language": "python",
+    "detection_method": "extension_fallback",
+    "total_files": 2,
+    "ignored_files_count": 0,
+    "languages": {
+      "python": {
+        "name": "python",
+        "file_count": 1,
+        "detection_method": "extension_fallback",
+        "files": [
+          "card.py"
+        ],
+        "confidence": 0.7,
+        "supporting_evidence": {
+          "project_markers": [],
+          "file_count": 1
+        }
+      },
+      "markdown": {
+        "name": "markdown",
+        "file_count": 1,
+        "detection_method": "extension_fallback",
+        "files": [
+          "Readme.md"
+        ],
+        "confidence": 0.7,
+        "supporting_evidence": {
+          "project_markers": [],
+          "file_count": 1
+        }
+      }
+    },
+    "unknown_files": []
+  },
+  "selected_analyzers": [
+    "Graphify"
+  ],
+  "skipped_analyzers": {
+    "CodeGraphContext": "Not required by the selected routing policy; Graphify already satisfies the required capabilities.",
+    "LSP": "No additional required capability requested."
+  },
+  "unavailable_analyzers": {},
+  "unsupported_capabilities": [],
+  "limitations": [],
+  "tool_status": {
+    "CodeGraphContext": {
+      "success": true,
+      "skipped": true,
+      "state": "skipped",
+      "reason": "Not required by the selected routing policy; Graphify already satisfies the required capabilities."
+    },
+    "LSP": {
+      "success": true,
+      "skipped": true,
+      "state": "skipped",
+      "reason": "No additional required capability requested."
+    },
+    "Graphify": {
+      "success": true,
+      "state": "success",
+      "raw_node_count": 20,
+      "raw_edge_count": 26,
+      "graph_path": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\python-beginner-projects\\sessions\\02b9a4f3-59f2-4e64-8399-b08a8f81d938\\projects-Card-Game\\graphify-out\\graph.json",
+      "analysis_path": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\python-beginner-projects\\sessions\\02b9a4f3-59f2-4e64-8399-b08a8f81d938\\projects-Card-Game\\graphify-out\\.graphify_analysis.json",
+      "normalization_success": true
+    }
+  },
+  "stage_durations_seconds": {
+    "graphify": 7.619307500001014,
+    "graphify_normalization": 0.06867269999929704,
+    "entry_point_detection": 0.03216900000006717,
+    "merge": 0.02148030000171275,
+    "persistence": 0.041720600000189734
+  },
+  "lsp": {
+    "enabled": false,
+    "detected_languages": {},
+    "unsupported_languages": [],
+    "source_status": {}
+  },
+  "shared_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\python-beginner-projects\\sessions\\02b9a4f3-59f2-4e64-8399-b08a8f81d938\\projects-Card-Game\\shared_graph.json",
+  "merge_report": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\python-beginner-projects\\sessions\\02b9a4f3-59f2-4e64-8399-b08a8f81d938\\projects-Card-Game\\merge_report.json",
+  "artifacts": {
+    "shared_graph_visualization": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\python-beginner-projects\\sessions\\02b9a4f3-59f2-4e64-8399-b08a8f81d938\\projects-Card-Game\\shared_graph.html",
+    "index": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\python-beginner-projects\\sessions\\02b9a4f3-59f2-4e64-8399-b08a8f81d938\\projects-Card-Game\\index.html",
+    "graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\python-beginner-projects\\sessions\\02b9a4f3-59f2-4e64-8399-b08a8f81d938\\projects-Card-Game\\graph.json",
+    "dependency_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\python-beginner-projects\\sessions\\02b9a4f3-59f2-4e64-8399-b08a8f81d938\\projects-Card-Game\\dependency_graph.json",
+    "call_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\python-beginner-projects\\sessions\\02b9a4f3-59f2-4e64-8399-b08a8f81d938\\projects-Card-Game\\call_graph.json",
+    "symbols": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\python-beginner-projects\\sessions\\02b9a4f3-59f2-4e64-8399-b08a8f81d938\\projects-Card-Game\\symbols.json",
+    "external_dependencies": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\python-beginner-projects\\sessions\\02b9a4f3-59f2-4e64-8399-b08a8f81d938\\projects-Card-Game\\external_dependencies.json",
+    "internal_dependencies": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\python-beginner-projects\\sessions\\02b9a4f3-59f2-4e64-8399-b08a8f81d938\\projects-Card-Game\\internal_dependencies.json",
+    "language_analysis": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\python-beginner-projects\\sessions\\02b9a4f3-59f2-4e64-8399-b08a8f81d938\\projects-Card-Game\\language_analysis.json",
+    "evidence": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\python-beginner-projects\\sessions\\02b9a4f3-59f2-4e64-8399-b08a8f81d938\\projects-Card-Game\\evidence.json",
+    "report": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\python-beginner-projects\\sessions\\02b9a4f3-59f2-4e64-8399-b08a8f81d938\\projects-Card-Game\\CGC_REPORT.md"
+  },
+  "repository_name": "python-beginner-projects",
+  "selected_module": "Card Game",
+  "selected_path": "projects/Card Game",
+  "scope": {
+    "path": "projects/Card Game",
+    "type": "directory",
+    "source_files": 1,
+    "analyzed_file_count": 1,
+    "skipped_file_count": 508,
+    "selection_restricted": true,
+    "external_dependency_search": "targeted imports and selected type-name references"
+  },
+  "analysis_started_at": "2026-11-25T08:31:12.685129+00:00",
+  "analysis_duration_seconds": 12.53,
+  "analysis_status": "success",
+  "selected_tools": [
+    "Graphify"
+  ],
+  "tool_errors": {},
+  "cross_boundary_reference_search": {
+    "indexed_source_file_count": 509,
+    "incoming_search_truncated": false,
+    "file_index_truncated": false
+  }
+}

@@ -13,8 +13,8 @@
       "success": true,
       "raw_node_count": 24,
       "raw_edge_count": 38,
-      "graph_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\graphify-out\\graph.json",
-      "analysis_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\graphify-out\\.graphify_analysis.json",
+      "graph_path": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\graphify-out\\graph.json",
+      "analysis_path": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\graphify-out\\.graphify_analysis.json",
       "normalization_success": true
     },
     "LSP:python:pyright": {
@@ -2202,5 +2202,5 @@
     },
     "stage_duration_seconds": 6.26399660000061
   },
-  "shared_graph_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\shared_graph.json"
+  "shared_graph_path": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\Jarvis-Desktop-Voice-Assistant\\shared_graph.json"
 }

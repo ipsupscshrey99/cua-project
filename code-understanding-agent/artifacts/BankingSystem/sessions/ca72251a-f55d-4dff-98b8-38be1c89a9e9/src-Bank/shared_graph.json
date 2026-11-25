@@ -1,0 +1,3545 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "repository_root": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\repositories\\ssoad\\BankingSystem\\src\\Bank",
+    "repository_name": "Bank",
+    "analysis_sources": [
+      "CodeGraphContext"
+    ],
+    "tool_status": {
+      "Graphify": {
+        "success": true,
+        "skipped": true,
+        "state": "skipped",
+        "reason": "Graphify has no verified support for Java."
+      },
+      "LSP": {
+        "success": false,
+        "unavailable": true,
+        "state": "unavailable",
+        "reason": "No language servers available for target languages: java"
+      },
+      "CodeGraphContext": {
+        "success": true,
+        "state": "success",
+        "raw_node_count": 52,
+        "raw_edge_count": 66,
+        "exported_edge_count": 66,
+        "truncated": false,
+        "normalization_success": true
+      }
+    },
+    "stage_durations_seconds": {
+      "codegraphcontext": 13.302164900000207,
+      "cgc_normalization": 0.548674800000299,
+      "entry_point_detection": 0.0011759999997593695,
+      "merge": 0.010426099999676808,
+      "persistence": 0.04013110000050801
+    },
+    "analysis": {},
+    "warnings": [
+      "LSP analysis did not complete successfully"
+    ],
+    "errors": {},
+    "lsp": {
+      "enabled": false,
+      "detected_languages": {},
+      "unsupported_languages": [],
+      "source_status": {}
+    },
+    "routing": {
+      "repository": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\repositories\\ssoad\\BankingSystem\\src\\Bank",
+      "policy": "selective",
+      "detected_languages": {
+        "primary_language": "java",
+        "detection_method": "extension_fallback",
+        "total_files": 5,
+        "ignored_files_count": 0,
+        "languages": {
+          "java": {
+            "name": "java",
+            "file_count": 5,
+            "detection_method": "extension_fallback",
+            "files": [
+              "Bank.java",
+              "BankAccount.java",
+              "CurrentAccount.java",
+              "SavingsAccount.java",
+              "StudentAccount.java"
+            ],
+            "confidence": 0.85,
+            "supporting_evidence": {
+              "project_markers": [],
+              "file_count": 5
+            }
+          }
+        },
+        "unknown_files": []
+      },
+      "required_capabilities": [
+        "graph_generation",
+        "call_relationships",
+        "symbol_extraction"
+      ],
+      "available_analyzers": {
+        "Graphify": {
+          "name": "Graphify",
+          "is_available": true,
+          "reason": "Graphify CLI is available at %USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe",
+          "details": {
+            "executable": "%USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe"
+          }
+        },
+        "CodeGraphContext": {
+          "name": "CodeGraphContext",
+          "is_available": true,
+          "reason": "CodeGraphContext package and MCP client dependencies are installed and available.",
+          "details": {}
+        }
+      },
+      "selected_analyzers": [
+        "CodeGraphContext"
+      ],
+      "reasons": {
+        "CodeGraphContext": "CodeGraphContext provides verified whole-repository analysis for Java."
+      },
+      "scopes": {
+        "CodeGraphContext": {
+          "languages": [
+            "java"
+          ],
+          "scope": "whole_repository"
+        }
+      },
+      "skipped_analyzers": {
+        "Graphify": "Graphify has no verified support for Java.",
+        "LSP": "Not required by the selected routing policy."
+      },
+      "unavailable_analyzers": {
+        "LSP": "No language servers available for target languages: java"
+      },
+      "unsupported_capabilities": [],
+      "expected_outputs": [
+        "codegraphcontext_graph.json"
+      ],
+      "limitations": []
+    },
+    "routing_policy": "selective",
+    "limitations": [],
+    "unsupported_capabilities": []
+  },
+  "nodes": [
+    {
+      "file_path": "BankAccount.java",
+      "id": "class:BankAccount.java:BankAccount%407",
+      "line_number": 7,
+      "name": "BankAccount",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "BankAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java70"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "end_line": 62,
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 7,
+          "name": "BankAccount",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+          "uid": "BankAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java70"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "class",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "CurrentAccount.java",
+      "id": "class:CurrentAccount.java:CurrentAccount%403",
+      "line_number": 3,
+      "name": "CurrentAccount",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "CurrentAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java30"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "end_line": 19,
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 3,
+          "name": "CurrentAccount",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+          "uid": "CurrentAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java30"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "class",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "SavingsAccount.java",
+      "id": "class:SavingsAccount.java:SavingsAccount%405",
+      "line_number": 5,
+      "name": "SavingsAccount",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "SavingsAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java50"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "end_line": 42,
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 5,
+          "name": "SavingsAccount",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+          "uid": "SavingsAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java50"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "class",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "StudentAccount.java",
+      "id": "class:StudentAccount.java:StudentAccount%403",
+      "line_number": 3,
+      "name": "StudentAccount",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "StudentAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java30"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "end_line": 19,
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 3,
+          "name": "StudentAccount",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+          "uid": "StudentAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java30"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "class",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": null,
+      "id": "external_class:unlocated:Serializable%40unlocated",
+      "line_number": null,
+      "name": "Serializable",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "name": "Serializable"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "external_class",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "Bank.java",
+      "id": "file:Bank.java",
+      "line_number": null,
+      "name": "Bank.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/Bank.java"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "is_dependency": false,
+          "language": "java",
+          "name": "Bank.java",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/Bank.java",
+          "relative_path": "Bank.java"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "file",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "BankAccount.java",
+      "id": "file:BankAccount.java",
+      "line_number": null,
+      "name": "BankAccount.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "is_dependency": false,
+          "language": "java",
+          "name": "BankAccount.java",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+          "relative_path": "BankAccount.java"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "file",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "CurrentAccount.java",
+      "id": "file:CurrentAccount.java",
+      "line_number": null,
+      "name": "CurrentAccount.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "is_dependency": false,
+          "language": "java",
+          "name": "CurrentAccount.java",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+          "relative_path": "CurrentAccount.java"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "file",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "SavingsAccount.java",
+      "id": "file:SavingsAccount.java",
+      "line_number": null,
+      "name": "SavingsAccount.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "is_dependency": false,
+          "language": "java",
+          "name": "SavingsAccount.java",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+          "relative_path": "SavingsAccount.java"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "file",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "StudentAccount.java",
+      "id": "file:StudentAccount.java",
+      "line_number": null,
+      "name": "StudentAccount.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "is_dependency": false,
+          "language": "java",
+          "name": "StudentAccount.java",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+          "relative_path": "StudentAccount.java"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "file",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "BankAccount.java",
+      "id": "function:BankAccount.java:BankAccount%4020",
+      "line_number": 20,
+      "name": "BankAccount",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "BankAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java200"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "arg_types": [
+            "String",
+            "Double",
+            "Double"
+          ],
+          "args": [
+            "name",
+            "balance",
+            "min_balance"
+          ],
+          "class_context": "BankAccount",
+          "context": "BankAccount",
+          "cyclomatic_complexity": 1,
+          "end_line": 28,
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 20,
+          "name": "BankAccount",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+          "uid": "BankAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java200"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "BankAccount.java",
+      "id": "function:BankAccount.java:deposit%4031",
+      "line_number": 31,
+      "name": "deposit",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "depositC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java310"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "arg_types": [
+            "Double"
+          ],
+          "args": [
+            "amount"
+          ],
+          "class_context": "BankAccount",
+          "context": "BankAccount",
+          "cyclomatic_complexity": 1,
+          "end_line": 37,
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 31,
+          "name": "deposit",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+          "uid": "depositC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java310"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "BankAccount.java",
+      "id": "function:BankAccount.java:getbalance%4053",
+      "line_number": 53,
+      "name": "getbalance",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "getbalanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java530"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "arg_types": [],
+          "args": [],
+          "class_context": "BankAccount",
+          "context": "BankAccount",
+          "cyclomatic_complexity": 1,
+          "end_line": 56,
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 53,
+          "name": "getbalance",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+          "uid": "getbalanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java530"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "BankAccount.java",
+      "id": "function:BankAccount.java:toString%4058",
+      "line_number": 58,
+      "name": "toString",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "toStringC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java580"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "arg_types": [],
+          "args": [],
+          "class_context": "BankAccount",
+          "context": "BankAccount",
+          "cyclomatic_complexity": 1,
+          "end_line": 61,
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 58,
+          "name": "toString",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+          "uid": "toStringC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java580"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "BankAccount.java",
+      "id": "function:BankAccount.java:withdraw%4039",
+      "line_number": 39,
+      "name": "withdraw",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "withdrawC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java390"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "arg_types": [
+            "Double"
+          ],
+          "args": [
+            "amount"
+          ],
+          "class_context": "BankAccount",
+          "context": "BankAccount",
+          "cyclomatic_complexity": 1,
+          "end_line": 51,
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 39,
+          "name": "withdraw",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+          "uid": "withdrawC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java390"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "CurrentAccount.java",
+      "id": "function:CurrentAccount.java:CurrentAccount%4012",
+      "line_number": 12,
+      "name": "CurrentAccount",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "CurrentAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java120"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "arg_types": [
+            "String",
+            "Double",
+            "String"
+          ],
+          "args": [
+            "name",
+            "balance",
+            "tradeLicenseNumber"
+          ],
+          "class_context": "CurrentAccount",
+          "context": "CurrentAccount",
+          "cyclomatic_complexity": 1,
+          "end_line": 16,
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 12,
+          "name": "CurrentAccount",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+          "uid": "CurrentAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java120"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "SavingsAccount.java",
+      "id": "function:SavingsAccount.java:SavingsAccount%4015",
+      "line_number": 15,
+      "name": "SavingsAccount",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "SavingsAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java150"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "arg_types": [
+            "String",
+            "Double",
+            "Double"
+          ],
+          "args": [
+            "name",
+            "balance",
+            "maxWithLimit"
+          ],
+          "class_context": "SavingsAccount",
+          "context": "SavingsAccount",
+          "cyclomatic_complexity": 1,
+          "end_line": 19,
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 15,
+          "name": "SavingsAccount",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+          "uid": "SavingsAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java150"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "SavingsAccount.java",
+      "id": "function:SavingsAccount.java:getNetBalance%4021",
+      "line_number": 21,
+      "name": "getNetBalance",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "getNetBalanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java210"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "arg_types": [],
+          "args": [],
+          "class_context": "SavingsAccount",
+          "context": "SavingsAccount",
+          "cyclomatic_complexity": 1,
+          "end_line": 25,
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 21,
+          "name": "getNetBalance",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+          "uid": "getNetBalanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java210"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "SavingsAccount.java",
+      "id": "function:SavingsAccount.java:withdraw%4027",
+      "line_number": 27,
+      "name": "withdraw",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "withdrawC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java270"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "arg_types": [
+            "Double"
+          ],
+          "args": [
+            "amount"
+          ],
+          "class_context": "SavingsAccount",
+          "context": "SavingsAccount",
+          "cyclomatic_complexity": 1,
+          "end_line": 39,
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 27,
+          "name": "withdraw",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+          "uid": "withdrawC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java270"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "StudentAccount.java",
+      "id": "function:StudentAccount.java:StudentAccount%4010",
+      "line_number": 10,
+      "name": "StudentAccount",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "StudentAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java100"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "arg_types": [
+            "String",
+            "Double",
+            "String"
+          ],
+          "args": [
+            "name",
+            "balance",
+            "institutionName"
+          ],
+          "class_context": "StudentAccount",
+          "context": "StudentAccount",
+          "cyclomatic_complexity": 1,
+          "end_line": 15,
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 10,
+          "name": "StudentAccount",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+          "uid": "StudentAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java100"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "function",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": null,
+      "id": "module:unlocated:Exceptions.MaxBalance%40unlocated",
+      "line_number": null,
+      "name": "Exceptions.MaxBalance",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "full_import_name": "Exceptions.MaxBalance",
+          "lang": "java",
+          "name": "Exceptions.MaxBalance"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "module",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": null,
+      "id": "module:unlocated:Exceptions.MaxWithdraw%40unlocated",
+      "line_number": null,
+      "name": "Exceptions.MaxWithdraw",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "full_import_name": "Exceptions.MaxWithdraw",
+          "lang": "java",
+          "name": "Exceptions.MaxWithdraw"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "module",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": null,
+      "id": "module:unlocated:java.io.Serializable%40unlocated",
+      "line_number": null,
+      "name": "java.io.Serializable",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "full_import_name": "java.io.Serializable",
+          "lang": "java",
+          "name": "java.io.Serializable"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "module",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "BankAccount.java",
+      "id": "parameter:BankAccount.java:amount%40function%3A31",
+      "line_number": null,
+      "name": "amount",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "amountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java31"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "function_line_number": 31,
+          "name": "amount",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+          "uid": "amountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java31"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "parameter",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "BankAccount.java",
+      "id": "parameter:BankAccount.java:amount%40function%3A39",
+      "line_number": null,
+      "name": "amount",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "amountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java39"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "function_line_number": 39,
+          "name": "amount",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+          "uid": "amountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java39"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "parameter",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "BankAccount.java",
+      "id": "parameter:BankAccount.java:balance%40function%3A20",
+      "line_number": null,
+      "name": "balance",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java20"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "function_line_number": 20,
+          "name": "balance",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+          "uid": "balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java20"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "parameter",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "BankAccount.java",
+      "id": "parameter:BankAccount.java:min_balance%40function%3A20",
+      "line_number": null,
+      "name": "min_balance",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "min_balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java20"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "function_line_number": 20,
+          "name": "min_balance",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+          "uid": "min_balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java20"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "parameter",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "BankAccount.java",
+      "id": "parameter:BankAccount.java:name%40function%3A20",
+      "line_number": null,
+      "name": "name",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "nameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java20"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "function_line_number": 20,
+          "name": "name",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+          "uid": "nameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java20"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "parameter",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "CurrentAccount.java",
+      "id": "parameter:CurrentAccount.java:balance%40function%3A12",
+      "line_number": null,
+      "name": "balance",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java12"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "function_line_number": 12,
+          "name": "balance",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+          "uid": "balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java12"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "parameter",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "CurrentAccount.java",
+      "id": "parameter:CurrentAccount.java:name%40function%3A12",
+      "line_number": null,
+      "name": "name",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "nameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java12"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "function_line_number": 12,
+          "name": "name",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+          "uid": "nameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java12"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "parameter",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "CurrentAccount.java",
+      "id": "parameter:CurrentAccount.java:tradeLicenseNumber%40function%3A12",
+      "line_number": null,
+      "name": "tradeLicenseNumber",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "tradeLicenseNumberC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java12"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "function_line_number": 12,
+          "name": "tradeLicenseNumber",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+          "uid": "tradeLicenseNumberC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java12"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "parameter",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "SavingsAccount.java",
+      "id": "parameter:SavingsAccount.java:amount%40function%3A27",
+      "line_number": null,
+      "name": "amount",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "amountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java27"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "function_line_number": 27,
+          "name": "amount",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+          "uid": "amountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java27"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "parameter",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "SavingsAccount.java",
+      "id": "parameter:SavingsAccount.java:balance%40function%3A15",
+      "line_number": null,
+      "name": "balance",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java15"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "function_line_number": 15,
+          "name": "balance",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+          "uid": "balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java15"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "parameter",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "SavingsAccount.java",
+      "id": "parameter:SavingsAccount.java:maxWithLimit%40function%3A15",
+      "line_number": null,
+      "name": "maxWithLimit",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "maxWithLimitC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java15"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "function_line_number": 15,
+          "name": "maxWithLimit",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+          "uid": "maxWithLimitC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java15"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "parameter",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "SavingsAccount.java",
+      "id": "parameter:SavingsAccount.java:name%40function%3A15",
+      "line_number": null,
+      "name": "name",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "nameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java15"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "function_line_number": 15,
+          "name": "name",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+          "uid": "nameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java15"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "parameter",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "StudentAccount.java",
+      "id": "parameter:StudentAccount.java:balance%40function%3A10",
+      "line_number": null,
+      "name": "balance",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java10"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "function_line_number": 10,
+          "name": "balance",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+          "uid": "balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java10"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "parameter",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "StudentAccount.java",
+      "id": "parameter:StudentAccount.java:institutionName%40function%3A10",
+      "line_number": null,
+      "name": "institutionName",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "institutionNameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java10"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "function_line_number": 10,
+          "name": "institutionName",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+          "uid": "institutionNameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java10"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "parameter",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "StudentAccount.java",
+      "id": "parameter:StudentAccount.java:name%40function%3A10",
+      "line_number": null,
+      "name": "name",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "nameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java10"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "function_line_number": 10,
+          "name": "name",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+          "uid": "nameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java10"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "parameter",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": ".",
+      "id": "repository:.",
+      "line_number": null,
+      "name": "Bank",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "commit_hash": "959f5afb385ea739da9caa500d2b2f27d14bd3d4",
+          "indexed_at": "2026-11-25T08:41:09.797216+00:00",
+          "is_dependency": false,
+          "name": "Bank",
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "repository",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "BankAccount.java",
+      "id": "variable:BankAccount.java:acc_num",
+      "line_number": 16,
+      "name": "acc_num",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "acc_numC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java160"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "context": "BankAccount",
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 16,
+          "name": "acc_num",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+          "uid": "acc_numC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java160"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "variable",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "BankAccount.java",
+      "id": "variable:BankAccount.java:balance",
+      "line_number": 14,
+      "name": "balance",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java140"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "context": "BankAccount",
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 14,
+          "name": "balance",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+          "uid": "balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java140"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "variable",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "BankAccount.java",
+      "id": "variable:BankAccount.java:min_balance",
+      "line_number": 15,
+      "name": "min_balance",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "min_balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java150"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "context": "BankAccount",
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 15,
+          "name": "min_balance",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+          "uid": "min_balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java150"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "variable",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "BankAccount.java",
+      "id": "variable:BankAccount.java:name",
+      "line_number": 13,
+      "name": "name",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "nameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java130"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "context": "BankAccount",
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 13,
+          "name": "name",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+          "uid": "nameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java130"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "variable",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "BankAccount.java",
+      "id": "variable:BankAccount.java:serialVersionUID",
+      "line_number": 12,
+      "name": "serialVersionUID",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "serialVersionUIDC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java120"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "context": "BankAccount",
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 12,
+          "name": "serialVersionUID",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+          "uid": "serialVersionUIDC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java120"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "variable",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "CurrentAccount.java",
+      "id": "variable:CurrentAccount.java:serialVersionUID",
+      "line_number": 8,
+      "name": "serialVersionUID",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "serialVersionUIDC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java80"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "context": "CurrentAccount",
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 8,
+          "name": "serialVersionUID",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+          "uid": "serialVersionUIDC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java80"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "variable",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "CurrentAccount.java",
+      "id": "variable:CurrentAccount.java:tradeLicenseNumber",
+      "line_number": 9,
+      "name": "tradeLicenseNumber",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "tradeLicenseNumberC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java90"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "context": "CurrentAccount",
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 9,
+          "name": "tradeLicenseNumber",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+          "uid": "tradeLicenseNumberC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java90"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "variable",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "SavingsAccount.java",
+      "id": "variable:SavingsAccount.java:NetBalance",
+      "line_number": 23,
+      "name": "NetBalance",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "NetBalanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java230"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "context": "getNetBalance",
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 23,
+          "name": "NetBalance",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+          "uid": "NetBalanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java230"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "variable",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "SavingsAccount.java",
+      "id": "variable:SavingsAccount.java:maxWithLimit",
+      "line_number": 12,
+      "name": "maxWithLimit",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "maxWithLimitC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java120"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "context": "SavingsAccount",
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 12,
+          "name": "maxWithLimit",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+          "uid": "maxWithLimitC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java120"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "variable",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "SavingsAccount.java",
+      "id": "variable:SavingsAccount.java:rate",
+      "line_number": 11,
+      "name": "rate",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "rateC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java110"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "context": "SavingsAccount",
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 11,
+          "name": "rate",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+          "uid": "rateC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java110"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "variable",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "SavingsAccount.java",
+      "id": "variable:SavingsAccount.java:serialVersionUID",
+      "line_number": 10,
+      "name": "serialVersionUID",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "serialVersionUIDC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java100"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "context": "SavingsAccount",
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 10,
+          "name": "serialVersionUID",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+          "uid": "serialVersionUIDC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java100"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "variable",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "StudentAccount.java",
+      "id": "variable:StudentAccount.java:institutionName",
+      "line_number": 8,
+      "name": "institutionName",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "institutionNameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java80"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "context": "StudentAccount",
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 8,
+          "name": "institutionName",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+          "uid": "institutionNameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java80"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "variable",
+      "entry_point_status": "unknown"
+    },
+    {
+      "file_path": "StudentAccount.java",
+      "id": "variable:StudentAccount.java:serialVersionUID",
+      "line_number": 7,
+      "name": "serialVersionUID",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {
+        "CodeGraphContext": [
+          "serialVersionUIDC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java70"
+        ]
+      },
+      "properties": {
+        "CodeGraphContext": {
+          "context": "StudentAccount",
+          "is_dependency": false,
+          "lang": "java",
+          "line_number": 7,
+          "name": "serialVersionUID",
+          "occurrence_index": 0,
+          "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+          "uid": "serialVersionUIDC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java70"
+        }
+      },
+      "qualified_name": null,
+      "source_facts": [
+        {
+          "property": "entry_point_status",
+          "value": "unknown",
+          "source": "Integration",
+          "evidence": "Derived from explicit entry_point facts; absent tool facts remain unknown.",
+          "confidence": "derived"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "type": "variable",
+      "entry_point_status": "unknown"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge:class:BankAccount.java:BankAccount%407-[CONTAINS]->function:BankAccount.java:BankAccount%4020",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:BankAccount.java:BankAccount%407",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:BankAccount.java:BankAccount%4020",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:BankAccount.java:BankAccount%407-[CONTAINS]->function:BankAccount.java:deposit%4031",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:BankAccount.java:BankAccount%407",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:BankAccount.java:deposit%4031",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:BankAccount.java:BankAccount%407-[CONTAINS]->function:BankAccount.java:getbalance%4053",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:BankAccount.java:BankAccount%407",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:BankAccount.java:getbalance%4053",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:BankAccount.java:BankAccount%407-[CONTAINS]->function:BankAccount.java:toString%4058",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:BankAccount.java:BankAccount%407",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:BankAccount.java:toString%4058",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:BankAccount.java:BankAccount%407-[CONTAINS]->function:BankAccount.java:withdraw%4039",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:BankAccount.java:BankAccount%407",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:BankAccount.java:withdraw%4039",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:BankAccount.java:BankAccount%407-[INHERITS]->external_class:unlocated:Serializable%40unlocated",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "confidence_label": "INFERRED"
+        }
+      },
+      "source": "class:BankAccount.java:BankAccount%407",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "external_class:unlocated:Serializable%40unlocated",
+      "type": "INHERITS"
+    },
+    {
+      "id": "edge:class:CurrentAccount.java:CurrentAccount%403-[CONTAINS]->function:CurrentAccount.java:CurrentAccount%4012",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:CurrentAccount.java:CurrentAccount%403",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:CurrentAccount.java:CurrentAccount%4012",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:SavingsAccount.java:SavingsAccount%405-[CONTAINS]->function:SavingsAccount.java:SavingsAccount%4015",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:SavingsAccount.java:SavingsAccount%405",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:SavingsAccount.java:SavingsAccount%4015",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:SavingsAccount.java:SavingsAccount%405-[CONTAINS]->function:SavingsAccount.java:getNetBalance%4021",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:SavingsAccount.java:SavingsAccount%405",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:SavingsAccount.java:getNetBalance%4021",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:SavingsAccount.java:SavingsAccount%405-[CONTAINS]->function:SavingsAccount.java:withdraw%4027",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:SavingsAccount.java:SavingsAccount%405",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:SavingsAccount.java:withdraw%4027",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:StudentAccount.java:StudentAccount%403-[CONTAINS]->function:StudentAccount.java:StudentAccount%4010",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:StudentAccount.java:StudentAccount%403",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:StudentAccount.java:StudentAccount%4010",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->class:BankAccount.java:BankAccount%407",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:BankAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:BankAccount.java:BankAccount%407",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->function:BankAccount.java:BankAccount%4020",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:BankAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:BankAccount.java:BankAccount%4020",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->function:BankAccount.java:deposit%4031",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:BankAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:BankAccount.java:deposit%4031",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->function:BankAccount.java:getbalance%4053",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:BankAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:BankAccount.java:getbalance%4053",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->function:BankAccount.java:toString%4058",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:BankAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:BankAccount.java:toString%4058",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->function:BankAccount.java:withdraw%4039",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:BankAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:BankAccount.java:withdraw%4039",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->variable:BankAccount.java:acc_num",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:BankAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:BankAccount.java:acc_num",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->variable:BankAccount.java:balance",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:BankAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:BankAccount.java:balance",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->variable:BankAccount.java:min_balance",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:BankAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:BankAccount.java:min_balance",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->variable:BankAccount.java:name",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:BankAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:BankAccount.java:name",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->variable:BankAccount.java:serialVersionUID",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:BankAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:BankAccount.java:serialVersionUID",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:BankAccount.java-[IMPORTS]->module:unlocated:Exceptions.MaxBalance%40unlocated",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "alias": "",
+          "full_import_name": "Exceptions.MaxBalance",
+          "imported_name": "Exceptions.MaxBalance",
+          "lang": "java",
+          "line_number": 4
+        }
+      },
+      "source": "file:BankAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "module:unlocated:Exceptions.MaxBalance%40unlocated",
+      "type": "IMPORTS"
+    },
+    {
+      "id": "edge:file:BankAccount.java-[IMPORTS]->module:unlocated:Exceptions.MaxWithdraw%40unlocated",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "alias": "",
+          "full_import_name": "Exceptions.MaxWithdraw",
+          "imported_name": "Exceptions.MaxWithdraw",
+          "lang": "java",
+          "line_number": 5
+        }
+      },
+      "source": "file:BankAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "module:unlocated:Exceptions.MaxWithdraw%40unlocated",
+      "type": "IMPORTS"
+    },
+    {
+      "id": "edge:file:BankAccount.java-[IMPORTS]->module:unlocated:java.io.Serializable%40unlocated",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "alias": "",
+          "full_import_name": "java.io.Serializable",
+          "imported_name": "java.io.Serializable",
+          "lang": "java",
+          "line_number": 2
+        }
+      },
+      "source": "file:BankAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "module:unlocated:java.io.Serializable%40unlocated",
+      "type": "IMPORTS"
+    },
+    {
+      "id": "edge:file:CurrentAccount.java-[CONTAINS]->class:CurrentAccount.java:CurrentAccount%403",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:CurrentAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:CurrentAccount.java:CurrentAccount%403",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:CurrentAccount.java-[CONTAINS]->function:CurrentAccount.java:CurrentAccount%4012",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:CurrentAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:CurrentAccount.java:CurrentAccount%4012",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:CurrentAccount.java-[CONTAINS]->variable:CurrentAccount.java:serialVersionUID",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:CurrentAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:CurrentAccount.java:serialVersionUID",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:CurrentAccount.java-[CONTAINS]->variable:CurrentAccount.java:tradeLicenseNumber",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:CurrentAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:CurrentAccount.java:tradeLicenseNumber",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[CONTAINS]->class:SavingsAccount.java:SavingsAccount%405",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:SavingsAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:SavingsAccount.java:SavingsAccount%405",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[CONTAINS]->function:SavingsAccount.java:SavingsAccount%4015",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:SavingsAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:SavingsAccount.java:SavingsAccount%4015",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[CONTAINS]->function:SavingsAccount.java:getNetBalance%4021",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:SavingsAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:SavingsAccount.java:getNetBalance%4021",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[CONTAINS]->function:SavingsAccount.java:withdraw%4027",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:SavingsAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:SavingsAccount.java:withdraw%4027",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[CONTAINS]->variable:SavingsAccount.java:NetBalance",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:SavingsAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:SavingsAccount.java:NetBalance",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[CONTAINS]->variable:SavingsAccount.java:maxWithLimit",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:SavingsAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:SavingsAccount.java:maxWithLimit",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[CONTAINS]->variable:SavingsAccount.java:rate",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:SavingsAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:SavingsAccount.java:rate",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[CONTAINS]->variable:SavingsAccount.java:serialVersionUID",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:SavingsAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:SavingsAccount.java:serialVersionUID",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[IMPORTS]->module:unlocated:Exceptions.MaxBalance%40unlocated",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "alias": "",
+          "full_import_name": "Exceptions.MaxBalance",
+          "imported_name": "Exceptions.MaxBalance",
+          "lang": "java",
+          "line_number": 2
+        }
+      },
+      "source": "file:SavingsAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "module:unlocated:Exceptions.MaxBalance%40unlocated",
+      "type": "IMPORTS"
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[IMPORTS]->module:unlocated:Exceptions.MaxWithdraw%40unlocated",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "alias": "",
+          "full_import_name": "Exceptions.MaxWithdraw",
+          "imported_name": "Exceptions.MaxWithdraw",
+          "lang": "java",
+          "line_number": 3
+        }
+      },
+      "source": "file:SavingsAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "module:unlocated:Exceptions.MaxWithdraw%40unlocated",
+      "type": "IMPORTS"
+    },
+    {
+      "id": "edge:file:StudentAccount.java-[CONTAINS]->class:StudentAccount.java:StudentAccount%403",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:StudentAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:StudentAccount.java:StudentAccount%403",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:StudentAccount.java-[CONTAINS]->function:StudentAccount.java:StudentAccount%4010",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:StudentAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:StudentAccount.java:StudentAccount%4010",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:StudentAccount.java-[CONTAINS]->variable:StudentAccount.java:institutionName",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:StudentAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:StudentAccount.java:institutionName",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:StudentAccount.java-[CONTAINS]->variable:StudentAccount.java:serialVersionUID",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:StudentAccount.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:StudentAccount.java:serialVersionUID",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:function:BankAccount.java:BankAccount%4020-[HAS_PARAMETER]->parameter:BankAccount.java:balance%40function%3A20",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:BankAccount.java:BankAccount%4020",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:BankAccount.java:balance%40function%3A20",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:BankAccount.java:BankAccount%4020-[HAS_PARAMETER]->parameter:BankAccount.java:min_balance%40function%3A20",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:BankAccount.java:BankAccount%4020",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:BankAccount.java:min_balance%40function%3A20",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:BankAccount.java:BankAccount%4020-[HAS_PARAMETER]->parameter:BankAccount.java:name%40function%3A20",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:BankAccount.java:BankAccount%4020",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:BankAccount.java:name%40function%3A20",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:BankAccount.java:deposit%4031-[HAS_PARAMETER]->parameter:BankAccount.java:amount%40function%3A31",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:BankAccount.java:deposit%4031",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:BankAccount.java:amount%40function%3A31",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:BankAccount.java:withdraw%4039-[HAS_PARAMETER]->parameter:BankAccount.java:amount%40function%3A39",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:BankAccount.java:withdraw%4039",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:BankAccount.java:amount%40function%3A39",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:CurrentAccount.java:CurrentAccount%4012-[HAS_PARAMETER]->parameter:CurrentAccount.java:balance%40function%3A12",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:CurrentAccount.java:CurrentAccount%4012",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:CurrentAccount.java:balance%40function%3A12",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:CurrentAccount.java:CurrentAccount%4012-[HAS_PARAMETER]->parameter:CurrentAccount.java:name%40function%3A12",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:CurrentAccount.java:CurrentAccount%4012",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:CurrentAccount.java:name%40function%3A12",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:CurrentAccount.java:CurrentAccount%4012-[HAS_PARAMETER]->parameter:CurrentAccount.java:tradeLicenseNumber%40function%3A12",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:CurrentAccount.java:CurrentAccount%4012",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:CurrentAccount.java:tradeLicenseNumber%40function%3A12",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:SavingsAccount.java:SavingsAccount%4015-[HAS_PARAMETER]->parameter:SavingsAccount.java:balance%40function%3A15",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:SavingsAccount.java:SavingsAccount%4015",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:SavingsAccount.java:balance%40function%3A15",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:SavingsAccount.java:SavingsAccount%4015-[HAS_PARAMETER]->parameter:SavingsAccount.java:maxWithLimit%40function%3A15",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:SavingsAccount.java:SavingsAccount%4015",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:SavingsAccount.java:maxWithLimit%40function%3A15",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:SavingsAccount.java:SavingsAccount%4015-[HAS_PARAMETER]->parameter:SavingsAccount.java:name%40function%3A15",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:SavingsAccount.java:SavingsAccount%4015",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:SavingsAccount.java:name%40function%3A15",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:SavingsAccount.java:getNetBalance%4021-[CALLS]->function:BankAccount.java:getbalance%4053",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "args": [],
+          "args_key": "[]",
+          "confidence": 0.95,
+          "confidence_label": "EXTRACTED",
+          "full_call_name": "getbalance",
+          "line_number": 23,
+          "resolution_tier": 2
+        }
+      },
+      "source": "function:SavingsAccount.java:getNetBalance%4021",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:BankAccount.java:getbalance%4053",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:SavingsAccount.java:withdraw%4027-[CALLS]->function:BankAccount.java:withdraw%4039",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "args": [
+            "amount"
+          ],
+          "args_key": "[\"amount\"]",
+          "confidence": 0.72,
+          "confidence_label": "INFERRED",
+          "full_call_name": "super.withdraw",
+          "line_number": 31,
+          "resolution_tier": 4
+        }
+      },
+      "source": "function:SavingsAccount.java:withdraw%4027",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:BankAccount.java:withdraw%4039",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:SavingsAccount.java:withdraw%4027-[CALLS]->function:SavingsAccount.java:withdraw%4027",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "args": [
+            "amount"
+          ],
+          "args_key": "[\"amount\"]",
+          "confidence": 0.72,
+          "confidence_label": "INFERRED",
+          "full_call_name": "super.withdraw",
+          "line_number": 31,
+          "resolution_tier": 4
+        }
+      },
+      "source": "function:SavingsAccount.java:withdraw%4027",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:SavingsAccount.java:withdraw%4027",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:SavingsAccount.java:withdraw%4027-[HAS_PARAMETER]->parameter:SavingsAccount.java:amount%40function%3A27",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:SavingsAccount.java:withdraw%4027",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:SavingsAccount.java:amount%40function%3A27",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:StudentAccount.java:StudentAccount%4010-[HAS_PARAMETER]->parameter:StudentAccount.java:balance%40function%3A10",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:StudentAccount.java:StudentAccount%4010",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:StudentAccount.java:balance%40function%3A10",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:StudentAccount.java:StudentAccount%4010-[HAS_PARAMETER]->parameter:StudentAccount.java:institutionName%40function%3A10",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:StudentAccount.java:StudentAccount%4010",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:StudentAccount.java:institutionName%40function%3A10",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:StudentAccount.java:StudentAccount%4010-[HAS_PARAMETER]->parameter:StudentAccount.java:name%40function%3A10",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:StudentAccount.java:StudentAccount%4010",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:StudentAccount.java:name%40function%3A10",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:repository:.-[CONTAINS]->file:Bank.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "repository:.",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:Bank.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:repository:.-[CONTAINS]->file:BankAccount.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "repository:.",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:BankAccount.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:repository:.-[CONTAINS]->file:CurrentAccount.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "repository:.",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:CurrentAccount.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:repository:.-[CONTAINS]->file:SavingsAccount.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "repository:.",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:SavingsAccount.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:repository:.-[CONTAINS]->file:StudentAccount.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "repository:.",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:StudentAccount.java",
+      "type": "CONTAINS"
+    }
+  ]
+}

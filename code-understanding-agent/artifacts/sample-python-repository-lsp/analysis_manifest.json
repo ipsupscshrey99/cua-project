@@ -1,6 +1,6 @@
 {
-  "repository": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\sample-python-repository",
-  "analysis_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\sample-python-repository",
+  "repository": "%USERPROFILE%\\Documents\\code-understanding-project\\sample-python-repository",
+  "analysis_path": "%USERPROFILE%\\Documents\\code-understanding-project\\sample-python-repository",
   "source_url": null,
   "source_branch": null,
   "database": "ladybugdb",
@@ -16,15 +16,15 @@
   "node_count": 140,
   "edge_limit": 2000,
   "artifacts": {
-    "knowledge_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\knowledge_graph.mmd",
-    "call_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\call_graph.mmd",
-    "knowledge_graph_html": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\knowledge_graph.html",
-    "call_graph_html": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\call_graph.html",
-    "graph_data": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\knowledge_graph.json",
-    "native_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\codegraphcontext_graph.json",
-    "report": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\CGC_REPORT.md",
-    "shared_graph_visualization": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\shared_graph.html",
-    "index": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\index.html"
+    "knowledge_graph": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\knowledge_graph.mmd",
+    "call_graph": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\call_graph.mmd",
+    "knowledge_graph_html": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\knowledge_graph.html",
+    "call_graph_html": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\call_graph.html",
+    "graph_data": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\knowledge_graph.json",
+    "native_graph": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\codegraphcontext_graph.json",
+    "report": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\CGC_REPORT.md",
+    "shared_graph_visualization": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\shared_graph.html",
+    "index": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\index.html"
   },
   "tool_status": {
     "CodeGraphContext": {
@@ -39,8 +39,8 @@
       "success": true,
       "raw_node_count": 64,
       "raw_edge_count": 82,
-      "graph_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\graphify-out\\graph.json",
-      "analysis_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\graphify-out\\.graphify_analysis.json",
+      "graph_path": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\graphify-out\\graph.json",
+      "analysis_path": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\graphify-out\\.graphify_analysis.json",
       "normalization_success": true
     },
     "LSP:python:pyright": {
@@ -109,6 +109,6 @@
     },
     "stage_duration_seconds": 5.671024499999476
   },
-  "shared_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\shared_graph.json",
-  "merge_report": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\merge_report.json"
+  "shared_graph": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\shared_graph.json",
+  "merge_report": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\merge_report.json"
 }

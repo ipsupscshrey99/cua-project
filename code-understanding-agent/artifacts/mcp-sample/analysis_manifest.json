@@ -1,5 +1,5 @@
 {
-  "repository": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\sample-python-repository",
+  "repository": "%USERPROFILE%\\Documents\\code-understanding-project\\sample-python-repository",
   "database": "ladybugdb",
   "integration": "CodeGraphContext MCP stdio",
   "index_job_id": "6f10336b-1f57-4b54-a711-5549a097fe8f",
@@ -8,11 +8,11 @@
   "call_edge_count": 28,
   "edge_limit": 300,
   "artifacts": {
-    "knowledge_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample\\knowledge_graph.mmd",
-    "call_graph": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample\\call_graph.mmd",
-    "knowledge_graph_html": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample\\knowledge_graph.html",
-    "call_graph_html": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample\\call_graph.html",
-    "graph_data": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample\\knowledge_graph.json",
-    "report": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample\\CGC_REPORT.md"
+    "knowledge_graph": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample\\knowledge_graph.mmd",
+    "call_graph": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample\\call_graph.mmd",
+    "knowledge_graph_html": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample\\knowledge_graph.html",
+    "call_graph_html": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample\\call_graph.html",
+    "graph_data": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample\\knowledge_graph.json",
+    "report": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\mcp-sample\\CGC_REPORT.md"
   }
 }

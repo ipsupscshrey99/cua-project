@@ -1,0 +1,750 @@
+{
+  "internal": [
+    {
+      "id": "edge:symbol:__init__.py:__init__.py-[RE_EXPORTS]->symbol:celery.py:celery.py",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "export",
+          "relation": "re_exports",
+          "source": "init",
+          "source_file": "__init__.py",
+          "source_location": "L3",
+          "target": "celery",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:__init__.py:__init__.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:celery.py:celery.py",
+      "type": "RE_EXPORTS"
+    },
+    {
+      "id": "edge:symbol:asgi.py:ASGI%20config%20for%20banking_system%20project.%20It%20exposes%20the%20ASGI%20callable%20as%20a%E2%80%A6-[RATIONALE_FOR]->symbol:asgi.py:asgi.py",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "rationale_for",
+          "source": "asgi_rationale_1",
+          "source_file": "asgi.py",
+          "source_location": "L1",
+          "target": "asgi",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:asgi.py:ASGI%20config%20for%20banking_system%20project.%20It%20exposes%20the%20ASGI%20callable%20as%20a%E2%80%A6",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:asgi.py:asgi.py",
+      "type": "RATIONALE_FOR"
+    },
+    {
+      "id": "edge:symbol:celery.py:celery.py-[CONTAINS]->function:celery.py:debug_task%4032",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "contains",
+          "source": "celery",
+          "source_file": "celery.py",
+          "source_location": "L32",
+          "target": "celery_debug_task",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:celery.py:celery.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:celery.py:debug_task%4032",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:symbol:settings.py:Django%20settings%20for%20banking_system%20project.%20Generated%20by%20%27django-admin%E2%80%A6-[RATIONALE_FOR]->symbol:settings.py:settings.py",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "rationale_for",
+          "source": "settings_rationale_1",
+          "source_file": "settings.py",
+          "source_location": "L1",
+          "target": "settings",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:settings.py:Django%20settings%20for%20banking_system%20project.%20Generated%20by%20%27django-admin%E2%80%A6",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:settings.py:settings.py",
+      "type": "RATIONALE_FOR"
+    },
+    {
+      "id": "edge:symbol:urls.py:banking_system%20URL%20Configuration%20The%20%60urlpatterns%60%20list%20routes%20URLs%20to%20views.%E2%80%A6-[RATIONALE_FOR]->symbol:urls.py:urls.py",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "rationale_for",
+          "source": "urls_rationale_1",
+          "source_file": "urls.py",
+          "source_location": "L1",
+          "target": "urls",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:urls.py:banking_system%20URL%20Configuration%20The%20%60urlpatterns%60%20list%20routes%20URLs%20to%20views.%E2%80%A6",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:urls.py:urls.py",
+      "type": "RATIONALE_FOR"
+    },
+    {
+      "id": "edge:symbol:wsgi.py:WSGI%20config%20for%20banking_system%20project.%20It%20exposes%20the%20WSGI%20callable%20as%20a%E2%80%A6-[RATIONALE_FOR]->symbol:wsgi.py:wsgi.py",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "rationale_for",
+          "source": "wsgi_rationale_1",
+          "source_file": "wsgi.py",
+          "source_location": "L1",
+          "target": "wsgi",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:wsgi.py:WSGI%20config%20for%20banking_system%20project.%20It%20exposes%20the%20WSGI%20callable%20as%20a%E2%80%A6",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:wsgi.py:wsgi.py",
+      "type": "RATIONALE_FOR"
+    }
+  ],
+  "outgoing_external": [
+    {
+      "source_file": "banking_system/__init__.py",
+      "source_line": 2,
+      "symbol": ".celery",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": ""
+    },
+    {
+      "source_file": "banking_system/__init__.py",
+      "source_line": 1,
+      "symbol": "__future__",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "from __future__ import absolute_import, unicode_literals"
+    },
+    {
+      "source_file": "banking_system/asgi.py",
+      "source_line": 11,
+      "symbol": "django.core.asgi",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": ""
+    },
+    {
+      "source_file": "banking_system/asgi.py",
+      "source_line": 9,
+      "symbol": "os",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": ""
+    },
+    {
+      "source_file": "banking_system/celery.py",
+      "source_line": 1,
+      "symbol": "__future__",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "from __future__ import absolute_import, unicode_literals"
+    },
+    {
+      "source_file": "banking_system/celery.py",
+      "source_line": 6,
+      "symbol": "celery.schedules",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "from celery.schedules import crontab"
+    },
+    {
+      "source_file": "banking_system/celery.py",
+      "source_line": 2,
+      "symbol": "os",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": ""
+    },
+    {
+      "source_file": "banking_system/settings.py",
+      "source_line": 12,
+      "symbol": "pathlib",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": ""
+    },
+    {
+      "source_file": "banking_system/urls.py",
+      "source_line": 18,
+      "symbol": "core.views",
+      "reference_type": "import",
+      "target_file": "core/views.py",
+      "resolution_status": "resolved",
+      "boundary": "outgoing",
+      "evidence": ""
+    },
+    {
+      "source_file": "banking_system/urls.py",
+      "source_line": 16,
+      "symbol": "django.contrib",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "from django.contrib import admin"
+    },
+    {
+      "source_file": "banking_system/urls.py",
+      "source_line": 17,
+      "symbol": "django.urls",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "from django.urls import include, path"
+    },
+    {
+      "source_file": "banking_system/wsgi.py",
+      "source_line": 11,
+      "symbol": "django.core.wsgi",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": ""
+    },
+    {
+      "source_file": "banking_system/wsgi.py",
+      "source_line": 9,
+      "symbol": "os",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": ""
+    },
+    {
+      "id": "edge:function:celery.py:debug_task%4032-[REFERENCES]->symbol:unlocated:task%40task",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "decorator",
+          "relation": "references",
+          "source": "celery_debug_task",
+          "source_file": "celery.py",
+          "source_location": "L31",
+          "target": "task",
+          "weight": 1.0
+        }
+      },
+      "source": "function:celery.py:debug_task%4032",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:unlocated:task%40task",
+      "type": "REFERENCES"
+    },
+    {
+      "id": "edge:symbol:asgi.py:asgi.py-[IMPORTS]->symbol:unlocated:os%40os",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "import",
+          "relation": "imports",
+          "source": "asgi",
+          "source_file": "asgi.py",
+          "source_location": "L10",
+          "target": "os",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:asgi.py:asgi.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:unlocated:os%40os",
+      "type": "IMPORTS"
+    },
+    {
+      "id": "edge:symbol:asgi.py:asgi.py-[IMPORTS_FROM]->symbol:unlocated:django_core_asgi%40django_core_asgi",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "import",
+          "relation": "imports_from",
+          "source": "asgi",
+          "source_file": "asgi.py",
+          "source_location": "L12",
+          "target": "django_core_asgi",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:asgi.py:asgi.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:unlocated:django_core_asgi%40django_core_asgi",
+      "type": "IMPORTS_FROM"
+    },
+    {
+      "id": "edge:symbol:celery.py:celery.py-[IMPORTS]->symbol:unlocated:os%40os",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "import",
+          "relation": "imports",
+          "source": "celery",
+          "source_file": "celery.py",
+          "source_location": "L3",
+          "target": "os",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:celery.py:celery.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:unlocated:os%40os",
+      "type": "IMPORTS"
+    },
+    {
+      "id": "edge:symbol:celery.py:celery.py-[IMPORTS_FROM]->symbol:unlocated:celery_schedules%40celery_schedules",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "import",
+          "relation": "imports_from",
+          "source": "celery",
+          "source_file": "celery.py",
+          "source_location": "L6",
+          "target": "celery_schedules",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:celery.py:celery.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:unlocated:celery_schedules%40celery_schedules",
+      "type": "IMPORTS_FROM"
+    },
+    {
+      "id": "edge:symbol:settings.py:settings.py-[IMPORTS_FROM]->symbol:unlocated:pathlib%40pathlib",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "import",
+          "relation": "imports_from",
+          "source": "settings",
+          "source_file": "settings.py",
+          "source_location": "L13",
+          "target": "pathlib",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:settings.py:settings.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:unlocated:pathlib%40pathlib",
+      "type": "IMPORTS_FROM"
+    },
+    {
+      "id": "edge:symbol:urls.py:urls.py-[IMPORTS_FROM]->symbol:unlocated:core_views%40core_views",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "import",
+          "relation": "imports_from",
+          "source": "urls",
+          "source_file": "urls.py",
+          "source_location": "L19",
+          "target": "core_views",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:urls.py:urls.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:unlocated:core_views%40core_views",
+      "type": "IMPORTS_FROM"
+    },
+    {
+      "id": "edge:symbol:urls.py:urls.py-[IMPORTS_FROM]->symbol:unlocated:django_contrib%40django_contrib",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "import",
+          "relation": "imports_from",
+          "source": "urls",
+          "source_file": "urls.py",
+          "source_location": "L16",
+          "target": "django_contrib",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:urls.py:urls.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:unlocated:django_contrib%40django_contrib",
+      "type": "IMPORTS_FROM"
+    },
+    {
+      "id": "edge:symbol:urls.py:urls.py-[IMPORTS_FROM]->symbol:unlocated:django_urls%40django_urls",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "import",
+          "relation": "imports_from",
+          "source": "urls",
+          "source_file": "urls.py",
+          "source_location": "L17",
+          "target": "django_urls",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:urls.py:urls.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:unlocated:django_urls%40django_urls",
+      "type": "IMPORTS_FROM"
+    },
+    {
+      "id": "edge:symbol:wsgi.py:wsgi.py-[IMPORTS]->symbol:unlocated:os%40os",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "import",
+          "relation": "imports",
+          "source": "wsgi",
+          "source_file": "wsgi.py",
+          "source_location": "L10",
+          "target": "os",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:wsgi.py:wsgi.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:unlocated:os%40os",
+      "type": "IMPORTS"
+    },
+    {
+      "id": "edge:symbol:wsgi.py:wsgi.py-[IMPORTS_FROM]->symbol:unlocated:django_core_wsgi%40django_core_wsgi",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "import",
+          "relation": "imports_from",
+          "source": "wsgi",
+          "source_file": "wsgi.py",
+          "source_location": "L12",
+          "target": "django_core_wsgi",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:wsgi.py:wsgi.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:unlocated:django_core_wsgi%40django_core_wsgi",
+      "type": "IMPORTS_FROM"
+    }
+  ],
+  "incoming_external": [],
+  "unresolved": [
+    {
+      "source_file": "banking_system/__init__.py",
+      "source_line": 2,
+      "symbol": ".celery",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": ""
+    },
+    {
+      "source_file": "banking_system/__init__.py",
+      "source_line": 1,
+      "symbol": "__future__",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "from __future__ import absolute_import, unicode_literals"
+    },
+    {
+      "source_file": "banking_system/asgi.py",
+      "source_line": 11,
+      "symbol": "django.core.asgi",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": ""
+    },
+    {
+      "source_file": "banking_system/asgi.py",
+      "source_line": 9,
+      "symbol": "os",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": ""
+    },
+    {
+      "source_file": "banking_system/celery.py",
+      "source_line": 1,
+      "symbol": "__future__",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "from __future__ import absolute_import, unicode_literals"
+    },
+    {
+      "source_file": "banking_system/celery.py",
+      "source_line": 6,
+      "symbol": "celery.schedules",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "from celery.schedules import crontab"
+    },
+    {
+      "source_file": "banking_system/celery.py",
+      "source_line": 2,
+      "symbol": "os",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": ""
+    },
+    {
+      "source_file": "banking_system/settings.py",
+      "source_line": 12,
+      "symbol": "pathlib",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": ""
+    },
+    {
+      "source_file": "banking_system/urls.py",
+      "source_line": 16,
+      "symbol": "django.contrib",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "from django.contrib import admin"
+    },
+    {
+      "source_file": "banking_system/urls.py",
+      "source_line": 17,
+      "symbol": "django.urls",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "from django.urls import include, path"
+    },
+    {
+      "source_file": "banking_system/wsgi.py",
+      "source_line": 11,
+      "symbol": "django.core.wsgi",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": ""
+    },
+    {
+      "source_file": "banking_system/wsgi.py",
+      "source_line": 9,
+      "symbol": "os",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": ""
+    }
+  ],
+  "limitations": [
+    "Incoming references are text matches for selected type names; they are candidates, not compiler-resolved references."
+  ]
+}

@@ -1,0 +1,4326 @@
+{
+  "internal": [
+    {
+      "id": "edge:class:card.py:Card%405-[METHOD]->function:card.py:__gt__%4041",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_card",
+          "source_file": "card.py",
+          "source_location": "L41",
+          "target": "card_card_gt",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Card%405",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:__gt__%4041",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Card%405-[METHOD]->function:card.py:__init__%4026",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_card",
+          "source_file": "card.py",
+          "source_location": "L26",
+          "target": "card_card_init",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Card%405",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:__init__%4026",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Card%405-[METHOD]->function:card.py:__lt__%4031",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_card",
+          "source_file": "card.py",
+          "source_location": "L31",
+          "target": "card_card_lt",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Card%405",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:__lt__%4031",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Card%405-[METHOD]->function:card.py:__repr__%4051",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_card",
+          "source_file": "card.py",
+          "source_location": "L51",
+          "target": "card_card_repr",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Card%405",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:__repr__%4051",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Deck%4056-[METHOD]->function:card.py:__init__%4057",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_deck",
+          "source_file": "card.py",
+          "source_location": "L57",
+          "target": "card_deck_init",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Deck%4056",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:__init__%4057",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Deck%4056-[METHOD]->function:card.py:rm_card%4064",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_deck",
+          "source_file": "card.py",
+          "source_location": "L64",
+          "target": "card_deck_rm_card",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Deck%4056",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:rm_card%4064",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Game%4077-[METHOD]->function:card.py:__init__%4078",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_game",
+          "source_file": "card.py",
+          "source_location": "L78",
+          "target": "card_game_init",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Game%4077",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:__init__%4078",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Game%4077-[METHOD]->function:card.py:display_winner%4092",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_game",
+          "source_file": "card.py",
+          "source_location": "L92",
+          "target": "card_game_display_winner",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Game%4077",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:display_winner%4092",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Game%4077-[METHOD]->function:card.py:draw%4097",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_game",
+          "source_file": "card.py",
+          "source_location": "L97",
+          "target": "card_game_draw",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Game%4077",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:draw%4097",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Game%4077-[METHOD]->function:card.py:play_game%40102",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_game",
+          "source_file": "card.py",
+          "source_location": "L102",
+          "target": "card_game_play_game",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Game%4077",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:play_game%40102",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Game%4077-[METHOD]->function:card.py:winner%40125",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_game",
+          "source_file": "card.py",
+          "source_location": "L125",
+          "target": "card_game_winner",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Game%4077",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:winner%40125",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:class:card.py:Player%4070-[METHOD]->function:card.py:__init__%4071",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "method",
+          "source": "card_player",
+          "source_file": "card.py",
+          "source_location": "L71",
+          "target": "card_player_init",
+          "weight": 1.0
+        }
+      },
+      "source": "class:card.py:Player%4070",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:__init__%4071",
+      "type": "METHOD"
+    },
+    {
+      "id": "edge:function:card.py:__init__%4057-[CALLS]->class:card.py:Card%405",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "call",
+          "relation": "calls",
+          "source": "card_deck_init",
+          "source_file": "card.py",
+          "source_location": "L61",
+          "target": "card_card",
+          "weight": 1.0
+        }
+      },
+      "source": "function:card.py:__init__%4057",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "class:card.py:Card%405",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:card.py:__init__%4078-[CALLS]->class:card.py:Deck%4056",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "call",
+          "relation": "calls",
+          "source": "card_game_init",
+          "source_file": "card.py",
+          "source_location": "L88",
+          "target": "card_deck",
+          "weight": 1.0
+        }
+      },
+      "source": "function:card.py:__init__%4078",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "class:card.py:Deck%4056",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:card.py:__init__%4078-[CALLS]->class:card.py:Player%4070",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "call",
+          "relation": "calls",
+          "source": "card_game_init",
+          "source_file": "card.py",
+          "source_location": "L89",
+          "target": "card_player",
+          "weight": 1.0
+        }
+      },
+      "source": "function:card.py:__init__%4078",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "class:card.py:Player%4070",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:card.py:play_game%40102-[CALLS]->function:card.py:display_winner%4092",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "call",
+          "relation": "calls",
+          "source": "card_game_play_game",
+          "source_file": "card.py",
+          "source_location": "L117",
+          "target": "card_game_display_winner",
+          "weight": 1.0
+        }
+      },
+      "source": "function:card.py:play_game%40102",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:display_winner%4092",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:card.py:play_game%40102-[CALLS]->function:card.py:draw%4097",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "call",
+          "relation": "calls",
+          "source": "card_game_play_game",
+          "source_file": "card.py",
+          "source_location": "L114",
+          "target": "card_game_draw",
+          "weight": 1.0
+        }
+      },
+      "source": "function:card.py:play_game%40102",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:draw%4097",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:card.py:play_game%40102-[CALLS]->function:card.py:rm_card%4064",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "INFERRED",
+          "confidence_score": 0.85,
+          "context": "call",
+          "relation": "calls",
+          "source": "card_game_play_game",
+          "source_file": "card.py",
+          "source_location": "L110",
+          "target": "card_deck_rm_card",
+          "weight": 1.0
+        }
+      },
+      "source": "function:card.py:play_game%40102",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:rm_card%4064",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:card.py:play_game%40102-[CALLS]->function:card.py:winner%40125",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "call",
+          "relation": "calls",
+          "source": "card_game_play_game",
+          "source_file": "card.py",
+          "source_location": "L122",
+          "target": "card_game_winner",
+          "weight": 1.0
+        }
+      },
+      "source": "function:card.py:play_game%40102",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:winner%40125",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[CONTAINS]->class:card.py:Card%405",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "contains",
+          "source": "card",
+          "source_file": "card.py",
+          "source_location": "L5",
+          "target": "card_card",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:card.py:card.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "class:card.py:Card%405",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[CONTAINS]->class:card.py:Deck%4056",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "contains",
+          "source": "card",
+          "source_file": "card.py",
+          "source_location": "L56",
+          "target": "card_deck",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:card.py:card.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "class:card.py:Deck%4056",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[CONTAINS]->class:card.py:Game%4077",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "contains",
+          "source": "card",
+          "source_file": "card.py",
+          "source_location": "L77",
+          "target": "card_game",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:card.py:card.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "class:card.py:Game%4077",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[CONTAINS]->class:card.py:Player%4070",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "contains",
+          "source": "card",
+          "source_file": "card.py",
+          "source_location": "L70",
+          "target": "card_player",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:card.py:card.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "class:card.py:Player%4070",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:symbol:card.py:suit%20%2B%20value%20are%20ints-[RATIONALE_FOR]->function:card.py:__init__%4026",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "rationale_for",
+          "source": "card_rationale_27",
+          "source_file": "card.py",
+          "source_location": "L27",
+          "target": "card_card_init",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:card.py:suit%20%2B%20value%20are%20ints",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:card.py:__init__%4026",
+      "type": "RATIONALE_FOR"
+    }
+  ],
+  "outgoing_external": [
+    {
+      "source_file": "projects/Card Game/card.py",
+      "source_line": 1,
+      "symbol": "random",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "from random import shuffle"
+    },
+    {
+      "source_file": "projects/Card Game/card.py",
+      "source_line": 2,
+      "symbol": "re",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "import re"
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[IMPORTS]->symbol:unlocated:re%40re",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "import",
+          "relation": "imports",
+          "source": "card",
+          "source_file": "card.py",
+          "source_location": "L2",
+          "target": "re",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:card.py:card.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:unlocated:re%40re",
+      "type": "IMPORTS"
+    },
+    {
+      "id": "edge:symbol:card.py:card.py-[IMPORTS_FROM]->symbol:unlocated:random%40random",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "import",
+          "relation": "imports_from",
+          "source": "card",
+          "source_file": "card.py",
+          "source_location": "L1",
+          "target": "random",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:card.py:card.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:unlocated:random%40random",
+      "type": "IMPORTS_FROM"
+    }
+  ],
+  "incoming_external": [
+    {
+      "source_file": "projects/Battleship/main.py",
+      "source_line": 97,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Checks if Player wins"
+    },
+    {
+      "source_file": "projects/Battleship/main.py",
+      "source_line": 110,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player previously guessed their current guesses"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/board.py",
+      "source_line": 10,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"\"\"Cell's State Labels from Player's Point-of-View.\"\"\""
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/board.py",
+      "source_line": 55,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Instantiate Labels for Player and Enemy POVs"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/board.py",
+      "source_line": 117,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"\"\"Gets the Board States from Player's POV.\"\"\""
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 6,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "from player import Player"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 10,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class Game(ABC):"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 31,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "self.player_1: Player = Player(player_1_name, Board(board_size))"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 31,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "self.player_1: Player = Player(player_1_name, Board(board_size))"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 32,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "self.player_2: Player = Player(player_2_name, Board(board_size))"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 32,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "self.player_2: Player = Player(player_2_name, Board(board_size))"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 35,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "self._current_player: Player | None = None"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 38,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "def current_player(self) -> Player | None:"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 48,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "def previous_player(self) -> Player | None:"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 56,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "def get_winner(self) -> Player | None:"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 61,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player | None: The winning player or None if there is no winner yet."
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 78,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "def make_current_player_attack(self, row: int, col: int) -> Player | None:"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 87,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player | None: The winning player or None if there is no winner yet."
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 93,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "raise ValueError(\"First Player to move was not initialized.\")"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 95,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Make Current Player Attack. Note that exceptions will be thrown from .attack() method"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 103,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Update the Current Player"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 117,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class AlternatingGame(Game, CollectionUtilsMixin, PrintMixin):"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 119,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Battleship Game with given alternative moves."
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 191,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "f'The given player \"{initial_player_name}\" does not belong to this Game.'"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 241,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class CLIGame(Game, PrintMixin, PromptMixin):"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 246,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "It inherits from the `Game` class and includes methods for setting up the game, running the game loop,"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 258,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "player_1_name = self.prompt_name(\"Please Enter the Name for Player 1 >>> \")"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 262,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "player_2_name = self.prompt_name(\"Please Enter the Name for Player 2 >>> \")"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 272,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(f\"Player {self.current_player.name} moves first.\")"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 282,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "):  # Assume that Player 2 is the Random Bot."
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 298,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player 1's move"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/game.py",
+      "source_line": 326,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(f\"Player {winner_or_none.name} won the war!!!\")"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/player.py",
+      "source_line": 8,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class Player:"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 5,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "from player import Player"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 7,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "from game import Game"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 97,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player's POV Board"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 129,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Player's POV Board\")"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 206,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class ConcreteGame(Game):"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 207,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"\"\"A concrete implementation of the Game abstract class.\"\"\""
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 211,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Let Player 1 to be the Initial Mover"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 243,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"\"\"Test cases for the Game class.\"\"\""
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 247,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 1 - Ships and their Arrangement (board_size=5)"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 254,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 2 - Ships and their Arrangement (board_size=5)"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 262,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "player_1_name = \"Player 1\""
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 263,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "player_2_name = \"Player 2\""
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 269,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Place the Ships for Player 1 and Player 2"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 269,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Place the Ships for Player 1 and Player 2"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 278,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player 1"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 288,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player 2"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 302,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Assumption: Player 1 Moves First"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 303,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player 1 Wins"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 359,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player 2 Wins"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 419,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "self.assertEqual(self.concrete_game.player_1.name, \"Player 1\")"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 420,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "self.assertEqual(self.concrete_game.player_2.name, \"Player 2\")"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 429,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Test Ship Arrangement is correct for Player 1"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 441,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Test Ship Arrangement is correct for Player 2"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 461,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player 1's Move (State Transition from Player 1 to 2)"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 461,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player 1's Move (State Transition from Player 1 to 2)"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 468,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player 2's Move (State Transition from Player 2 to 1)"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 468,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player 2's Move (State Transition from Player 2 to 1)"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 515,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"There are no more moves for Player 1.\")"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 522,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"There are no more moves for Player 2.\")"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 526,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "self.assertIsInstance(winner_or_none, Player)"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 530,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": ")  # Player 2 Lost"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 533,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": ")  # Player 1 Not Lost"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 547,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"There are no more moves for Player 1.\")"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 554,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"There are no more moves for Player 2.\")"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 558,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "self.assertIsInstance(winner_or_none, Player)"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 562,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": ")  # Player 1 Lost"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/test_battleship.py",
+      "source_line": 565,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": ")  # Player 2 Not Lost"
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/utils.py",
+      "source_line": 266,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "player (Player): The player whose perspective is being printed."
+    },
+    {
+      "source_file": "projects/Battleship/battleship_v2/utils.py",
+      "source_line": 267,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "other_player (Player): The opposing player."
+    },
+    {
+      "source_file": "projects/BlackJack/black_jack.py",
+      "source_line": 40,
+      "symbol": "Card",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class Card:"
+    },
+    {
+      "source_file": "projects/BlackJack/black_jack.py",
+      "source_line": 50,
+      "symbol": "Deck",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class Deck:"
+    },
+    {
+      "source_file": "projects/BlackJack/black_jack.py",
+      "source_line": 55,
+      "symbol": "Card",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# This assumes the Card class has already been defined!"
+    },
+    {
+      "source_file": "projects/BlackJack/black_jack.py",
+      "source_line": 56,
+      "symbol": "Card",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "self.all_cards.append(Card(suit, rank))"
+    },
+    {
+      "source_file": "projects/BlackJack/black_jack.py",
+      "source_line": 129,
+      "symbol": "Deck",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "new_deck = Deck()  # new deck will be created and shuffled each round"
+    },
+    {
+      "source_file": "projects/BlackJack/black_jack.py",
+      "source_line": 204,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Player got a blackjack!\")"
+    },
+    {
+      "source_file": "projects/BlackJack/black_jack.py",
+      "source_line": 255,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"\\nSince the Player busted , the round is lost.\\nPlayer lost the bet money\""
+    },
+    {
+      "source_file": "projects/BlackJack/black_jack.py",
+      "source_line": 260,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"\\n Since the Dealer busted , Player won the round! \\nPlayer got twice the money bet.\""
+    },
+    {
+      "source_file": "projects/BlackJack/black_jack.py",
+      "source_line": 283,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"\\nYou are out of chips , Game over.\")"
+    },
+    {
+      "source_file": "projects/car game/Game.py",
+      "source_line": 1,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Car Game by Pratyusha Chaturvedi"
+    },
+    {
+      "source_file": "projects/Connect Four/main.py",
+      "source_line": 170,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Ask for Player 1 Input"
+    },
+    {
+      "source_file": "projects/Connect Four/main.py",
+      "source_line": 180,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "label = myfont.render(\"Player 1 wins!!\", 1, RED)"
+    },
+    {
+      "source_file": "projects/Connect Four/main.py",
+      "source_line": 184,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# # Ask for Player 2 Input"
+    },
+    {
+      "source_file": "projects/Connect Four/main.py",
+      "source_line": 194,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "label = myfont.render(\"Player 2 wins!!\", 1, YELLOW)"
+    },
+    {
+      "source_file": "projects/Conway’s-Game-Of-Life/conwaygame.py",
+      "source_line": 1,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Python code to implement Conway's Game Of Life"
+    },
+    {
+      "source_file": "projects/Conway’s-Game-Of-Life/conwaygame.py",
+      "source_line": 97,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "description=\"Runs Conway's Game of Life simulation.\""
+    },
+    {
+      "source_file": "projects/Conway’s-Game-Of-Life/Conway’s-Game-Of-Life.py",
+      "source_line": 1,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Python code to implement Conway's Game Of Life"
+    },
+    {
+      "source_file": "projects/Conway’s-Game-Of-Life/Conway’s-Game-Of-Life.py",
+      "source_line": 97,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "description=\"Runs Conway's Game of Life simulation.\""
+    },
+    {
+      "source_file": "projects/Game of Cricket/main.py",
+      "source_line": 60,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"~ Welcome to the Game of Cricket ~\")"
+    },
+    {
+      "source_file": "projects/Game of Cricket/main.py",
+      "source_line": 79,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"\\n---------- Start Game ----------\")"
+    },
+    {
+      "source_file": "projects/game-snake_water_gun/game.py",
+      "source_line": 26,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(f\"=========Game {gameno} is starting=========\")"
+    },
+    {
+      "source_file": "projects/Guess Number/guess_num_v2.py",
+      "source_line": 30,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "root.title(\"Number Guessing Game\")"
+    },
+    {
+      "source_file": "projects/Guess The Word/Guess_the_word.py",
+      "source_line": 38,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Welcome to the Word Guessing Game!\")"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 14,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Player 1 won the toss!\")"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 15,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "player1_choice = input(\"Player 1, choose 1 to bat first, 2 to bowl first: \")"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 18,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Player 2 won the toss!\")"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 19,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "player2_choice = input(\"Player 2, choose 1 to bat first, 2 to bowl first: \")"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 42,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "return 1  # Player 1 wins the toss"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 45,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "return 2  # Player 2 wins the toss"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 61,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "f\"\\nOver {over + 1}, Player 1: {player1_wickets} wickets left, Player 2: {player2_wickets} wickets left\""
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 61,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "f\"\\nOver {over + 1}, Player 1: {player1_wickets} wickets left, Player 2: {player2_wickets} wickets left\""
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 65,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player 1 bats first"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 70,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player 2 bowls"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 75,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player 2 bowls first"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 80,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player 1 bats"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 94,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(f\"Player's turn - {'Batting' if player_choice == '1' else 'Bowling'}\")"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 106,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "f\"Over {over + 1}, Ball {balls + 1}: Player 2, choose 1 to bat, 2 to bowl: \""
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 119,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Player is out!\")"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 122,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(f\"Player has {player_wickets} wickets left.\")"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 134,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(f\"Player's score is {player_score}\")"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 146,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(f\"Player 1: {player1_score} runs\")"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 147,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(f\"Player 2: {player2_score} runs\")"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 154,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Player 1's score =\", player1_score)"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 155,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Player 2's score =\", player2_score)"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 157,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Player 1 won\")"
+    },
+    {
+      "source_file": "projects/HandCricket/main.py",
+      "source_line": 159,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Player 2 won\")"
+    },
+    {
+      "source_file": "projects/Higher-Lower/main.py",
+      "source_line": 3,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Welcome to the Higher-Lower Game!\")"
+    },
+    {
+      "source_file": "projects/Jokenpo/Partida.py",
+      "source_line": 31,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Game rule"
+    },
+    {
+      "source_file": "projects/Madlibs Generator/main.py",
+      "source_line": 42,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "root.title(\"Mad Libs Game\")"
+    },
+    {
+      "source_file": "projects/Mastermind/main.py",
+      "source_line": 12,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# the number of tries the Player takes to guess the number."
+    },
+    {
+      "source_file": "projects/Mastermind/main.py",
+      "source_line": 16,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player fails to guess the number correctly."
+    },
+    {
+      "source_file": "projects/multiplayer_socket/server.py",
+      "source_line": 178,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "attributes[\"mes\"] = \"Player 1 won\""
+    },
+    {
+      "source_file": "projects/multiplayer_socket/server.py",
+      "source_line": 180,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "attributes[\"mes\"] = \"Player 2 won\""
+    },
+    {
+      "source_file": "projects/multiplayer_socket/server.py",
+      "source_line": 204,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"Get ready to play Rock, Paper, Scissor\\nYou are Player 1\".encode()"
+    },
+    {
+      "source_file": "projects/multiplayer_socket/server.py",
+      "source_line": 211,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"Get ready to play Rock, Paper, Scissor\\nYou are Player 2\".encode()"
+    },
+    {
+      "source_file": "projects/Othello/src/utils/setup.py",
+      "source_line": 316,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"\"\"Game loop to run the application.\"\"\""
+    },
+    {
+      "source_file": "projects/ping_pong/ping_pong.py",
+      "source_line": 11,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "window.title(\"The Pong Game\")"
+    },
+    {
+      "source_file": "projects/ping_pong/ping_pong.py",
+      "source_line": 52,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"Player A: 0                    Player B: 0\","
+    },
+    {
+      "source_file": "projects/ping_pong/ping_pong.py",
+      "source_line": 52,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"Player A: 0                    Player B: 0\","
+    },
+    {
+      "source_file": "projects/ping_pong/ping_pong.py",
+      "source_line": 114,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"Player A: {}                    Player B: {} \".format("
+    },
+    {
+      "source_file": "projects/ping_pong/ping_pong.py",
+      "source_line": 114,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"Player A: {}                    Player B: {} \".format("
+    },
+    {
+      "source_file": "projects/ping_pong/ping_pong.py",
+      "source_line": 128,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"Player A: {}                    Player B: {} \".format("
+    },
+    {
+      "source_file": "projects/ping_pong/ping_pong.py",
+      "source_line": 128,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"Player A: {}                    Player B: {} \".format("
+    },
+    {
+      "source_file": "projects/PONG/main.py",
+      "source_line": 13,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class Player(Block):"
+    },
+    {
+      "source_file": "projects/PONG/main.py",
+      "source_line": 137,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Drawing Game Objects"
+    },
+    {
+      "source_file": "projects/PONG/main.py",
+      "source_line": 315,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Game Objects"
+    },
+    {
+      "source_file": "projects/PONG/main.py",
+      "source_line": 316,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "player = Player("
+    },
+    {
+      "source_file": "projects/Snake Game/src/game.py",
+      "source_line": 9,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class Game:"
+    },
+    {
+      "source_file": "projects/Snake Game/src/main.py",
+      "source_line": 1,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "from game import Game"
+    },
+    {
+      "source_file": "projects/Snake Game/src/main.py",
+      "source_line": 4,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "game = Game()"
+    },
+    {
+      "source_file": "projects/Snake Game/tests/test_game.py",
+      "source_line": 5,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "from game import Game"
+    },
+    {
+      "source_file": "projects/Snake Game/tests/test_game.py",
+      "source_line": 12,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "self.game = Game()"
+    },
+    {
+      "source_file": "projects/snake_water_gun_game/Snake_Water_Gun_Game.py",
+      "source_line": 7,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Snake Water Gun Game in Python"
+    },
+    {
+      "source_file": "projects/snake_water_gun_game/Snake_Water_Gun_Game.py",
+      "source_line": 24,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\" \\t \\t \\t \\t Snake,Water,Gun Game\\n \\n\")"
+    },
+    {
+      "source_file": "projects/snake_water_gun_game/Snake_Water_Gun_Game.py",
+      "source_line": 70,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Game over!\")"
+    },
+    {
+      "source_file": "projects/Space Shooter/main.py",
+      "source_line": 128,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "return Text(\"Game Over\", 90).display()"
+    },
+    {
+      "source_file": "projects/space_battle/main.py",
+      "source_line": 64,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"Game-Over\\nYour Final Score is:\" + str(count), True, (240, 140, 220)"
+    },
+    {
+      "source_file": "projects/Speed-Type-test/Speed Typing Test Python/speed typing.py",
+      "source_line": 10,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class Game:"
+    },
+    {
+      "source_file": "projects/Speed-Type-test/Speed Typing Test Python/speed typing.py",
+      "source_line": 174,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Game().run()"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 34,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player Class Objects Random Identity Lists"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 61,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class Player:"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 72,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "p1 = Player("
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 80,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "p2 = Player("
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 88,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "p3 = Player("
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 96,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "p4 = Player("
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 148,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "f\"\"\"Player's info - Bracket 1, Round 1"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 149,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 1"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 152,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 2"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 209,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player's info - Bracket 2, Round 1"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 210,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 3"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 213,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 4"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 272,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player's info - Finals"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 273,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 1"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 276,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 3"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 312,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player's info - Finals"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 313,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 1"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 316,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 4"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 352,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player's info - Finals"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 353,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 2"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 356,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 3"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 392,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player's info - Finals"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 393,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 2"
+    },
+    {
+      "source_file": "projects/TennisTournamentSim/main.py",
+      "source_line": 396,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 4"
+    },
+    {
+      "source_file": "projects/Tetris Game/tetrisGame.py",
+      "source_line": 164,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "text = font.render(\"Game Over\", True, RED)"
+    },
+    {
+      "source_file": "projects/Tetris Game/tetrisGame.py",
+      "source_line": 220,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Draw the \"Game Over\" message"
+    },
+    {
+      "source_file": "projects/Tetris Game/tetrisGame.py",
+      "source_line": 223,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": ")  # Draw the \"Game Over\" message"
+    },
+    {
+      "source_file": "projects/Tic-Tac-Toe/Tic-Tac-Toe-Terminal/main.py",
+      "source_line": 154,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player’s turn."
+    },
+    {
+      "source_file": "projects/TicTacToe-TylerPear/main.py",
+      "source_line": 39,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "move = input(f\"Player {player}, Type Your Move: \")"
+    },
+    {
+      "source_file": "projects/TicTacToe-TylerPear/main.py",
+      "source_line": 169,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Cat's Game!\")"
+    },
+    {
+      "source_file": "projects/Tile Matching/tile_matching.py",
+      "source_line": 115,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "self.timer_label.config(text=\"Game Over!\")"
+    },
+    {
+      "source_file": "projects/Tile Matching/tile_matching.py",
+      "source_line": 132,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "root.title(\"Tile Matching Game\")"
+    },
+    {
+      "source_file": "projects/Tile Matching/tile_matching.py",
+      "source_line": 139,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "reset_button = tk.Button(root, text=\"Reset Game\", command=game.reset_game)"
+    },
+    {
+      "source_file": "projects/World-Cup-Player-Comparison/main.py",
+      "source_line": 60,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "0: \"Player\","
+    },
+    {
+      "source_file": "projects/World-Cup-Player-Comparison/main.py",
+      "source_line": 114,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "if first_player not in list(first_df[\"Player\"]):"
+    },
+    {
+      "source_file": "projects/World-Cup-Player-Comparison/main.py",
+      "source_line": 118,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "if second_player not in list(second_df[\"Player\"]):"
+    },
+    {
+      "source_file": "projects/World-Cup-Player-Comparison/main.py",
+      "source_line": 131,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "first_df[\"Player\"], first_df[\"Goals\"], first_df[\"Ast\"]"
+    },
+    {
+      "source_file": "projects/World-Cup-Player-Comparison/main.py",
+      "source_line": 139,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "second_df[\"Player\"], second_df[\"Goals\"], second_df[\"Ast\"]"
+    },
+    {
+      "source_file": "projects/World-Cup-Player-Comparison/main.py",
+      "source_line": 151,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "plt.title(\"2022 World Cup Player G/A Comparison\")"
+    },
+    {
+      "source_file": "web/public/playground/blackjack.py",
+      "source_line": 46,
+      "symbol": "Card",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class Card:"
+    },
+    {
+      "source_file": "web/public/playground/blackjack.py",
+      "source_line": 57,
+      "symbol": "Deck",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class Deck:"
+    },
+    {
+      "source_file": "web/public/playground/blackjack.py",
+      "source_line": 63,
+      "symbol": "Card",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "self.all_cards.append(Card(suit, rank))"
+    },
+    {
+      "source_file": "web/public/playground/blackjack.py",
+      "source_line": 138,
+      "symbol": "Deck",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "new_deck = Deck()"
+    },
+    {
+      "source_file": "web/public/playground/blackjack.py",
+      "source_line": 217,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Player got a blackjack!\")"
+    },
+    {
+      "source_file": "web/public/playground/blackjack.py",
+      "source_line": 269,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"\\nSince the Player busted , the round is lost.\\nPlayer lost the bet money\""
+    },
+    {
+      "source_file": "web/public/playground/blackjack.py",
+      "source_line": 274,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"\\n Since the Dealer busted , Player won the round! \\nPlayer got twice the money bet.\""
+    },
+    {
+      "source_file": "web/public/playground/blackjack.py",
+      "source_line": 296,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"\\nYou are out of chips , Game over.\")"
+    },
+    {
+      "source_file": "web/public/playground/card-game.py",
+      "source_line": 1,
+      "symbol": "Card",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# === Card Game - War · annotated for the pyBegin playground ==="
+    },
+    {
+      "source_file": "web/public/playground/card-game.py",
+      "source_line": 1,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# === Card Game - War · annotated for the pyBegin playground ==="
+    },
+    {
+      "source_file": "web/public/playground/card-game.py",
+      "source_line": 9,
+      "symbol": "Card",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class Card:"
+    },
+    {
+      "source_file": "web/public/playground/card-game.py",
+      "source_line": 64,
+      "symbol": "Deck",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class Deck:"
+    },
+    {
+      "source_file": "web/public/playground/card-game.py",
+      "source_line": 69,
+      "symbol": "Card",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "self.cards.append(Card(i, j))"
+    },
+    {
+      "source_file": "web/public/playground/card-game.py",
+      "source_line": 80,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class Player:"
+    },
+    {
+      "source_file": "web/public/playground/card-game.py",
+      "source_line": 88,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class Game:"
+    },
+    {
+      "source_file": "web/public/playground/card-game.py",
+      "source_line": 93,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "name1 = input(\"Player 1 name: \")"
+    },
+    {
+      "source_file": "web/public/playground/card-game.py",
+      "source_line": 94,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "name2 = input(\"Player 2 name: \")"
+    },
+    {
+      "source_file": "web/public/playground/card-game.py",
+      "source_line": 100,
+      "symbol": "Deck",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "self.deck = Deck()"
+    },
+    {
+      "source_file": "web/public/playground/card-game.py",
+      "source_line": 101,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "self.p1 = Player(name1)"
+    },
+    {
+      "source_file": "web/public/playground/card-game.py",
+      "source_line": 102,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "self.p2 = Player(name2)"
+    },
+    {
+      "source_file": "web/public/playground/card-game.py",
+      "source_line": 150,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "game = Game()"
+    },
+    {
+      "source_file": "web/public/playground/fantasy-game-inventory.py",
+      "source_line": 1,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# === Fantasy Game Inventory · annotated for the pyBegin playground ==="
+    },
+    {
+      "source_file": "web/public/playground/game-of-cricket.py",
+      "source_line": 1,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# === Game of Cricket · annotated for the pyBegin playground ==="
+    },
+    {
+      "source_file": "web/public/playground/game-of-cricket.py",
+      "source_line": 70,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"~ Welcome to the Game of Cricket ~\")"
+    },
+    {
+      "source_file": "web/public/playground/game-of-cricket.py",
+      "source_line": 89,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"\\n---------- Start Game ----------\")"
+    },
+    {
+      "source_file": "web/public/playground/game-snake-water-gun.py",
+      "source_line": 30,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(f\"=========Game {gameno} is starting=========\")"
+    },
+    {
+      "source_file": "web/public/playground/guess-the-word.py",
+      "source_line": 42,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Welcome to the Word Guessing Game!\")"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 1,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# === Hand Cricket Game · annotated for the pyBegin playground ==="
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 18,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Player 1 won the toss!\")"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 19,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "player1_choice = input(\"Player 1, choose 1 to bat first, 2 to bowl first: \")"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 22,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Player 2 won the toss!\")"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 23,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "player2_choice = input(\"Player 2, choose 1 to bat first, 2 to bowl first: \")"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 66,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "f\"\\nOver {over + 1}, Player 1: {player1_wickets} wickets left, Player 2: {player2_wickets} wickets left\""
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 66,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "f\"\\nOver {over + 1}, Player 1: {player1_wickets} wickets left, Player 2: {player2_wickets} wickets left\""
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 70,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player 1 bats first"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 75,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player 2 bowls"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 80,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player 2 bowls first"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 85,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player 1 bats"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 98,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(f\"Player's turn - {'Batting' if player_choice == '1' else 'Bowling'}\")"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 110,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "f\"Over {over + 1}, Ball {balls + 1}: Player 2, choose 1 to bat, 2 to bowl: \""
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 123,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Player is out!\")"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 126,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(f\"Player has {player_wickets} wickets left.\")"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 138,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(f\"Player's score is {player_score}\")"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 149,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(f\"Player 1: {player1_score} runs\")"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 150,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(f\"Player 2: {player2_score} runs\")"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 157,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Player 1's score =\", player1_score)"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 158,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Player 2's score =\", player2_score)"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 160,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Player 1 won\")"
+    },
+    {
+      "source_file": "web/public/playground/handcricket.py",
+      "source_line": 162,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Player 2 won\")"
+    },
+    {
+      "source_file": "web/public/playground/higher-lower.py",
+      "source_line": 1,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# === Higher-Lower Game · annotated for the pyBegin playground ==="
+    },
+    {
+      "source_file": "web/public/playground/higher-lower.py",
+      "source_line": 7,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Welcome to the Higher-Lower Game!\")"
+    },
+    {
+      "source_file": "web/public/playground/quiz-game.py",
+      "source_line": 1,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# === Quiz Game · annotated for the pyBegin playground ==="
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 62,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "# Player class storing identity and match record"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 63,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "class Player:"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 74,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "p1 = Player("
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 82,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "p2 = Player("
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 90,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "p3 = Player("
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 98,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "p4 = Player("
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 152,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "f\"\"\"Player's info - Bracket 1, Round 1"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 153,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 1"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 156,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 2"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 214,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player's info - Bracket 2, Round 1"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 215,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 3"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 218,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 4"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 276,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player's info - Finals"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 277,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 1"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 280,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 3"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 317,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player's info - Finals"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 318,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 1"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 321,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 4"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 358,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player's info - Finals"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 359,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 2"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 362,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 3"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 399,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player's info - Finals"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 400,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 2"
+    },
+    {
+      "source_file": "web/public/playground/tennistournamentsim.py",
+      "source_line": 403,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "Player 4"
+    },
+    {
+      "source_file": "web/public/playground/tictactoe-tylerpear.py",
+      "source_line": 45,
+      "symbol": "Player",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "move = input(f\"Player {player}, Type Your Move: \")"
+    },
+    {
+      "source_file": "web/public/playground/tictactoe-tylerpear.py",
+      "source_line": 180,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "print(\"Cat's Game!\")"
+    },
+    {
+      "source_file": "web/scripts/gen-catalog.mjs",
+      "source_line": 27,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "\"Snake Game\": { id: \"snake\", emoji: \"🐍\", playground: false },"
+    },
+    {
+      "source_file": "web/src/components/HeroStickers.tsx",
+      "source_line": 14,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "{ e: \"🐍\", l: \"Snake Game\", n: \"92 lines · pygame\", bg: \"var(--s-surface-warm)\", pos: { top: 6, left: 18 }, bob: 1, rot: -4 },"
+    },
+    {
+      "source_file": "web/src/lib/data.ts",
+      "source_line": 19,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "{ id: \"snake\", name: \"Snake Game\", cat: \"games\", blurb: \"Slither, eat, grow longer. The classic.\", lines: 92, deps: \"pygame\", emoji: \"🐍\", author: \"EbrG786\", repoPath: \"Snake Game\" },"
+    },
+    {
+      "source_file": "web/src/lib/data.ts",
+      "source_line": 19,
+      "symbol": "Game",
+      "reference_type": "textual_symbol_reference",
+      "target_file": "projects/Card Game/card.py",
+      "target_candidates": [
+        "projects/Card Game/card.py"
+      ],
+      "resolution_status": "candidate",
+      "boundary": "incoming",
+      "evidence": "{ id: \"snake\", name: \"Snake Game\", cat: \"games\", blurb: \"Slither, eat, grow longer. The classic.\", lines: 92, deps: \"pygame\", emoji: \"🐍\", author: \"EbrG786\", repoPath: \"Snake Game\" },"
+    }
+  ],
+  "unresolved": [
+    {
+      "source_file": "projects/Card Game/card.py",
+      "source_line": 1,
+      "symbol": "random",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "from random import shuffle"
+    },
+    {
+      "source_file": "projects/Card Game/card.py",
+      "source_line": 2,
+      "symbol": "re",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "import re"
+    }
+  ],
+  "limitations": [
+    "Incoming references are text matches for selected type names; they are candidates, not compiler-resolved references."
+  ]
+}

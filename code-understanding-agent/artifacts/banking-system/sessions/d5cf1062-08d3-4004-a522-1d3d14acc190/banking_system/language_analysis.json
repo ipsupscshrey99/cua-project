@@ -1,0 +1,30 @@
+{
+  "scope": "banking_system",
+  "languages": {
+    "primary_language": "python",
+    "detection_method": "extension_fallback",
+    "total_files": 6,
+    "ignored_files_count": 0,
+    "languages": {
+      "python": {
+        "name": "python",
+        "file_count": 6,
+        "detection_method": "extension_fallback",
+        "files": [
+          "__init__.py",
+          "asgi.py",
+          "celery.py",
+          "settings.py",
+          "urls.py",
+          "wsgi.py"
+        ],
+        "confidence": 0.85,
+        "supporting_evidence": {
+          "project_markers": [],
+          "file_count": 6
+        }
+      }
+    },
+    "unknown_files": []
+  }
+}

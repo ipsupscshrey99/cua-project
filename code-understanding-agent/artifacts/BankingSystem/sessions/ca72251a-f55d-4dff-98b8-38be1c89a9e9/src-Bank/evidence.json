@@ -1,0 +1,776 @@
+{
+  "imports": [
+    {
+      "source_file": "src/Bank/Bank.java",
+      "source_line": 4,
+      "symbol": "Exceptions.AccNotFound",
+      "reference_type": "import",
+      "target_file": "src/Exceptions/AccNotFound.java",
+      "resolution_status": "resolved",
+      "boundary": "outgoing",
+      "evidence": "import Exceptions.AccNotFound;"
+    },
+    {
+      "source_file": "src/Bank/Bank.java",
+      "source_line": 5,
+      "symbol": "Exceptions.InvalidAmount",
+      "reference_type": "import",
+      "target_file": "src/Exceptions/InvalidAmount.java",
+      "resolution_status": "resolved",
+      "boundary": "outgoing",
+      "evidence": "import Exceptions.InvalidAmount;"
+    },
+    {
+      "source_file": "src/Bank/Bank.java",
+      "source_line": 6,
+      "symbol": "Exceptions.MaxBalance",
+      "reference_type": "import",
+      "target_file": "src/Exceptions/MaxBalance.java",
+      "resolution_status": "resolved",
+      "boundary": "outgoing",
+      "evidence": "import Exceptions.MaxBalance;"
+    },
+    {
+      "source_file": "src/Bank/Bank.java",
+      "source_line": 7,
+      "symbol": "Exceptions.MaxWithdraw",
+      "reference_type": "import",
+      "target_file": "src/Exceptions/MaxWithdraw.java",
+      "resolution_status": "resolved",
+      "boundary": "outgoing",
+      "evidence": "import Exceptions.MaxWithdraw;"
+    },
+    {
+      "source_file": "src/Bank/Bank.java",
+      "source_line": 2,
+      "symbol": "java.io.Serializable",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "import java.io.Serializable;"
+    },
+    {
+      "source_file": "src/Bank/Bank.java",
+      "source_line": 3,
+      "symbol": "javax.swing.DefaultListModel",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "import javax.swing.DefaultListModel;"
+    },
+    {
+      "source_file": "src/Bank/BankAccount.java",
+      "source_line": 3,
+      "symbol": "Exceptions.MaxBalance",
+      "reference_type": "import",
+      "target_file": "src/Exceptions/MaxBalance.java",
+      "resolution_status": "resolved",
+      "boundary": "outgoing",
+      "evidence": ""
+    },
+    {
+      "source_file": "src/Bank/BankAccount.java",
+      "source_line": 5,
+      "symbol": "Exceptions.MaxWithdraw",
+      "reference_type": "import",
+      "target_file": "src/Exceptions/MaxWithdraw.java",
+      "resolution_status": "resolved",
+      "boundary": "outgoing",
+      "evidence": "import Exceptions.MaxWithdraw;"
+    },
+    {
+      "source_file": "src/Bank/BankAccount.java",
+      "source_line": 2,
+      "symbol": "java.io.Serializable",
+      "reference_type": "import",
+      "target_file": null,
+      "resolution_status": "unresolved",
+      "boundary": "unresolved",
+      "evidence": "import java.io.Serializable;"
+    },
+    {
+      "source_file": "src/Bank/SavingsAccount.java",
+      "source_line": 2,
+      "symbol": "Exceptions.MaxBalance",
+      "reference_type": "import",
+      "target_file": "src/Exceptions/MaxBalance.java",
+      "resolution_status": "resolved",
+      "boundary": "outgoing",
+      "evidence": "import Exceptions.MaxBalance;"
+    },
+    {
+      "source_file": "src/Bank/SavingsAccount.java",
+      "source_line": 3,
+      "symbol": "Exceptions.MaxWithdraw",
+      "reference_type": "import",
+      "target_file": "src/Exceptions/MaxWithdraw.java",
+      "resolution_status": "resolved",
+      "boundary": "outgoing",
+      "evidence": "import Exceptions.MaxWithdraw;"
+    }
+  ],
+  "graph_edges": [
+    {
+      "id": "edge:class:BankAccount.java:BankAccount%407-[CONTAINS]->function:BankAccount.java:BankAccount%4020",
+      "type": "CONTAINS",
+      "source": "class:BankAccount.java:BankAccount%407",
+      "target": "function:BankAccount.java:BankAccount%4020",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:BankAccount.java:BankAccount%407-[CONTAINS]->function:BankAccount.java:deposit%4031",
+      "type": "CONTAINS",
+      "source": "class:BankAccount.java:BankAccount%407",
+      "target": "function:BankAccount.java:deposit%4031",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:BankAccount.java:BankAccount%407-[CONTAINS]->function:BankAccount.java:getbalance%4053",
+      "type": "CONTAINS",
+      "source": "class:BankAccount.java:BankAccount%407",
+      "target": "function:BankAccount.java:getbalance%4053",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:BankAccount.java:BankAccount%407-[CONTAINS]->function:BankAccount.java:toString%4058",
+      "type": "CONTAINS",
+      "source": "class:BankAccount.java:BankAccount%407",
+      "target": "function:BankAccount.java:toString%4058",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:BankAccount.java:BankAccount%407-[CONTAINS]->function:BankAccount.java:withdraw%4039",
+      "type": "CONTAINS",
+      "source": "class:BankAccount.java:BankAccount%407",
+      "target": "function:BankAccount.java:withdraw%4039",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:BankAccount.java:BankAccount%407-[INHERITS]->external_class:unlocated:Serializable%40unlocated",
+      "type": "INHERITS",
+      "source": "class:BankAccount.java:BankAccount%407",
+      "target": "external_class:unlocated:Serializable%40unlocated",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:CurrentAccount.java:CurrentAccount%403-[CONTAINS]->function:CurrentAccount.java:CurrentAccount%4012",
+      "type": "CONTAINS",
+      "source": "class:CurrentAccount.java:CurrentAccount%403",
+      "target": "function:CurrentAccount.java:CurrentAccount%4012",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:SavingsAccount.java:SavingsAccount%405-[CONTAINS]->function:SavingsAccount.java:SavingsAccount%4015",
+      "type": "CONTAINS",
+      "source": "class:SavingsAccount.java:SavingsAccount%405",
+      "target": "function:SavingsAccount.java:SavingsAccount%4015",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:SavingsAccount.java:SavingsAccount%405-[CONTAINS]->function:SavingsAccount.java:getNetBalance%4021",
+      "type": "CONTAINS",
+      "source": "class:SavingsAccount.java:SavingsAccount%405",
+      "target": "function:SavingsAccount.java:getNetBalance%4021",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:SavingsAccount.java:SavingsAccount%405-[CONTAINS]->function:SavingsAccount.java:withdraw%4027",
+      "type": "CONTAINS",
+      "source": "class:SavingsAccount.java:SavingsAccount%405",
+      "target": "function:SavingsAccount.java:withdraw%4027",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:class:StudentAccount.java:StudentAccount%403-[CONTAINS]->function:StudentAccount.java:StudentAccount%4010",
+      "type": "CONTAINS",
+      "source": "class:StudentAccount.java:StudentAccount%403",
+      "target": "function:StudentAccount.java:StudentAccount%4010",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->class:BankAccount.java:BankAccount%407",
+      "type": "CONTAINS",
+      "source": "file:BankAccount.java",
+      "target": "class:BankAccount.java:BankAccount%407",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->function:BankAccount.java:BankAccount%4020",
+      "type": "CONTAINS",
+      "source": "file:BankAccount.java",
+      "target": "function:BankAccount.java:BankAccount%4020",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->function:BankAccount.java:deposit%4031",
+      "type": "CONTAINS",
+      "source": "file:BankAccount.java",
+      "target": "function:BankAccount.java:deposit%4031",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->function:BankAccount.java:getbalance%4053",
+      "type": "CONTAINS",
+      "source": "file:BankAccount.java",
+      "target": "function:BankAccount.java:getbalance%4053",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->function:BankAccount.java:toString%4058",
+      "type": "CONTAINS",
+      "source": "file:BankAccount.java",
+      "target": "function:BankAccount.java:toString%4058",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->function:BankAccount.java:withdraw%4039",
+      "type": "CONTAINS",
+      "source": "file:BankAccount.java",
+      "target": "function:BankAccount.java:withdraw%4039",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->variable:BankAccount.java:acc_num",
+      "type": "CONTAINS",
+      "source": "file:BankAccount.java",
+      "target": "variable:BankAccount.java:acc_num",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->variable:BankAccount.java:balance",
+      "type": "CONTAINS",
+      "source": "file:BankAccount.java",
+      "target": "variable:BankAccount.java:balance",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->variable:BankAccount.java:min_balance",
+      "type": "CONTAINS",
+      "source": "file:BankAccount.java",
+      "target": "variable:BankAccount.java:min_balance",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->variable:BankAccount.java:name",
+      "type": "CONTAINS",
+      "source": "file:BankAccount.java",
+      "target": "variable:BankAccount.java:name",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:BankAccount.java-[CONTAINS]->variable:BankAccount.java:serialVersionUID",
+      "type": "CONTAINS",
+      "source": "file:BankAccount.java",
+      "target": "variable:BankAccount.java:serialVersionUID",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:BankAccount.java-[IMPORTS]->module:unlocated:Exceptions.MaxBalance%40unlocated",
+      "type": "IMPORTS",
+      "source": "file:BankAccount.java",
+      "target": "module:unlocated:Exceptions.MaxBalance%40unlocated",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:BankAccount.java-[IMPORTS]->module:unlocated:Exceptions.MaxWithdraw%40unlocated",
+      "type": "IMPORTS",
+      "source": "file:BankAccount.java",
+      "target": "module:unlocated:Exceptions.MaxWithdraw%40unlocated",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:BankAccount.java-[IMPORTS]->module:unlocated:java.io.Serializable%40unlocated",
+      "type": "IMPORTS",
+      "source": "file:BankAccount.java",
+      "target": "module:unlocated:java.io.Serializable%40unlocated",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:CurrentAccount.java-[CONTAINS]->class:CurrentAccount.java:CurrentAccount%403",
+      "type": "CONTAINS",
+      "source": "file:CurrentAccount.java",
+      "target": "class:CurrentAccount.java:CurrentAccount%403",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:CurrentAccount.java-[CONTAINS]->function:CurrentAccount.java:CurrentAccount%4012",
+      "type": "CONTAINS",
+      "source": "file:CurrentAccount.java",
+      "target": "function:CurrentAccount.java:CurrentAccount%4012",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:CurrentAccount.java-[CONTAINS]->variable:CurrentAccount.java:serialVersionUID",
+      "type": "CONTAINS",
+      "source": "file:CurrentAccount.java",
+      "target": "variable:CurrentAccount.java:serialVersionUID",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:CurrentAccount.java-[CONTAINS]->variable:CurrentAccount.java:tradeLicenseNumber",
+      "type": "CONTAINS",
+      "source": "file:CurrentAccount.java",
+      "target": "variable:CurrentAccount.java:tradeLicenseNumber",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[CONTAINS]->class:SavingsAccount.java:SavingsAccount%405",
+      "type": "CONTAINS",
+      "source": "file:SavingsAccount.java",
+      "target": "class:SavingsAccount.java:SavingsAccount%405",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[CONTAINS]->function:SavingsAccount.java:SavingsAccount%4015",
+      "type": "CONTAINS",
+      "source": "file:SavingsAccount.java",
+      "target": "function:SavingsAccount.java:SavingsAccount%4015",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[CONTAINS]->function:SavingsAccount.java:getNetBalance%4021",
+      "type": "CONTAINS",
+      "source": "file:SavingsAccount.java",
+      "target": "function:SavingsAccount.java:getNetBalance%4021",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[CONTAINS]->function:SavingsAccount.java:withdraw%4027",
+      "type": "CONTAINS",
+      "source": "file:SavingsAccount.java",
+      "target": "function:SavingsAccount.java:withdraw%4027",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[CONTAINS]->variable:SavingsAccount.java:NetBalance",
+      "type": "CONTAINS",
+      "source": "file:SavingsAccount.java",
+      "target": "variable:SavingsAccount.java:NetBalance",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[CONTAINS]->variable:SavingsAccount.java:maxWithLimit",
+      "type": "CONTAINS",
+      "source": "file:SavingsAccount.java",
+      "target": "variable:SavingsAccount.java:maxWithLimit",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[CONTAINS]->variable:SavingsAccount.java:rate",
+      "type": "CONTAINS",
+      "source": "file:SavingsAccount.java",
+      "target": "variable:SavingsAccount.java:rate",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[CONTAINS]->variable:SavingsAccount.java:serialVersionUID",
+      "type": "CONTAINS",
+      "source": "file:SavingsAccount.java",
+      "target": "variable:SavingsAccount.java:serialVersionUID",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[IMPORTS]->module:unlocated:Exceptions.MaxBalance%40unlocated",
+      "type": "IMPORTS",
+      "source": "file:SavingsAccount.java",
+      "target": "module:unlocated:Exceptions.MaxBalance%40unlocated",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:SavingsAccount.java-[IMPORTS]->module:unlocated:Exceptions.MaxWithdraw%40unlocated",
+      "type": "IMPORTS",
+      "source": "file:SavingsAccount.java",
+      "target": "module:unlocated:Exceptions.MaxWithdraw%40unlocated",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:StudentAccount.java-[CONTAINS]->class:StudentAccount.java:StudentAccount%403",
+      "type": "CONTAINS",
+      "source": "file:StudentAccount.java",
+      "target": "class:StudentAccount.java:StudentAccount%403",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:StudentAccount.java-[CONTAINS]->function:StudentAccount.java:StudentAccount%4010",
+      "type": "CONTAINS",
+      "source": "file:StudentAccount.java",
+      "target": "function:StudentAccount.java:StudentAccount%4010",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:StudentAccount.java-[CONTAINS]->variable:StudentAccount.java:institutionName",
+      "type": "CONTAINS",
+      "source": "file:StudentAccount.java",
+      "target": "variable:StudentAccount.java:institutionName",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:file:StudentAccount.java-[CONTAINS]->variable:StudentAccount.java:serialVersionUID",
+      "type": "CONTAINS",
+      "source": "file:StudentAccount.java",
+      "target": "variable:StudentAccount.java:serialVersionUID",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:BankAccount.java:BankAccount%4020-[HAS_PARAMETER]->parameter:BankAccount.java:balance%40function%3A20",
+      "type": "HAS_PARAMETER",
+      "source": "function:BankAccount.java:BankAccount%4020",
+      "target": "parameter:BankAccount.java:balance%40function%3A20",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:BankAccount.java:BankAccount%4020-[HAS_PARAMETER]->parameter:BankAccount.java:min_balance%40function%3A20",
+      "type": "HAS_PARAMETER",
+      "source": "function:BankAccount.java:BankAccount%4020",
+      "target": "parameter:BankAccount.java:min_balance%40function%3A20",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:BankAccount.java:BankAccount%4020-[HAS_PARAMETER]->parameter:BankAccount.java:name%40function%3A20",
+      "type": "HAS_PARAMETER",
+      "source": "function:BankAccount.java:BankAccount%4020",
+      "target": "parameter:BankAccount.java:name%40function%3A20",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:BankAccount.java:deposit%4031-[HAS_PARAMETER]->parameter:BankAccount.java:amount%40function%3A31",
+      "type": "HAS_PARAMETER",
+      "source": "function:BankAccount.java:deposit%4031",
+      "target": "parameter:BankAccount.java:amount%40function%3A31",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:BankAccount.java:withdraw%4039-[HAS_PARAMETER]->parameter:BankAccount.java:amount%40function%3A39",
+      "type": "HAS_PARAMETER",
+      "source": "function:BankAccount.java:withdraw%4039",
+      "target": "parameter:BankAccount.java:amount%40function%3A39",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:CurrentAccount.java:CurrentAccount%4012-[HAS_PARAMETER]->parameter:CurrentAccount.java:balance%40function%3A12",
+      "type": "HAS_PARAMETER",
+      "source": "function:CurrentAccount.java:CurrentAccount%4012",
+      "target": "parameter:CurrentAccount.java:balance%40function%3A12",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:CurrentAccount.java:CurrentAccount%4012-[HAS_PARAMETER]->parameter:CurrentAccount.java:name%40function%3A12",
+      "type": "HAS_PARAMETER",
+      "source": "function:CurrentAccount.java:CurrentAccount%4012",
+      "target": "parameter:CurrentAccount.java:name%40function%3A12",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:CurrentAccount.java:CurrentAccount%4012-[HAS_PARAMETER]->parameter:CurrentAccount.java:tradeLicenseNumber%40function%3A12",
+      "type": "HAS_PARAMETER",
+      "source": "function:CurrentAccount.java:CurrentAccount%4012",
+      "target": "parameter:CurrentAccount.java:tradeLicenseNumber%40function%3A12",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:SavingsAccount.java:SavingsAccount%4015-[HAS_PARAMETER]->parameter:SavingsAccount.java:balance%40function%3A15",
+      "type": "HAS_PARAMETER",
+      "source": "function:SavingsAccount.java:SavingsAccount%4015",
+      "target": "parameter:SavingsAccount.java:balance%40function%3A15",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:SavingsAccount.java:SavingsAccount%4015-[HAS_PARAMETER]->parameter:SavingsAccount.java:maxWithLimit%40function%3A15",
+      "type": "HAS_PARAMETER",
+      "source": "function:SavingsAccount.java:SavingsAccount%4015",
+      "target": "parameter:SavingsAccount.java:maxWithLimit%40function%3A15",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:SavingsAccount.java:SavingsAccount%4015-[HAS_PARAMETER]->parameter:SavingsAccount.java:name%40function%3A15",
+      "type": "HAS_PARAMETER",
+      "source": "function:SavingsAccount.java:SavingsAccount%4015",
+      "target": "parameter:SavingsAccount.java:name%40function%3A15",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:SavingsAccount.java:getNetBalance%4021-[CALLS]->function:BankAccount.java:getbalance%4053",
+      "type": "CALLS",
+      "source": "function:SavingsAccount.java:getNetBalance%4021",
+      "target": "function:BankAccount.java:getbalance%4053",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:SavingsAccount.java:withdraw%4027-[CALLS]->function:BankAccount.java:withdraw%4039",
+      "type": "CALLS",
+      "source": "function:SavingsAccount.java:withdraw%4027",
+      "target": "function:BankAccount.java:withdraw%4039",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:SavingsAccount.java:withdraw%4027-[CALLS]->function:SavingsAccount.java:withdraw%4027",
+      "type": "CALLS",
+      "source": "function:SavingsAccount.java:withdraw%4027",
+      "target": "function:SavingsAccount.java:withdraw%4027",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:SavingsAccount.java:withdraw%4027-[HAS_PARAMETER]->parameter:SavingsAccount.java:amount%40function%3A27",
+      "type": "HAS_PARAMETER",
+      "source": "function:SavingsAccount.java:withdraw%4027",
+      "target": "parameter:SavingsAccount.java:amount%40function%3A27",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:StudentAccount.java:StudentAccount%4010-[HAS_PARAMETER]->parameter:StudentAccount.java:balance%40function%3A10",
+      "type": "HAS_PARAMETER",
+      "source": "function:StudentAccount.java:StudentAccount%4010",
+      "target": "parameter:StudentAccount.java:balance%40function%3A10",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:StudentAccount.java:StudentAccount%4010-[HAS_PARAMETER]->parameter:StudentAccount.java:institutionName%40function%3A10",
+      "type": "HAS_PARAMETER",
+      "source": "function:StudentAccount.java:StudentAccount%4010",
+      "target": "parameter:StudentAccount.java:institutionName%40function%3A10",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:function:StudentAccount.java:StudentAccount%4010-[HAS_PARAMETER]->parameter:StudentAccount.java:name%40function%3A10",
+      "type": "HAS_PARAMETER",
+      "source": "function:StudentAccount.java:StudentAccount%4010",
+      "target": "parameter:StudentAccount.java:name%40function%3A10",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:repository:.-[CONTAINS]->file:Bank.java",
+      "type": "CONTAINS",
+      "source": "repository:.",
+      "target": "file:Bank.java",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:repository:.-[CONTAINS]->file:BankAccount.java",
+      "type": "CONTAINS",
+      "source": "repository:.",
+      "target": "file:BankAccount.java",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:repository:.-[CONTAINS]->file:CurrentAccount.java",
+      "type": "CONTAINS",
+      "source": "repository:.",
+      "target": "file:CurrentAccount.java",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:repository:.-[CONTAINS]->file:SavingsAccount.java",
+      "type": "CONTAINS",
+      "source": "repository:.",
+      "target": "file:SavingsAccount.java",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    },
+    {
+      "id": "edge:repository:.-[CONTAINS]->file:StudentAccount.java",
+      "type": "CONTAINS",
+      "source": "repository:.",
+      "target": "file:StudentAccount.java",
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "source_facts": []
+    }
+  ]
+}

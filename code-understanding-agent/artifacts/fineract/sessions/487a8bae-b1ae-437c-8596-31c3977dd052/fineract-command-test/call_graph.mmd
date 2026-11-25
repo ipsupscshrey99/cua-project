@@ -1,0 +1,9 @@
+graph LR
+    n0["configure"] -->|CALLS| n1["postgres"]
+    n2["dummyAsync"] -->|CALLS| n3["DummyCommand"]
+    n4["dummySync"] -->|CALLS| n3["DummyCommand"]
+    n5["handleRuntimeException"] -->|CALLS| n6["DummyError"]
+    n7["fallback"] -->|CALLS| n7["fallback"]
+    n8["handle"] -->|CALLS| n9["process"]
+    n8["handle"] -->|CALLS| n10["process"]
+    n11["handle"] -->|CALLS| n12["DummyException"]

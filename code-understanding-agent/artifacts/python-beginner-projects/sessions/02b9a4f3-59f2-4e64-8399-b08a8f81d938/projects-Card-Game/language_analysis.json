@@ -1,0 +1,38 @@
+{
+  "scope": "projects/Card Game",
+  "languages": {
+    "primary_language": "python",
+    "detection_method": "extension_fallback",
+    "total_files": 2,
+    "ignored_files_count": 0,
+    "languages": {
+      "python": {
+        "name": "python",
+        "file_count": 1,
+        "detection_method": "extension_fallback",
+        "files": [
+          "card.py"
+        ],
+        "confidence": 0.7,
+        "supporting_evidence": {
+          "project_markers": [],
+          "file_count": 1
+        }
+      },
+      "markdown": {
+        "name": "markdown",
+        "file_count": 1,
+        "detection_method": "extension_fallback",
+        "files": [
+          "Readme.md"
+        ],
+        "confidence": 0.7,
+        "supporting_evidence": {
+          "project_markers": [],
+          "file_count": 1
+        }
+      }
+    },
+    "unknown_files": []
+  }
+}

@@ -1,0 +1,2337 @@
+{
+  "edges": [
+    {
+      "id": "edge:class:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:CommandBaseTest%4036-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:configure%4055",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:CommandBaseTest%4036",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:configure%4055",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:CommandBaseTest%4036-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:mariadb%4078",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:CommandBaseTest%4036",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:mariadb%4078",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:CommandBaseTest%4036-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:mysql%4090",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:CommandBaseTest%4036",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:mysql%4090",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:CommandBaseTest%4036-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:postgres%4067",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:CommandBaseTest%4036",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:postgres%4067",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:CommandBaseTest%4036-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:requireDocker%4062",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:CommandBaseTest%4036",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:requireDocker%4062",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:DummyApiController%4040-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummyAsync%4062",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:DummyApiController%4040",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummyAsync%4062",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:DummyApiController%4040-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummySync%4049",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:DummyApiController%4040",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummySync%4049",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:DummyExceptionHandler%4042-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:handleRuntimeException%4049",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:DummyExceptionHandler%4042",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:handleRuntimeException%4049",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java:DummyException%4021-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java:DummyException%4023",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java:DummyException%4021",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java:DummyException%4023",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:DummyCommandHandler%4031-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:fallback%4044",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:DummyCommandHandler%4031",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:fallback%4044",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:DummyCommandHandler%4031-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:handle%4038",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:DummyCommandHandler%4031",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:handle%4038",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java:DummyErrorCommandHandler%4030-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java:handle%4035",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java:DummyErrorCommandHandler%4030",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java:handle%4035",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:class:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java:DefaultDummyService%4028-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java:process%4033",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "class:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java:DefaultDummyService%4028",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java:process%4033",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src-[CONTAINS]->directory:src/main",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "directory:src/main",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main-[CONTAINS]->directory:src/main/java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "directory:src/main/java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java-[CONTAINS]->directory:src/main/java/org",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "directory:src/main/java/org",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org-[CONTAINS]->directory:src/main/java/org/apache",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "directory:src/main/java/org/apache",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache-[CONTAINS]->directory:src/main/java/org/apache/fineract",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "directory:src/main/java/org/apache/fineract",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract-[CONTAINS]->directory:src/main/java/org/apache/fineract/command",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "directory:src/main/java/org/apache/fineract/command",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command-[CONTAINS]->directory:src/main/java/org/apache/fineract/command/test",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "directory:src/main/java/org/apache/fineract/command/test",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test-[CONTAINS]->directory:src/main/java/org/apache/fineract/command/test/sample",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "directory:src/main/java/org/apache/fineract/command/test/sample",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test-[CONTAINS]->file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample-[CONTAINS]->directory:src/main/java/org/apache/fineract/command/test/sample/api",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "directory:src/main/java/org/apache/fineract/command/test/sample/api",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample-[CONTAINS]->directory:src/main/java/org/apache/fineract/command/test/sample/command",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "directory:src/main/java/org/apache/fineract/command/test/sample/command",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample-[CONTAINS]->directory:src/main/java/org/apache/fineract/command/test/sample/data",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "directory:src/main/java/org/apache/fineract/command/test/sample/data",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample-[CONTAINS]->directory:src/main/java/org/apache/fineract/command/test/sample/exception",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "directory:src/main/java/org/apache/fineract/command/test/sample/exception",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample-[CONTAINS]->directory:src/main/java/org/apache/fineract/command/test/sample/handler",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "directory:src/main/java/org/apache/fineract/command/test/sample/handler",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample-[CONTAINS]->directory:src/main/java/org/apache/fineract/command/test/sample/service",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "directory:src/main/java/org/apache/fineract/command/test/sample/service",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample/api-[CONTAINS]->file:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample/api",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample/api-[CONTAINS]->file:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample/api",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample/command-[CONTAINS]->file:src/main/java/org/apache/fineract/command/test/sample/command/DummyCommand.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample/command",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:src/main/java/org/apache/fineract/command/test/sample/command/DummyCommand.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample/command-[CONTAINS]->file:src/main/java/org/apache/fineract/command/test/sample/command/DummyErrorCommand.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample/command",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:src/main/java/org/apache/fineract/command/test/sample/command/DummyErrorCommand.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample/data-[CONTAINS]->file:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample/data",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample/data-[CONTAINS]->file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample/data",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample/data-[CONTAINS]->file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample/data",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample/data-[CONTAINS]->file:src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample/data",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample/data-[CONTAINS]->file:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample/data",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample/exception-[CONTAINS]->file:src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample/exception",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample/handler-[CONTAINS]->file:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample/handler",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample/handler-[CONTAINS]->file:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample/handler",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample/service-[CONTAINS]->file:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample/service",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:directory:src/main/java/org/apache/fineract/command/test/sample/service-[CONTAINS]->file:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "directory:src/main/java/org/apache/fineract/command/test/sample/service",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "file:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java-[CONTAINS]->class:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:CommandBaseTest%4036",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:CommandBaseTest%4036",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:configure%4055",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:configure%4055",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:mariadb%4078",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:mariadb%4078",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:mysql%4090",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:mysql%4090",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:postgres%4067",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:postgres%4067",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:requireDocker%4062",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:requireDocker%4062",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:MARIADB_CONTAINER",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:MARIADB_CONTAINER",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:MYSQL_CONTAINER",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:MYSQL_CONTAINER",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:POSTGRES_CONTAINER",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:POSTGRES_CONTAINER",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:network",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:network",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java-[CONTAINS]->class:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:DummyApiController%4040",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:DummyApiController%4040",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummyAsync%4062",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummyAsync%4062",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummySync%4049",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummySync%4049",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:command",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:command",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:pipeline",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:pipeline",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:result",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:result",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java-[CONTAINS]->class:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:DummyExceptionHandler%4042",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:DummyExceptionHandler%4042",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:handleRuntimeException%4049",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:handleRuntimeException%4049",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:errors",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:errors",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:messageSource",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:messageSource",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:problemDetails",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:problemDetails",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/command/DummyCommand.java-[CONTAINS]->class:src/main/java/org/apache/fineract/command/test/sample/command/DummyCommand.java:DummyCommand%4026",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/command/DummyCommand.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:src/main/java/org/apache/fineract/command/test/sample/command/DummyCommand.java:DummyCommand%4026",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/command/DummyErrorCommand.java-[CONTAINS]->class:src/main/java/org/apache/fineract/command/test/sample/command/DummyErrorCommand.java:DummyErrorCommand%4026",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/command/DummyErrorCommand.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:src/main/java/org/apache/fineract/command/test/sample/command/DummyErrorCommand.java:DummyErrorCommand%4026",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java-[CONTAINS]->class:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java:DummyError%4029",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java:DummyError%4029",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java:code",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java:code",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java:field",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java:field",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java:message",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java:message",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java:serialVersionUID",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java:serialVersionUID",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java-[CONTAINS]->class:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java:DummyErrorRequest%4030",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java:DummyErrorRequest%4030",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java:content",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java:content",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java:serialVersionUID",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorRequest.java:serialVersionUID",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java-[CONTAINS]->class:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java:DummyErrorResponse%4029",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java:DummyErrorResponse%4029",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java:content",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java:content",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java:error",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java:error",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java:serialVersionUID",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyErrorResponse.java:serialVersionUID",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java-[CONTAINS]->class:src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java:DummyRequest%4030",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java:DummyRequest%4030",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java:content",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java:content",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java:serialVersionUID",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyRequest.java:serialVersionUID",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java-[CONTAINS]->class:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java:DummyResponse%4029",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java:DummyResponse%4029",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java:commandId",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java:commandId",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java:content",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java:content",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java:error",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java:error",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java:serialVersionUID",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/data/DummyResponse.java:serialVersionUID",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java:DummyException%4023",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java:DummyException%4023",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java-[CONTAINS]->class:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:DummyCommandHandler%4031",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:DummyCommandHandler%4031",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:fallback%4044",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:fallback%4044",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:handle%4038",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:handle%4038",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java-[CONTAINS]->variable:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:dummyService",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "variable:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:dummyService",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java-[CONTAINS]->class:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java:DummyErrorCommandHandler%4030",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java:DummyErrorCommandHandler%4030",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java:handle%4035",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java:handle%4035",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java-[CONTAINS]->class:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java:DefaultDummyService%4028",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java:DefaultDummyService%4028",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java:process%4033",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java:process%4033",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java:process%4026",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java:process%4026",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:file:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java-[CONTAINS]->interface:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java:DummyService",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "file:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "interface:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java:DummyService",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:configure%4055-[CALLS]->function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:postgres%4067",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "args": [
+            "registry"
+          ],
+          "args_key": "[\"registry\"]",
+          "confidence": 0.95,
+          "confidence_label": "EXTRACTED",
+          "full_call_name": "postgres",
+          "line_number": 57,
+          "resolution_tier": 2
+        }
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:configure%4055",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:postgres%4067",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:configure%4055-[HAS_PARAMETER]->parameter:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:registry%40function%3A55",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:configure%4055",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:registry%40function%3A55",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:mariadb%4078-[HAS_PARAMETER]->parameter:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:registry%40function%3A78",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:mariadb%4078",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:registry%40function%3A78",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:mysql%4090-[HAS_PARAMETER]->parameter:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:registry%40function%3A90",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:mysql%4090",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:registry%40function%3A90",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:postgres%4067-[HAS_PARAMETER]->parameter:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:registry%40function%3A67",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:postgres%4067",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:src/main/java/org/apache/fineract/command/test/CommandBaseTest.java:registry%40function%3A67",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummyAsync%4062-[CALLS]->class:src/main/java/org/apache/fineract/command/test/sample/command/DummyCommand.java:DummyCommand%4026",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "args": [],
+          "args_key": "[]",
+          "confidence": 0.85,
+          "confidence_label": "EXTRACTED",
+          "full_call_name": "DummyCommand",
+          "line_number": 66,
+          "resolution_tier": 6
+        }
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummyAsync%4062",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:src/main/java/org/apache/fineract/command/test/sample/command/DummyCommand.java:DummyCommand%4026",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummyAsync%4062-[HAS_PARAMETER]->parameter:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:request%40function%3A62",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummyAsync%4062",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:request%40function%3A62",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummyAsync%4062-[HAS_PARAMETER]->parameter:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:tenantId%40function%3A62",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummyAsync%4062",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:tenantId%40function%3A62",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummySync%4049-[CALLS]->class:src/main/java/org/apache/fineract/command/test/sample/command/DummyCommand.java:DummyCommand%4026",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "args": [],
+          "args_key": "[]",
+          "confidence": 0.85,
+          "confidence_label": "EXTRACTED",
+          "full_call_name": "DummyCommand",
+          "line_number": 52,
+          "resolution_tier": 6
+        }
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummySync%4049",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:src/main/java/org/apache/fineract/command/test/sample/command/DummyCommand.java:DummyCommand%4026",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummySync%4049-[HAS_PARAMETER]->parameter:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:request%40function%3A49",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummySync%4049",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:request%40function%3A49",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummySync%4049-[HAS_PARAMETER]->parameter:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:tenantId%40function%3A49",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:dummySync%4049",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:src/main/java/org/apache/fineract/command/test/sample/api/DummyApiController.java:tenantId%40function%3A49",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:handleRuntimeException%4049-[CALLS]->class:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java:DummyError%4029",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "args": [
+            "fieldError.getField()",
+            "fieldError.getDefaultMessage()",
+            "fieldError.getCode()"
+          ],
+          "args_key": "[\"fieldError.getField()\", \"fieldError.getDefaultMessage()\", \"fieldError.getCode()\"]",
+          "confidence": 0.85,
+          "confidence_label": "EXTRACTED",
+          "full_call_name": "DummyError",
+          "line_number": 67,
+          "resolution_tier": 6
+        }
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:handleRuntimeException%4049",
+      "source_facts": [
+        {
+          "property": "args",
+          "value": [
+            "fieldError.getField()",
+            "fieldError.getDefaultMessage()",
+            "fieldError.getCode()"
+          ],
+          "source": "CodeGraphContext",
+          "evidence": "properties.args",
+          "confidence": "reported"
+        },
+        {
+          "property": "args",
+          "value": [
+            "violation.getPropertyPath().toString()",
+            "violation.getMessage()",
+            "violation.getMessageTemplate()"
+          ],
+          "source": "CodeGraphContext",
+          "evidence": "properties.args",
+          "confidence": "reported"
+        },
+        {
+          "property": "args_key",
+          "value": "[\"fieldError.getField()\", \"fieldError.getDefaultMessage()\", \"fieldError.getCode()\"]",
+          "source": "CodeGraphContext",
+          "evidence": "properties.args_key",
+          "confidence": "reported"
+        },
+        {
+          "property": "args_key",
+          "value": "[\"violation.getPropertyPath().toString()\", \"violation.getMessage()\", \"violation.getMessageTemplate()\"]",
+          "source": "CodeGraphContext",
+          "evidence": "properties.args_key",
+          "confidence": "reported"
+        },
+        {
+          "property": "line_number",
+          "value": 63,
+          "source": "CodeGraphContext",
+          "evidence": "properties.line_number",
+          "confidence": "reported"
+        },
+        {
+          "property": "line_number",
+          "value": 67,
+          "source": "CodeGraphContext",
+          "evidence": "properties.line_number",
+          "confidence": "reported"
+        },
+        {
+          "property": "line_number",
+          "value": 71,
+          "source": "CodeGraphContext",
+          "evidence": "properties.line_number",
+          "confidence": "reported"
+        }
+      ],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:src/main/java/org/apache/fineract/command/test/sample/data/DummyError.java:DummyError%4029",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:handleRuntimeException%4049-[HAS_PARAMETER]->parameter:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:ex%40function%3A49",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:handleRuntimeException%4049",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:src/main/java/org/apache/fineract/command/test/sample/api/DummyExceptionHandler.java:ex%40function%3A49",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java:DummyException%4023-[HAS_PARAMETER]->parameter:src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java:message%40function%3A23",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java:DummyException%4023",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java:message%40function%3A23",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:fallback%4044-[CALLS]->function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:fallback%4044",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "args": [
+            "command",
+            "t"
+          ],
+          "args_key": "[\"command\", \"t\"]",
+          "confidence": 0.95,
+          "confidence_label": "EXTRACTED",
+          "full_call_name": "CommandHandler.fallback",
+          "line_number": 47,
+          "resolution_tier": 2
+        }
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:fallback%4044",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:fallback%4044",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:fallback%4044-[HAS_PARAMETER]->parameter:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:command%40function%3A44",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:fallback%4044",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:command%40function%3A44",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:fallback%4044-[HAS_PARAMETER]->parameter:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:t%40function%3A44",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:fallback%4044",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:t%40function%3A44",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:handle%4038-[CALLS]->function:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java:process%4033",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "args": [
+            "command.getPayload()"
+          ],
+          "args_key": "[\"command.getPayload()\"]",
+          "confidence": 0.72,
+          "confidence_label": "INFERRED",
+          "full_call_name": "dummyService.process",
+          "line_number": 41,
+          "resolution_tier": 4
+        }
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:handle%4038",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java:process%4033",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:handle%4038-[CALLS]->function:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java:process%4026",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "args": [
+            "command.getPayload()"
+          ],
+          "args_key": "[\"command.getPayload()\"]",
+          "confidence": 0.88,
+          "confidence_label": "INFERRED",
+          "full_call_name": "dummyService.process",
+          "line_number": 41,
+          "resolution_tier": 3
+        }
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:handle%4038",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java:process%4026",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:handle%4038-[HAS_PARAMETER]->parameter:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:command%40function%3A38",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:handle%4038",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:src/main/java/org/apache/fineract/command/test/sample/handler/DummyCommandHandler.java:command%40function%3A38",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java:handle%4035-[CALLS]->class:src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java:DummyException%4021",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "args": [
+            "\"Simulating a business logic error: \" + command.getPayload().getContent()"
+          ],
+          "args_key": "[\"\\\"Simulating a business logic error: \\\" + command.getPayload().getContent()\"]",
+          "confidence": 0.85,
+          "confidence_label": "EXTRACTED",
+          "full_call_name": "DummyException",
+          "line_number": 37,
+          "resolution_tier": 6
+        }
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java:handle%4035",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "class:src/main/java/org/apache/fineract/command/test/sample/exception/DummyException.java:DummyException%4021",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java:handle%4035-[HAS_PARAMETER]->parameter:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java:command%40function%3A35",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java:handle%4035",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:src/main/java/org/apache/fineract/command/test/sample/handler/DummyErrorCommandHandler.java:command%40function%3A35",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java:process%4033-[HAS_PARAMETER]->parameter:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java:request%40function%3A33",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java:process%4033",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:src/main/java/org/apache/fineract/command/test/sample/service/DefaultDummyService.java:request%40function%3A33",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:function:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java:process%4026-[HAS_PARAMETER]->parameter:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java:request%40function%3A26",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "function:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java:process%4026",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "parameter:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java:request%40function%3A26",
+      "type": "HAS_PARAMETER"
+    },
+    {
+      "id": "edge:interface:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java:DummyService-[CONTAINS]->function:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java:process%4026",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "interface:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java:DummyService",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:src/main/java/org/apache/fineract/command/test/sample/service/DummyService.java:process%4026",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:repository:.-[CONTAINS]->directory:src",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {}
+      },
+      "source": "repository:.",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "directory:src",
+      "type": "CONTAINS"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "edges": [
+    {
+      "id": "edge:symbol:__init__.py:__init__.py-[RE_EXPORTS]->symbol:celery.py:celery.py",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "context": "export",
+          "relation": "re_exports",
+          "source": "init",
+          "source_file": "__init__.py",
+          "source_location": "L3",
+          "target": "celery",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:__init__.py:__init__.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:celery.py:celery.py",
+      "type": "RE_EXPORTS"
+    },
+    {
+      "id": "edge:symbol:asgi.py:ASGI%20config%20for%20banking_system%20project.%20It%20exposes%20the%20ASGI%20callable%20as%20a%E2%80%A6-[RATIONALE_FOR]->symbol:asgi.py:asgi.py",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "rationale_for",
+          "source": "asgi_rationale_1",
+          "source_file": "asgi.py",
+          "source_location": "L1",
+          "target": "asgi",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:asgi.py:ASGI%20config%20for%20banking_system%20project.%20It%20exposes%20the%20ASGI%20callable%20as%20a%E2%80%A6",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:asgi.py:asgi.py",
+      "type": "RATIONALE_FOR"
+    },
+    {
+      "id": "edge:symbol:celery.py:celery.py-[CONTAINS]->function:celery.py:debug_task%4032",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "contains",
+          "source": "celery",
+          "source_file": "celery.py",
+          "source_location": "L32",
+          "target": "celery_debug_task",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:celery.py:celery.py",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "function:celery.py:debug_task%4032",
+      "type": "CONTAINS"
+    },
+    {
+      "id": "edge:symbol:settings.py:Django%20settings%20for%20banking_system%20project.%20Generated%20by%20%27django-admin%E2%80%A6-[RATIONALE_FOR]->symbol:settings.py:settings.py",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "rationale_for",
+          "source": "settings_rationale_1",
+          "source_file": "settings.py",
+          "source_location": "L1",
+          "target": "settings",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:settings.py:Django%20settings%20for%20banking_system%20project.%20Generated%20by%20%27django-admin%E2%80%A6",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:settings.py:settings.py",
+      "type": "RATIONALE_FOR"
+    },
+    {
+      "id": "edge:symbol:urls.py:banking_system%20URL%20Configuration%20The%20%60urlpatterns%60%20list%20routes%20URLs%20to%20views.%E2%80%A6-[RATIONALE_FOR]->symbol:urls.py:urls.py",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "rationale_for",
+          "source": "urls_rationale_1",
+          "source_file": "urls.py",
+          "source_location": "L1",
+          "target": "urls",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:urls.py:banking_system%20URL%20Configuration%20The%20%60urlpatterns%60%20list%20routes%20URLs%20to%20views.%E2%80%A6",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:urls.py:urls.py",
+      "type": "RATIONALE_FOR"
+    },
+    {
+      "id": "edge:symbol:wsgi.py:WSGI%20config%20for%20banking_system%20project.%20It%20exposes%20the%20WSGI%20callable%20as%20a%E2%80%A6-[RATIONALE_FOR]->symbol:wsgi.py:wsgi.py",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "Graphify": {
+          "_origin": "ast",
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "relation": "rationale_for",
+          "source": "wsgi_rationale_1",
+          "source_file": "wsgi.py",
+          "source_location": "L1",
+          "target": "wsgi",
+          "weight": 1.0
+        }
+      },
+      "source": "symbol:wsgi.py:WSGI%20config%20for%20banking_system%20project.%20It%20exposes%20the%20WSGI%20callable%20as%20a%E2%80%A6",
+      "source_facts": [],
+      "sources": [
+        "Graphify"
+      ],
+      "target": "symbol:wsgi.py:wsgi.py",
+      "type": "RATIONALE_FOR"
+    }
+  ]
+}

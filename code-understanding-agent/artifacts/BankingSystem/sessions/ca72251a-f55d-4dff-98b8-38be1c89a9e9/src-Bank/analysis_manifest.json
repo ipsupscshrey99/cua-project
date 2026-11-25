@@ -1,0 +1,217 @@
+{
+  "repository": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\repositories\\ssoad\\BankingSystem",
+  "analysis_path": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\repositories\\ssoad\\BankingSystem\\src\\Bank",
+  "source_url": null,
+  "source_branch": null,
+  "database": "ladybugdb",
+  "integration": "Intelligent Selective Routing Shared Graph",
+  "index_job_id": "a7287971-9f91-467f-aba7-43b51cb26f26",
+  "index_status": "completed",
+  "edge_count": 66,
+  "total_edge_count": 66,
+  "graph_truncated": false,
+  "call_edge_count": 3,
+  "total_call_edge_count": 3,
+  "call_graph_truncated": false,
+  "node_count": 52,
+  "edge_limit": 2000,
+  "artifacts": {
+    "knowledge_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\knowledge_graph.mmd",
+    "call_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\call_graph.json",
+    "knowledge_graph_html": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\knowledge_graph.html",
+    "call_graph_html": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\call_graph.html",
+    "graph_data": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\knowledge_graph.json",
+    "native_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\codegraphcontext_graph.json",
+    "report": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\CGC_REPORT.md",
+    "shared_graph_visualization": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\shared_graph.html",
+    "index": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\index.html",
+    "graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\graph.json",
+    "dependency_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\dependency_graph.json",
+    "symbols": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\symbols.json",
+    "external_dependencies": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\external_dependencies.json",
+    "internal_dependencies": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\internal_dependencies.json",
+    "language_analysis": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\language_analysis.json",
+    "evidence": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\evidence.json"
+  },
+  "routing_policy": "selective",
+  "cgc_timeout_seconds": 7200,
+  "routing_plan": {
+    "repository": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\repositories\\ssoad\\BankingSystem\\src\\Bank",
+    "policy": "selective",
+    "detected_languages": {
+      "primary_language": "java",
+      "detection_method": "extension_fallback",
+      "total_files": 5,
+      "ignored_files_count": 0,
+      "languages": {
+        "java": {
+          "name": "java",
+          "file_count": 5,
+          "detection_method": "extension_fallback",
+          "files": [
+            "Bank.java",
+            "BankAccount.java",
+            "CurrentAccount.java",
+            "SavingsAccount.java",
+            "StudentAccount.java"
+          ],
+          "confidence": 0.85,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 5
+          }
+        }
+      },
+      "unknown_files": []
+    },
+    "required_capabilities": [
+      "graph_generation",
+      "call_relationships",
+      "symbol_extraction"
+    ],
+    "available_analyzers": {
+      "Graphify": {
+        "name": "Graphify",
+        "is_available": true,
+        "reason": "Graphify CLI is available at %USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe",
+        "details": {
+          "executable": "%USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe"
+        }
+      },
+      "CodeGraphContext": {
+        "name": "CodeGraphContext",
+        "is_available": true,
+        "reason": "CodeGraphContext package and MCP client dependencies are installed and available.",
+        "details": {}
+      }
+    },
+    "selected_analyzers": [
+      "CodeGraphContext"
+    ],
+    "reasons": {
+      "CodeGraphContext": "CodeGraphContext provides verified whole-repository analysis for Java."
+    },
+    "scopes": {
+      "CodeGraphContext": {
+        "languages": [
+          "java"
+        ],
+        "scope": "whole_repository"
+      }
+    },
+    "skipped_analyzers": {
+      "Graphify": "Graphify has no verified support for Java.",
+      "LSP": "Not required by the selected routing policy."
+    },
+    "unavailable_analyzers": {
+      "LSP": "No language servers available for target languages: java"
+    },
+    "unsupported_capabilities": [],
+    "expected_outputs": [
+      "codegraphcontext_graph.json"
+    ],
+    "limitations": []
+  },
+  "detected_languages": {
+    "primary_language": "java",
+    "detection_method": "extension_fallback",
+    "total_files": 5,
+    "ignored_files_count": 0,
+    "languages": {
+      "java": {
+        "name": "java",
+        "file_count": 5,
+        "detection_method": "extension_fallback",
+        "files": [
+          "Bank.java",
+          "BankAccount.java",
+          "CurrentAccount.java",
+          "SavingsAccount.java",
+          "StudentAccount.java"
+        ],
+        "confidence": 0.85,
+        "supporting_evidence": {
+          "project_markers": [],
+          "file_count": 5
+        }
+      }
+    },
+    "unknown_files": []
+  },
+  "selected_analyzers": [
+    "CodeGraphContext"
+  ],
+  "skipped_analyzers": {
+    "Graphify": "Graphify has no verified support for Java.",
+    "LSP": "Not required by the selected routing policy."
+  },
+  "unavailable_analyzers": {
+    "LSP": "No language servers available for target languages: java"
+  },
+  "unsupported_capabilities": [],
+  "limitations": [],
+  "tool_status": {
+    "Graphify": {
+      "success": true,
+      "skipped": true,
+      "state": "skipped",
+      "reason": "Graphify has no verified support for Java."
+    },
+    "LSP": {
+      "success": false,
+      "unavailable": true,
+      "state": "unavailable",
+      "reason": "No language servers available for target languages: java"
+    },
+    "CodeGraphContext": {
+      "success": true,
+      "state": "success",
+      "raw_node_count": 52,
+      "raw_edge_count": 66,
+      "exported_edge_count": 66,
+      "truncated": false,
+      "normalization_success": true
+    }
+  },
+  "stage_durations_seconds": {
+    "codegraphcontext": 13.302164900000207,
+    "cgc_normalization": 0.548674800000299,
+    "entry_point_detection": 0.0011759999997593695,
+    "merge": 0.010426099999676808,
+    "persistence": 0.04013110000050801
+  },
+  "lsp": {
+    "enabled": false,
+    "detected_languages": {},
+    "unsupported_languages": [],
+    "source_status": {}
+  },
+  "shared_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\shared_graph.json",
+  "merge_report": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\BankingSystem\\sessions\\ca72251a-f55d-4dff-98b8-38be1c89a9e9\\src-Bank\\merge_report.json",
+  "repository_name": "BankingSystem",
+  "selected_module": "Bank",
+  "selected_path": "src/Bank",
+  "scope": {
+    "path": "src/Bank",
+    "type": "directory",
+    "source_files": 5,
+    "analyzed_file_count": 5,
+    "skipped_file_count": 16,
+    "selection_restricted": true,
+    "external_dependency_search": "targeted imports and selected type-name references"
+  },
+  "analysis_started_at": "2026-11-25T08:41:04.634650+00:00",
+  "analysis_duration_seconds": 14.46,
+  "analysis_status": "partial",
+  "selected_tools": [
+    "CodeGraphContext"
+  ],
+  "tool_errors": {
+    "LSP": "No language servers available for target languages: java"
+  },
+  "cross_boundary_reference_search": {
+    "indexed_source_file_count": 21,
+    "incoming_search_truncated": false,
+    "file_index_truncated": false
+  }
+}

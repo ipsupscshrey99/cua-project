@@ -1,0 +1,205 @@
+{
+  "repository": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\repositories\\saadmk11\\banking-system",
+  "integration": "Intelligent Selective Routing Shared Graph",
+  "routing_policy": "selective",
+  "cgc_timeout_seconds": 7200,
+  "routing_plan": {
+    "repository": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\repositories\\saadmk11\\banking-system\\banking_system",
+    "policy": "selective",
+    "detected_languages": {
+      "primary_language": "python",
+      "detection_method": "extension_fallback",
+      "total_files": 6,
+      "ignored_files_count": 0,
+      "languages": {
+        "python": {
+          "name": "python",
+          "file_count": 6,
+          "detection_method": "extension_fallback",
+          "files": [
+            "__init__.py",
+            "asgi.py",
+            "celery.py",
+            "settings.py",
+            "urls.py",
+            "wsgi.py"
+          ],
+          "confidence": 0.85,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 6
+          }
+        }
+      },
+      "unknown_files": []
+    },
+    "required_capabilities": [
+      "graph_generation",
+      "call_relationships",
+      "symbol_extraction"
+    ],
+    "available_analyzers": {
+      "Graphify": {
+        "name": "Graphify",
+        "is_available": true,
+        "reason": "Graphify CLI is available at %USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe",
+        "details": {
+          "executable": "%USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe"
+        }
+      },
+      "CodeGraphContext": {
+        "name": "CodeGraphContext",
+        "is_available": true,
+        "reason": "CodeGraphContext package and MCP client dependencies are installed and available.",
+        "details": {}
+      },
+      "LSP": {
+        "name": "LSP",
+        "is_available": true,
+        "reason": "LSP available for: python",
+        "details": {
+          "available_servers": {
+            "python": "%USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\pyright-langserver.EXE"
+          },
+          "missing_servers": {}
+        }
+      }
+    },
+    "selected_analyzers": [
+      "Graphify"
+    ],
+    "reasons": {
+      "Graphify": "Minimum suitable analyzer satisfying graph generation, call relationships, and symbol extraction for detected languages under selective policy."
+    },
+    "scopes": {
+      "Graphify": {
+        "languages": [
+          "python"
+        ],
+        "scope": "whole_repository"
+      }
+    },
+    "skipped_analyzers": {
+      "CodeGraphContext": "Not required by the selected routing policy; Graphify already satisfies the required capabilities.",
+      "LSP": "No additional required capability requested."
+    },
+    "unavailable_analyzers": {},
+    "unsupported_capabilities": [],
+    "expected_outputs": [
+      "graphify-out/graph.json"
+    ],
+    "limitations": []
+  },
+  "detected_languages": {
+    "primary_language": "python",
+    "detection_method": "extension_fallback",
+    "total_files": 6,
+    "ignored_files_count": 0,
+    "languages": {
+      "python": {
+        "name": "python",
+        "file_count": 6,
+        "detection_method": "extension_fallback",
+        "files": [
+          "__init__.py",
+          "asgi.py",
+          "celery.py",
+          "settings.py",
+          "urls.py",
+          "wsgi.py"
+        ],
+        "confidence": 0.85,
+        "supporting_evidence": {
+          "project_markers": [],
+          "file_count": 6
+        }
+      }
+    },
+    "unknown_files": []
+  },
+  "selected_analyzers": [
+    "Graphify"
+  ],
+  "skipped_analyzers": {
+    "CodeGraphContext": "Not required by the selected routing policy; Graphify already satisfies the required capabilities.",
+    "LSP": "No additional required capability requested."
+  },
+  "unavailable_analyzers": {},
+  "unsupported_capabilities": [],
+  "limitations": [],
+  "tool_status": {
+    "CodeGraphContext": {
+      "success": true,
+      "skipped": true,
+      "state": "skipped",
+      "reason": "Not required by the selected routing policy; Graphify already satisfies the required capabilities."
+    },
+    "LSP": {
+      "success": true,
+      "skipped": true,
+      "state": "skipped",
+      "reason": "No additional required capability requested."
+    },
+    "Graphify": {
+      "success": true,
+      "state": "success",
+      "raw_node_count": 20,
+      "raw_edge_count": 17,
+      "graph_path": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\banking-system\\sessions\\d5cf1062-08d3-4004-a522-1d3d14acc190\\banking_system\\graphify-out\\graph.json",
+      "analysis_path": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\banking-system\\sessions\\d5cf1062-08d3-4004-a522-1d3d14acc190\\banking_system\\graphify-out\\.graphify_analysis.json",
+      "normalization_success": true
+    }
+  },
+  "stage_durations_seconds": {
+    "graphify": 4.784207299999252,
+    "graphify_normalization": 0.03927750000002561,
+    "entry_point_detection": 0.021012299999711104,
+    "merge": 0.007842600000003586,
+    "persistence": 0.04451630000039586
+  },
+  "lsp": {
+    "enabled": false,
+    "detected_languages": {},
+    "unsupported_languages": [],
+    "source_status": {}
+  },
+  "shared_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\banking-system\\sessions\\d5cf1062-08d3-4004-a522-1d3d14acc190\\banking_system\\shared_graph.json",
+  "merge_report": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\banking-system\\sessions\\d5cf1062-08d3-4004-a522-1d3d14acc190\\banking_system\\merge_report.json",
+  "artifacts": {
+    "shared_graph_visualization": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\banking-system\\sessions\\d5cf1062-08d3-4004-a522-1d3d14acc190\\banking_system\\shared_graph.html",
+    "index": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\banking-system\\sessions\\d5cf1062-08d3-4004-a522-1d3d14acc190\\banking_system\\index.html",
+    "graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\banking-system\\sessions\\d5cf1062-08d3-4004-a522-1d3d14acc190\\banking_system\\graph.json",
+    "dependency_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\banking-system\\sessions\\d5cf1062-08d3-4004-a522-1d3d14acc190\\banking_system\\dependency_graph.json",
+    "call_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\banking-system\\sessions\\d5cf1062-08d3-4004-a522-1d3d14acc190\\banking_system\\call_graph.json",
+    "symbols": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\banking-system\\sessions\\d5cf1062-08d3-4004-a522-1d3d14acc190\\banking_system\\symbols.json",
+    "external_dependencies": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\banking-system\\sessions\\d5cf1062-08d3-4004-a522-1d3d14acc190\\banking_system\\external_dependencies.json",
+    "internal_dependencies": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\banking-system\\sessions\\d5cf1062-08d3-4004-a522-1d3d14acc190\\banking_system\\internal_dependencies.json",
+    "language_analysis": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\banking-system\\sessions\\d5cf1062-08d3-4004-a522-1d3d14acc190\\banking_system\\language_analysis.json",
+    "evidence": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\banking-system\\sessions\\d5cf1062-08d3-4004-a522-1d3d14acc190\\banking_system\\evidence.json",
+    "report": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\banking-system\\sessions\\d5cf1062-08d3-4004-a522-1d3d14acc190\\banking_system\\CGC_REPORT.md"
+  },
+  "repository_name": "banking-system",
+  "selected_module": "banking_system",
+  "selected_path": "banking_system",
+  "scope": {
+    "path": "banking_system",
+    "type": "directory",
+    "source_files": 6,
+    "analyzed_file_count": 6,
+    "skipped_file_count": 32,
+    "selection_restricted": true,
+    "external_dependency_search": "targeted imports and selected type-name references"
+  },
+  "analysis_started_at": "2026-11-25T10:03:13.785071+00:00",
+  "analysis_duration_seconds": 5.835,
+  "analysis_status": "success",
+  "selected_tools": [
+    "Graphify"
+  ],
+  "tool_errors": {},
+  "cross_boundary_reference_search": {
+    "indexed_source_file_count": 38,
+    "incoming_search_truncated": false,
+    "file_index_truncated": false
+  }
+}

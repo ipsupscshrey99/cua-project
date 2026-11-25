@@ -1,0 +1,1174 @@
+{
+  "schema_version": "1.0",
+  "tool_status": {
+    "Graphify": {
+      "success": true,
+      "skipped": true,
+      "state": "skipped",
+      "reason": "Not required by the selective policy; CodeGraphContext covers the full multi-language scope."
+    },
+    "LSP": {
+      "success": true,
+      "skipped": true,
+      "state": "skipped",
+      "reason": "No additional required capability requested."
+    },
+    "CodeGraphContext": {
+      "success": true,
+      "state": "success",
+      "raw_node_count": 680,
+      "raw_edge_count": 828,
+      "exported_edge_count": 828,
+      "truncated": false,
+      "normalization_success": true
+    }
+  },
+  "source_counts": {
+    "CodeGraphContext": {
+      "raw_nodes": 680,
+      "raw_edges": 828,
+      "normalized_nodes": 683,
+      "normalized_edges": 828
+    },
+    "Graphify": {
+      "raw_nodes": null,
+      "raw_edges": null,
+      "normalized_nodes": 0,
+      "normalized_edges": 0
+    },
+    "LSP": {
+      "raw_nodes": null,
+      "raw_edges": null,
+      "normalized_nodes": 0,
+      "normalized_edges": 0
+    }
+  },
+  "normalized_counts": {
+    "nodes": 683,
+    "edges": 828
+  },
+  "shared_counts": {
+    "unique_nodes": 683,
+    "unique_edges": 810
+  },
+  "merged_duplicates": {
+    "nodes": 0,
+    "edges": 18
+  },
+  "unmatched_records": [],
+  "unmatched_record_count": 0,
+  "invalid_records": [],
+  "invalid_record_count": 0,
+  "conflicting_facts": [
+    {
+      "record_id": "edge:file:code-understanding-agent/src/entry_points.py-[IMPORTS]->module:unlocated:typing%40unlocated",
+      "property": "full_import_name",
+      "values": {
+        "CodeGraphContext": [
+          "typing.Iterator",
+          "typing.Dict",
+          "typing.List",
+          "typing.Tuple"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:code-understanding-agent/src/entry_points.py-[IMPORTS]->module:unlocated:typing%40unlocated",
+      "property": "imported_name",
+      "values": {
+        "CodeGraphContext": [
+          "Iterator",
+          "Dict",
+          "List",
+          "Tuple"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:code-understanding-agent/src/graphify_client.py-[IMPORTS]->module:unlocated:typing%40unlocated",
+      "property": "full_import_name",
+      "values": {
+        "CodeGraphContext": [
+          "typing.Any",
+          "typing.Dict",
+          "typing.Optional"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:code-understanding-agent/src/graphify_client.py-[IMPORTS]->module:unlocated:typing%40unlocated",
+      "property": "imported_name",
+      "values": {
+        "CodeGraphContext": [
+          "Any",
+          "Dict",
+          "Optional"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:code-understanding-agent/tests/test_shared_graph_mcp.py-[IMPORTS]->module:unlocated:mcp%40unlocated",
+      "property": "full_import_name",
+      "values": {
+        "CodeGraphContext": [
+          "mcp.StdioServerParameters",
+          "mcp.ClientSession"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:code-understanding-agent/tests/test_shared_graph_mcp.py-[IMPORTS]->module:unlocated:mcp%40unlocated",
+      "property": "imported_name",
+      "values": {
+        "CodeGraphContext": [
+          "StdioServerParameters",
+          "ClientSession"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:sample-python-repository/src/main.py-[IMPORTS]->module:unlocated:utils%40unlocated",
+      "property": "full_import_name",
+      "values": {
+        "CodeGraphContext": [
+          "utils.format_currency",
+          "utils.validate_email"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:sample-python-repository/src/main.py-[IMPORTS]->module:unlocated:utils%40unlocated",
+      "property": "imported_name",
+      "values": {
+        "CodeGraphContext": [
+          "format_currency",
+          "validate_email"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:sample-python-repository/src/repositories/user_repository.py-[IMPORTS]->module:unlocated:typing%40unlocated",
+      "property": "full_import_name",
+      "values": {
+        "CodeGraphContext": [
+          "typing.Dict",
+          "typing.List",
+          "typing.Optional"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:sample-python-repository/src/repositories/user_repository.py-[IMPORTS]->module:unlocated:typing%40unlocated",
+      "property": "imported_name",
+      "values": {
+        "CodeGraphContext": [
+          "Dict",
+          "List",
+          "Optional"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:sample-python-repository/src/services/user_service.py-[IMPORTS]->module:unlocated:typing%40unlocated",
+      "property": "full_import_name",
+      "values": {
+        "CodeGraphContext": [
+          "typing.List",
+          "typing.Optional"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:file:sample-python-repository/src/services/user_service.py-[IMPORTS]->module:unlocated:typing%40unlocated",
+      "property": "imported_name",
+      "values": {
+        "CodeGraphContext": [
+          "List",
+          "Optional"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:code-understanding-agent/src/entry_points.py:_called_local_functions%4032-[CALLS]->function:code-understanding-agent/src/entry_points.py:_called_local_functions%4032",
+      "property": "args",
+      "values": {
+        "CodeGraphContext": [
+          [
+            "argument",
+            "functions"
+          ],
+          [
+            "child",
+            "functions"
+          ],
+          [
+            "keyword.value",
+            "functions"
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:code-understanding-agent/src/entry_points.py:_called_local_functions%4032-[CALLS]->function:code-understanding-agent/src/entry_points.py:_called_local_functions%4032",
+      "property": "args_key",
+      "values": {
+        "CodeGraphContext": [
+          "[\"argument\", \"functions\"]",
+          "[\"child\", \"functions\"]",
+          "[\"keyword.value\", \"functions\"]"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:code-understanding-agent/src/entry_points.py:_called_local_functions%4032-[CALLS]->function:code-understanding-agent/src/entry_points.py:_called_local_functions%4032",
+      "property": "line_number",
+      "values": {
+        "CodeGraphContext": [
+          42,
+          44,
+          47
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:sample-python-repository/src/main.py:run_demo%4013-[CALLS]->function:sample-python-repository/src/services/user_service.py:create_user%4017",
+      "property": "args",
+      "values": {
+        "CodeGraphContext": [
+          [
+            "name=\"Bob\"",
+            "email=\"bob@example.com\"",
+            "initial_balance=250.0"
+          ],
+          [
+            "name=\"Alice\"",
+            "email=\"alice@example.com\"",
+            "initial_balance=100.0"
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:sample-python-repository/src/main.py:run_demo%4013-[CALLS]->function:sample-python-repository/src/services/user_service.py:create_user%4017",
+      "property": "args_key",
+      "values": {
+        "CodeGraphContext": [
+          "[\"name=\\\"Bob\\\"\", \"email=\\\"bob@example.com\\\"\", \"initial_balance=250.0\"]",
+          "[\"name=\\\"Alice\\\"\", \"email=\\\"alice@example.com\\\"\", \"initial_balance=100.0\"]"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:sample-python-repository/src/main.py:run_demo%4013-[CALLS]->function:sample-python-repository/src/services/user_service.py:create_user%4017",
+      "property": "line_number",
+      "values": {
+        "CodeGraphContext": [
+          33,
+          32
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:sample-python-repository/src/main.py:run_demo%4013-[CALLS]->function:sample-python-repository/src/utils.py:format_currency%401",
+      "property": "args",
+      "values": {
+        "CodeGraphContext": [
+          [
+            "u.balance"
+          ],
+          [
+            "deposit_amount"
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:sample-python-repository/src/main.py:run_demo%4013-[CALLS]->function:sample-python-repository/src/utils.py:format_currency%401",
+      "property": "args_key",
+      "values": {
+        "CodeGraphContext": [
+          "[\"u.balance\"]",
+          "[\"deposit_amount\"]"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:sample-python-repository/src/main.py:run_demo%4013-[CALLS]->function:sample-python-repository/src/utils.py:format_currency%401",
+      "property": "line_number",
+      "values": {
+        "CodeGraphContext": [
+          47,
+          40
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:sample-python-repository/tests/test_calculator.py:test_add%4017-[CALLS]->function:sample-python-repository/src/calculator.py:add%404",
+      "property": "args",
+      "values": {
+        "CodeGraphContext": [
+          [
+            "-1",
+            "1"
+          ],
+          [
+            "2",
+            "3"
+          ]
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:sample-python-repository/tests/test_calculator.py:test_add%4017-[CALLS]->function:sample-python-repository/src/calculator.py:add%404",
+      "property": "args_key",
+      "values": {
+        "CodeGraphContext": [
+          "[\"-1\", \"1\"]",
+          "[\"2\", \"3\"]"
+        ]
+      }
+    },
+    {
+      "record_id": "edge:function:sample-python-repository/tests/test_calculator.py:test_add%4017-[CALLS]->function:sample-python-repository/src/calculator.py:add%404",
+      "property": "line_number",
+      "values": {
+        "CodeGraphContext": [
+          19,
+          18
+        ]
+      }
+    }
+  ],
+  "conflicting_fact_count": 24,
+  "entry_point_findings": [
+    {
+      "node_id": "function:sample-python-repository/src/main.py:run_demo%4013",
+      "name": "run_demo",
+      "file_path": "sample-python-repository/src/main.py",
+      "property": "entry_point",
+      "value": true,
+      "source": "Integration",
+      "evidence": "sample-python-repository/src/main.py:51 calls run_demo() under __main__ guard",
+      "confidence": "inferred"
+    }
+  ],
+  "unresolved_entry_points": [
+    {
+      "file_path": "code-understanding-agent/main.py",
+      "name": "main",
+      "line_number": 190,
+      "guard_line": 383,
+      "evidence": "code-understanding-agent/main.py:383 calls main() under __main__ guard",
+      "confidence": "inferred"
+    },
+    {
+      "file_path": "code-understanding-agent/scripts/create_presentation.py",
+      "name": "make_deck",
+      "line_number": 134,
+      "guard_line": 405,
+      "evidence": "code-understanding-agent/scripts/create_presentation.py:405 calls make_deck() under __main__ guard",
+      "confidence": "inferred"
+    },
+    {
+      "file_path": "code-understanding-agent/src/cli.py",
+      "name": "main",
+      "line_number": 32,
+      "guard_line": 155,
+      "evidence": "code-understanding-agent/src/cli.py:155 calls main() under __main__ guard",
+      "confidence": "inferred"
+    },
+    {
+      "file_path": "code-understanding-agent/src/server.py",
+      "name": "main",
+      "line_number": 329,
+      "guard_line": 351,
+      "evidence": "code-understanding-agent/src/server.py:351 calls main() under __main__ guard",
+      "confidence": "inferred"
+    },
+    {
+      "file_path": "code-understanding-agent/src/shared_graph_mcp.py",
+      "name": "main",
+      "line_number": 116,
+      "guard_line": 131,
+      "evidence": "code-understanding-agent/src/shared_graph_mcp.py:131 calls main() under __main__ guard",
+      "confidence": "inferred"
+    }
+  ],
+  "unresolved_entry_point_count": 5,
+  "entry_point_unknown_count": 682,
+  "warnings": [],
+  "stage_durations_seconds": {
+    "codegraphcontext": 50.078037199999926,
+    "cgc_normalization": 1.5546707999999398,
+    "entry_point_detection": 3.7562416999999186,
+    "merge": 0.05207180000002154,
+    "persistence": 0.08632169999987127
+  },
+  "shared_graph_saved": true,
+  "deduplication_rules": [
+    "Node identity uses normalized file path and type, qualified name when available, and declaration line for functions/classes or owning-function line for parameters when available.",
+    "Relationships are deduplicated only when canonical source, normalized relationship type, and canonical target all match.",
+    "Properties are retained under their producing tool; differing values are listed as conflicts."
+  ],
+  "entry_point_detection": "Explicit analyzer facts are retained; Python functions called by module-level __main__ guards are added as inferred facts when a unique graph node matches.",
+  "skipped_records": [],
+  "skipped_record_count": 0,
+  "record_disposition": "No separate skip filter is applied; malformed records and unresolved endpoints are reported as invalid or unmatched.",
+  "lsp": {
+    "enabled": false,
+    "detected_languages": {},
+    "unsupported_languages": [],
+    "source_status": {}
+  },
+  "routing": {
+    "repository": "%USERPROFILE%\\Desktop\\code-understanding-project",
+    "policy": "selective",
+    "detected_languages": {
+      "primary_language": "java",
+      "detection_method": "extension_fallback",
+      "total_files": 551,
+      "ignored_files_count": 127,
+      "languages": {
+        "markdown": {
+          "name": "markdown",
+          "file_count": 41,
+          "detection_method": "extension_fallback",
+          "files": [
+            ".github/copilot-instructions.md",
+            "README.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.base/aes.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.base/asm.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.base/c-libutl.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.base/cldr.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.base/icu.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.base/public_suffix.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.base/siphash.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.base/unicode.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.base/wepoll.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.base/zlib.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.desktop/colorimaging.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.desktop/freetype.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.desktop/giflib.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.desktop/harfbuzz.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.desktop/jpeg.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.desktop/lcms.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.desktop/libpng.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.desktop/mesa3d.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.xml.crypto/santuario.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.xml/bcel.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.xml/dom.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.xml/jcup.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.xml/xalan.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.xml/xerces.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.crypto.cryptoki/pkcs11cryptotoken.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.crypto.cryptoki/pkcs11wrapper.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.dynalink/dynalink.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.localedata/cldr.md",
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.localedata/thaidict.md",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/changelog.md",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/README.md",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/readme.md",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/resources/grub/README.md",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/CHANGELOG.md",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/README.md",
+            "code-understanding-agent/LSP_ANALYSIS_REPORT.md",
+            "code-understanding-agent/README.md",
+            "code-understanding-agent/SHARED_GRAPH_SCHEMA.md",
+            "sample-python-repository/README.md"
+          ],
+          "confidence": 0.85,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 41
+          }
+        },
+        "python": {
+          "name": "python",
+          "file_count": 35,
+          "detection_method": "extension_fallback",
+          "files": [
+            "code-understanding-agent/main.py",
+            "code-understanding-agent/scripts/create_presentation.py",
+            "code-understanding-agent/src/__init__.py",
+            "code-understanding-agent/src/capability_registry.py",
+            "code-understanding-agent/src/cli.py",
+            "code-understanding-agent/src/codegraph_client.py",
+            "code-understanding-agent/src/entry_points.py",
+            "code-understanding-agent/src/graph_loader.py",
+            "code-understanding-agent/src/graphify_client.py",
+            "code-understanding-agent/src/language_detector.py",
+            "code-understanding-agent/src/lsp_analyzer.py",
+            "code-understanding-agent/src/query_engine.py",
+            "code-understanding-agent/src/routing_engine.py",
+            "code-understanding-agent/src/server.py",
+            "code-understanding-agent/src/shared_graph.py",
+            "code-understanding-agent/src/shared_graph_mcp.py",
+            "code-understanding-agent/src/visualizer.py",
+            "code-understanding-agent/tests/test_hybrid_graph.py",
+            "code-understanding-agent/tests/test_language_detector.py",
+            "code-understanding-agent/tests/test_lsp_analyzer.py",
+            "code-understanding-agent/tests/test_main.py",
+            "code-understanding-agent/tests/test_query_engine.py",
+            "code-understanding-agent/tests/test_real_toolchain.py",
+            "code-understanding-agent/tests/test_shared_graph_mcp.py",
+            "sample-python-repository/src/__init__.py",
+            "sample-python-repository/src/calculator.py",
+            "sample-python-repository/src/main.py",
+            "sample-python-repository/src/models/__init__.py",
+            "sample-python-repository/src/models/user.py",
+            "sample-python-repository/src/repositories/__init__.py",
+            "sample-python-repository/src/repositories/user_repository.py",
+            "sample-python-repository/src/services/__init__.py",
+            "sample-python-repository/src/services/user_service.py",
+            "sample-python-repository/src/utils.py",
+            "sample-python-repository/tests/test_calculator.py"
+          ],
+          "confidence": 0.85,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 35
+          }
+        },
+        "json": {
+          "name": "json",
+          "file_count": 61,
+          "detection_method": "extension_fallback",
+          "files": [
+            "code-understanding-agent/.tools/vscode-extensions/extensions.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/cobol-textmate/cobol-language-configuration.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/cobol-textmate/cobol-snippets.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/cobol-textmate/cobol.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/hlasm-textmate/hlasm-language-configuration.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/hlasm-textmate/hlasm.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/hlasm-textmate/hlasmlst.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/jcl-textmate/jcl-language-configuration.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/jcl-textmate/jcl-snippets.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/jcl-textmate/jcl.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/l10n/bundle.l10n.de.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/l10n/bundle.l10n.es.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/l10n/bundle.l10n.fr.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/l10n/bundle.l10n.ja.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/l10n/bundle.l10n.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/l10n/bundle.l10n.pt-br.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/l10n/bundle.l10n.zh-cn.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/l10n/bundle.l10n.zh-tw.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/package.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/package.nls.de.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/package.nls.es.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/package.nls.fr.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/package.nls.ja.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/package.nls.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/package.nls.pt-br.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/package.nls.zh-cn.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/package.nls.zh-tw.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/pl1-textmate/pl1-language-configuration.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/pl1-textmate/pl1-snippets.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/pl1-textmate/pl1.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/resources/zapp-schema-1.12.0.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/resources/zapp-snippets.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/resources/zcodeformat-schema-0.0.1.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/resources/zcodeformat-snippets.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/rexx-textmate/rexx-language-configuration.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/rexx-textmate/rexx.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/spool-textmate/spool-jesmsglg.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/spool-textmate/spool-language-configuration.json",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/spool-textmate/spool.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/feature-flags.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/l10n/bundle.l10n.de.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/l10n/bundle.l10n.es.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/l10n/bundle.l10n.fr.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/l10n/bundle.l10n.ja.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/l10n/bundle.l10n.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/l10n/bundle.l10n.pt-br.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/l10n/bundle.l10n.qps-ploc.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/l10n/bundle.l10n.zh-cn.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/l10n/bundle.l10n.zh-tw.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/log4jsconfig.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/package.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/package.nls.de.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/package.nls.es.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/package.nls.fr.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/package.nls.ja.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/package.nls.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/package.nls.pt-br.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/package.nls.qps-ploc.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/package.nls.zh-cn.json",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/package.nls.zh-tw.json",
+            "code-understanding-agent/mcp_config.json"
+          ],
+          "confidence": 0.85,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 61
+          }
+        },
+        "java": {
+          "name": "java",
+          "file_count": 141,
+          "detection_method": "extension_fallback",
+          "files": [
+            "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/jrt-fs.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/cobol_config_win/org.eclipse.osgi/40/0/.cp/lib/icu4j-78.2-minimal.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/cobol_config_win/org.eclipse.osgi/40/0/.cp/lib/icu4j-charset-78.2.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/jcl_config_win/org.eclipse.osgi/24/0/.cp/lib/icu4j-78.2-minimal.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/jcl_config_win/org.eclipse.osgi/24/0/.cp/lib/icu4j-charset-78.2.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/ch.qos.logback.classic_1.6.5.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/ch.qos.logback.core_1.6.5.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.google.gson_2.13.2.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.google.guava.failureaccess_1.0.3.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.google.guava_33.7.2.jre.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.googlecode.javaewah.JavaEWAH_1.2.3.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.dmh.core.controlFlow_1.0.4.202609111641.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.dmh.core.dataFlow_1.0.0.202609111641.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.dmh.core.programModel_1.0.7.202609111641.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.dmh.core_1.0.0.202609111641.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.etools.cobol.application.model.cobol.ast_1.4.35.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.etools.cobol.application.model_2.5.4.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.etools.pli.application.model_1.1.8.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.etools.pli.application.translate_1.0.124.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.ftt.common.language.cobol.contentassist_1.0.27.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.ftt.common.language.cobol.outline_1.0.14.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.ftt.common.language.jcl.outline_12.36.3.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.ftt.common.language.manager.contentassist_1.0.7.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.ftt.common.language.manager.rdz_1.1.13.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.ftt.common.language.pl1.outline_1.0.12.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.ftt.common.tracing.core_1.0.4.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.ftt.language.cobol.contentassist_1.0.51.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.ftt.language.jcl.contentassist_1.0.5.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.ftt.language.pli.contentassist_1.0.240.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.idz.system.teamz.classify_1.0.2.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.idz.system.utils2_1.0.18.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.cobol.analysis.core_1.1.38.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.cobol.editor.contentassist_1.0.10.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.cobol.editor.core.copy.nl1_1.0.0.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.cobol.editor.core.copy_2.0.219.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.cobol.editor.core.nl1_4.3.21.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.cobol.editor.core_4.6.95.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.cobol.editor.occurrences_1.2.6.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.cobol.formatter_1.0.40.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.cobol.quickfix_1.0.3.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.common.analysis.core_1.0.18.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.common.editor.core.api_1.0.3.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.common.editor.core_1.0.35.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.common.editor.execcics.nl1_2.4.0.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.common.editor.execcics_2.4.332.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.common.editor.execdli.nl1_1.4.0.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.common.editor.execdli_1.4.105.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.common.editor.execsql.nl1_2.7.0.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.common.editor.execsql_3.2.7.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.common.editor.parse.nl1_1.1.0.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.common.editor.parse_1.1.47.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.common.formatter_1.0.2.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.common.language.expandsource_1.0.19.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.common.quickfix_1.0.3.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.jcl.editor.core.nl1_1.1.301.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.jcl.editor.core_1.2.53.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.jcl.quickfix_1.0.1.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.pl1.analysis.core_1.0.4.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.pl1.editor.core.include_2.2.5.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.pl1.editor.core2.nl1_3.6.3.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.pl1.editor.core2_3.9.35.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.systemz.pl1.quickfix_1.0.1.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.wazi.lsp.cobol.core_6.9.0.202610141653.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.wazi.lsp.common.core_6.9.0.202610141653.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.wazi.lsp.common.link_6.9.0.202610141653.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.wazi.lsp.common.localization_6.9.0.202610141653.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.wazi.lsp.common.protocol_6.9.0.202610141653.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.wazi.lsp.common.telemetry_6.9.0.202610141653.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.wazi.lsp.hlasm.core_6.9.0.202610141653.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.wazi.lsp.jcl.core_6.9.0.202610141653.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.wazi.lsp.pli.core_6.9.0.202610141653.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.wazi.lsp.rexx.core_6.9.0.202610141653.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.wazi.lsp.rexx.grammar_6.9.0.202610141653.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.wazi.zcodeformat.schema_6.9.0.202610141653.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.zcodescan.lsp.cobol.core_6.9.0.202610141653.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.zcodescan.lsp.common.core_6.9.0.202610141653.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.zcodescan.lsp.pli.core_6.9.0.202610141653.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.ibm.ztest.cobol.analysis.core_1.0.19.202610091149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.sun.jna.platform_5.19.1.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/com.sun.jna_5.19.1.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/lpg.runtime.java_2.0.17.v201004271640.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.apache.aries.spifly.dynamic.bundle_1.3.7.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.apache.commons.commons-codec_1.22.1.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.apache.commons.lang3_3.20.0.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.apache.felix.scr_2.2.14.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.apache.velocity.engine-core_2.4.1.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.compare.core_3.8.800.v20250718-1505.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.core.commands_3.12.500.v20251103-0733.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.core.contenttype_3.9.800.v20251105-1620.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.core.expressions_3.9.500.v20250608-0434.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.core.filebuffers_3.8.500.v20251103-0746.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.core.filesystem_1.11.400.v20251107-0507.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.core.jobs_3.15.700.v20250725-1147.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.core.net_1.5.800.v20250613-1119.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.core.resources_3.23.200.v20251217-0810.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.core.runtime_3.34.200.v20251220-0953.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.emf.common_2.45.0.v20251210-1145.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.emf.ecore.xmi_2.40.0.v20251210-1145.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.emf.ecore_2.42.0.v20251210-1145.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.equinox.app_1.7.600.v20251211-1038.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.equinox.common_3.20.300.v20251111-0312.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.equinox.http.service.api_1.2.102.v20250520-0629.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.equinox.launcher.cocoa.macosx.x86_64_1.2.1400.v20250801-0854.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.equinox.launcher.gtk.linux.x86_64_1.2.1500.v20250801-0854.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.equinox.launcher.win32.win32.x86_64_1.3.0.v20260203-2149.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.equinox.launcher_1.7.100.v20251111-0406.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.equinox.preferences_3.12.100.v20251111-0704.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.equinox.registry_3.12.600.v20250906-0651.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.equinox.security_1.4.700.v20250622-1644.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.jetty.servlet-api_4.0.9.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.jgit_7.8.0.202609011348-r.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.lsp4j.jsonrpc_1.0.0.v20260209-1721.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.lsp4j_1.0.0.v20260209-1721.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.osgi.compatibility.state_1.3.0.v20251022-1724.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.osgi.services_3.12.300.v20250707-1221.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.osgi.util_3.7.400.v20250516-0916.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.osgi_3.24.100.v20251215-1416.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.eclipse.text_3.14.600.v20260112-1806.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.objectweb.asm.commons_9.9.1.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.objectweb.asm.tree.analysis_9.9.1.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.objectweb.asm.tree_9.9.1.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.objectweb.asm.util_9.9.1.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.objectweb.asm_9.9.1.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.osgi.service.cm_1.6.1.202109301733.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.osgi.service.component_1.5.1.202212101352.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.osgi.service.device_1.1.1.202109301733.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.osgi.service.event_1.4.1.202109301733.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.osgi.service.http.whiteboard_1.1.1.202109301733.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.osgi.service.metatype_1.4.1.202109301733.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.osgi.service.prefs_1.1.2.202109301733.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.osgi.service.provisioning_1.2.0.201505202024.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.osgi.service.upnp_1.2.1.202109301733.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.osgi.service.useradmin_1.1.1.202109301733.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.osgi.service.wireadmin_1.0.2.202109301733.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.osgi.util.function_1.2.0.202109301733.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.osgi.util.measurement_1.0.2.201802012109.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.osgi.util.position_1.0.1.201505202026.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.osgi.util.promise_1.3.0.202212101352.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.osgi.util.xml_1.0.2.202109301733.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/org.yaml.snakeyaml_2.5.0.jar",
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/plugins/slf4j.api_2.0.17.jar"
+          ],
+          "confidence": 0.85,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 141
+          }
+        },
+        "yaml": {
+          "name": "yaml",
+          "file_count": 1,
+          "detection_method": "extension_fallback",
+          "files": [
+            "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/wazi-deploy/mcp-queries/queries.yml"
+          ],
+          "confidence": 0.7,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 1
+          }
+        },
+        "javascript": {
+          "name": "javascript",
+          "file_count": 4,
+          "detection_method": "extension_fallback",
+          "files": [
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/out/src/main.extension.js",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/out/src/runtime.extension.js",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/out/src/vendors.extension.js",
+            "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/out/src/web.extension.js"
+          ],
+          "confidence": 0.85,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 4
+          }
+        },
+        "c": {
+          "name": "c",
+          "file_count": 1,
+          "detection_method": "extension_fallback",
+          "files": [
+            "code-understanding-agent/lib/lbug.h"
+          ],
+          "confidence": 0.7,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 1
+          }
+        },
+        "cpp": {
+          "name": "cpp",
+          "file_count": 1,
+          "detection_method": "extension_fallback",
+          "files": [
+            "code-understanding-agent/lib/lbug.hpp"
+          ],
+          "confidence": 0.7,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 1
+          }
+        },
+        "powershell": {
+          "name": "powershell",
+          "file_count": 2,
+          "detection_method": "extension_fallback",
+          "files": [
+            "code-understanding-agent/scripts/codegraph.ps1",
+            "code-understanding-agent/scripts/setup-legacy-lsp.ps1"
+          ],
+          "confidence": 0.85,
+          "supporting_evidence": {
+            "project_markers": [],
+            "file_count": 2
+          }
+        }
+      },
+      "unknown_files": [
+        ".gitignore",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/NOTICE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/conf/jaxp.properties",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/conf/logging.properties",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/conf/management/jmxremote.access",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/conf/management/jmxremote.password.template",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/conf/management/management.properties",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/conf/net.properties",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/conf/security/java.policy",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/conf/security/java.security",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/conf/security/policy/README.txt",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/conf/security/policy/limited/default_US_export.policy",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/conf/security/policy/limited/default_local.policy",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/conf/security/policy/limited/exempt_local.policy",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/conf/security/policy/unlimited/default_US_export.policy",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/conf/security/policy/unlimited/default_local.policy",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/conf/sound.properties",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.base/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.base/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.base/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.compiler/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.compiler/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.compiler/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.datatransfer/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.datatransfer/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.datatransfer/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.desktop/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.desktop/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.desktop/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.instrument/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.instrument/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.instrument/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.logging/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.logging/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.logging/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.management.rmi/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.management.rmi/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.management.rmi/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.management/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.management/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.management/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.naming/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.naming/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.naming/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.net.http/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.net.http/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.net.http/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.prefs/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.prefs/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.prefs/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.rmi/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.rmi/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.rmi/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.scripting/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.scripting/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.scripting/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.se/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.se/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.se/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.security.jgss/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.security.jgss/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.security.jgss/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.security.sasl/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.security.sasl/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.security.sasl/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.smartcardio/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.smartcardio/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.smartcardio/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.sql.rowset/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.sql.rowset/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.sql.rowset/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.sql/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.sql/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.sql/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.transaction.xa/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.transaction.xa/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.transaction.xa/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.xml.crypto/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.xml.crypto/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.xml.crypto/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.xml/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.xml/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/java.xml/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.accessibility/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.accessibility/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.accessibility/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.charsets/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.charsets/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.charsets/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.crypto.cryptoki/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.crypto.cryptoki/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.crypto.cryptoki/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.crypto.ec/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.crypto.ec/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.crypto.ec/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.crypto.mscapi/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.crypto.mscapi/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.crypto.mscapi/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.dynalink/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.dynalink/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.dynalink/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.httpserver/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.httpserver/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.httpserver/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.incubator.vector/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.incubator.vector/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.incubator.vector/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.internal.vm.ci/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.internal.vm.ci/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.internal.vm.ci/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.internal.vm.compiler.management/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.internal.vm.compiler.management/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.internal.vm.compiler.management/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.internal.vm.compiler/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.internal.vm.compiler/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.internal.vm.compiler/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.jdwp.agent/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.jdwp.agent/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.jdwp.agent/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.jfr/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.jfr/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.jfr/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.jsobject/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.jsobject/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.jsobject/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.localedata/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.localedata/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.localedata/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.management.agent/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.management.agent/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.management.agent/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.management.jfr/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.management.jfr/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.management.jfr/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.management/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.management/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.management/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.naming.dns/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.naming.dns/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.naming.dns/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.naming.rmi/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.naming.rmi/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.naming.rmi/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.net/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.net/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.net/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.nio.mapmode/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.nio.mapmode/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.nio.mapmode/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.sctp/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.sctp/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.sctp/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.security.auth/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.security.auth/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.security.auth/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.security.jgss/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.security.jgss/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.security.jgss/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.unsupported/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.unsupported/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.unsupported/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.xml.dom/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.xml.dom/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.xml.dom/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.zipfs/ADDITIONAL_LICENSE_INFO",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.zipfs/ASSEMBLY_EXCEPTION",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/legal/jdk.zipfs/LICENSE",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/classlist",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/fontconfig.bfc",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/fontconfig.properties.src",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/jawt.lib",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/jfr/default.jfc",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/jfr/profile.jfc",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/jvm.cfg",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/jvm.lib",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/modules",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/psfont.properties.ja",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/psfontj2d.properties",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/security/blocked.certs",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/security/cacerts",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/security/default.policy",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/security/public_suffix_list.dat",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/tzdb.dat",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/lib/tzmappings",
+        "code-understanding-agent/.tools/java/jdk-21.0.13+9-jre/release",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/.vsixmanifest",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/LICENSE.txt",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/NOTICES.txt",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/cobol_config_linux/config.ini",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/cobol_config_mac/config.ini",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/cobol_config_win/config.ini",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/cobol_config_win/org.eclipse.core.runtime/.manager/.fileTableLock",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/cobol_config_win/org.eclipse.core.runtime/.manager/.tmp3.instance",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/cobol_config_win/org.eclipse.equinox.app/.manager/.fileTableLock",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/cobol_config_win/org.eclipse.equinox.app/.manager/.tmp4.instance",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/cobol_config_win/org.eclipse.equinox.app/.manager/.tmp5.instance",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/cobol_config_win/org.eclipse.equinox.app/.manager/.tmp6.instance",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/cobol_config_win/org.eclipse.osgi/.manager/.fileTable.1",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/cobol_config_win/org.eclipse.osgi/.manager/.fileTable.2",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/cobol_config_win/org.eclipse.osgi/.manager/.fileTableLock",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/cobol_config_win/org.eclipse.osgi/framework.info.1",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/hlasm_config_linux/config.ini",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/hlasm_config_mac/config.ini",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/hlasm_config_win/config.ini",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/jcl_config_linux/config.ini",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/jcl_config_mac/config.ini",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/jcl_config_win/config.ini",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/jcl_config_win/org.eclipse.core.runtime/.manager/.fileTableLock",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/jcl_config_win/org.eclipse.core.runtime/.manager/.tmp3.instance",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/jcl_config_win/org.eclipse.equinox.app/.manager/.fileTableLock",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/jcl_config_win/org.eclipse.equinox.app/.manager/.tmp4.instance",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/jcl_config_win/org.eclipse.equinox.app/.manager/.tmp5.instance",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/jcl_config_win/org.eclipse.equinox.app/.manager/.tmp6.instance",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/jcl_config_win/org.eclipse.osgi/.manager/.fileTable.1",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/jcl_config_win/org.eclipse.osgi/.manager/.fileTable.2",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/jcl_config_win/org.eclipse.osgi/.manager/.fileTableLock",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/jcl_config_win/org.eclipse.osgi/framework.info.1",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/pl1_config_linux/config.ini",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/pl1_config_mac/config.ini",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/pl1_config_win/config.ini",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/rexx_config_linux/config.ini",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/rexx_config_mac/config.ini",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/language-server/rexx_config_win/config.ini",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/prebuilds/keyring.darwin-arm64.node",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/prebuilds/keyring.darwin-x64.node",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/prebuilds/keyring.linux-x64-gnu.node",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/prebuilds/keyring.win32-x64-msvc.node",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/resources/grub/grub_client",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/resources/grub/grub_server",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/resources/ibm.com_IBM_Z_Open_Editor.swidtag",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/wazi-deploy/mcp-queries/ListArtifacts.yml.j2",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/wazi-deploy/mcp-queries/ListArtifactsHistoryRenderer.yml.j2",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/wazi-deploy/mcp-queries/ListArtifactsRenderer.yml.j2",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/wazi-deploy/mcp-queries/ListCommands.yml.j2",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/wazi-deploy/mcp-queries/ListCommandsRenderer.yml.j2",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/wazi-deploy/mcp-queries/ListDeployments.yml.j2",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/wazi-deploy/mcp-queries/ListDeploymentsRenderer.yml.j2",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/wazi-deploy/mcp-queries/ListEnvironments.yml.j2",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/wazi-deploy/mcp-queries/ListEnvironmentsHistoryRenderer.yml.j2",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/wazi-deploy/mcp-queries/ListEnvironmentsRenderer.yml.j2",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/wazi-deploy/mcp-queries/ListFailures.yml.j2",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/wazi-deploy/mcp-queries/ListFailuresRenderer.yml.j2",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/wazi-deploy/mcp-queries/ListFieldValues.yml.j2",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/wazi-deploy/mcp-queries/ListPackages.yml.j2",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/wazi-deploy/mcp-queries/ListPackagesHistoryRenderer.yml.j2",
+        "code-understanding-agent/.tools/vscode-extensions/ibm.zopeneditor-6.9.0/wazi-deploy/mcp-queries/ListPackagesRenderer.yml.j2",
+        "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/.vsixmanifest",
+        "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/LICENSE.txt",
+        "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/prebuilds/keyring.darwin-arm64.node",
+        "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/prebuilds/keyring.darwin-x64.node",
+        "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/prebuilds/keyring.linux-arm-gnueabihf.node",
+        "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/prebuilds/keyring.linux-arm64-gnu.node",
+        "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/prebuilds/keyring.linux-arm64-musl.node",
+        "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/prebuilds/keyring.linux-ia32-gnu.node",
+        "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/prebuilds/keyring.linux-x64-gnu.node",
+        "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/prebuilds/keyring.linux-x64-musl.node",
+        "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/prebuilds/keyring.win32-arm64-msvc.node",
+        "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/prebuilds/keyring.win32-ia32-msvc.node",
+        "code-understanding-agent/.tools/vscode-extensions/zowe.vscode-extension-for-zowe-3.6.1/prebuilds/keyring.win32-x64-msvc.node",
+        "code-understanding-agent/lib/lbug_shared.lib",
+        "code-understanding-agent/requirements.txt",
+        "sample-python-repository/.cgcignore",
+        "sample-python-repository/.graphifyignore",
+        "sample-python-repository/requirements.txt"
+      ]
+    },
+    "required_capabilities": [
+      "graph_generation",
+      "call_relationships",
+      "symbol_extraction",
+      "diagnostics"
+    ],
+    "available_analyzers": {
+      "Graphify": {
+        "name": "Graphify",
+        "is_available": true,
+        "reason": "Graphify CLI is available at %USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe",
+        "details": {
+          "executable": "%USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\graphify.exe"
+        }
+      },
+      "CodeGraphContext": {
+        "name": "CodeGraphContext",
+        "is_available": true,
+        "reason": "CodeGraphContext package and MCP client dependencies are installed and available.",
+        "details": {}
+      },
+      "LSP": {
+        "name": "LSP",
+        "is_available": true,
+        "reason": "LSP available for: python",
+        "details": {
+          "available_servers": {
+            "python": "%USERPROFILE%\\Desktop\\code-understanding-project\\.venv\\Scripts\\pyright-langserver.EXE"
+          },
+          "missing_servers": {
+            "markdown": "No language server registered",
+            "json": "No language server registered",
+            "java": "Executable 'jdtls' not found",
+            "yaml": "No language server registered",
+            "javascript": "Executable 'typescript-language-server' not found",
+            "c": "Executable 'clangd' not found",
+            "cpp": "Executable 'clangd' not found",
+            "powershell": "No language server registered"
+          }
+        }
+      }
+    },
+    "selected_analyzers": [
+      "CodeGraphContext"
+    ],
+    "reasons": {
+      "CodeGraphContext": "Covers both Java and other repository languages in a single verified run, avoiding duplicate whole-repository analysis."
+    },
+    "scopes": {
+      "CodeGraphContext": {
+        "languages": [
+          "markdown",
+          "python",
+          "json",
+          "java",
+          "yaml",
+          "javascript",
+          "c",
+          "cpp",
+          "powershell"
+        ],
+        "scope": "whole_repository"
+      }
+    },
+    "skipped_analyzers": {
+      "Graphify": "Not required by the selective policy; CodeGraphContext covers the full multi-language scope.",
+      "LSP": "No additional required capability requested."
+    },
+    "unavailable_analyzers": {},
+    "unsupported_capabilities": [],
+    "expected_outputs": [
+      "codegraphcontext_graph.json"
+    ],
+    "limitations": []
+  },
+  "routing_policy": "selective",
+  "limitations": [],
+  "unsupported_capabilities": [],
+  "shared_graph_path": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\legacy-lsp-check\\shared_graph.json"
+}

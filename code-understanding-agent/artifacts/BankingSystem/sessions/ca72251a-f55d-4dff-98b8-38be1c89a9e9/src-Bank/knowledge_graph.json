@@ -1,0 +1,1410 @@
+{
+  "nodes": [
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/Bank.java",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+    "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+    "Exceptions.MaxBalance",
+    "Exceptions.MaxWithdraw",
+    "Serializable",
+    "java.io.Serializable"
+  ],
+  "node_details": [
+    {
+      "id": "node-f0cf73240beb",
+      "name": "Bank",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank",
+      "kind": "Repository",
+      "line_number": null,
+      "properties": {
+        "name": "Bank",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank",
+        "is_dependency": false,
+        "indexed_at": "2026-11-25T08:41:09.797216+00:00",
+        "commit_hash": "959f5afb385ea739da9caa500d2b2f27d14bd3d4"
+      }
+    },
+    {
+      "id": "node-57d61380ac41",
+      "name": "Bank.java",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/Bank.java",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "Bank.java",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/Bank.java",
+        "relative_path": "Bank.java",
+        "is_dependency": false,
+        "language": "java"
+      }
+    },
+    {
+      "id": "node-a32aff3384d5",
+      "name": "BankAccount.java",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "BankAccount.java",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+        "relative_path": "BankAccount.java",
+        "is_dependency": false,
+        "language": "java"
+      }
+    },
+    {
+      "id": "node-c3fe4fc6a3c6",
+      "name": "CurrentAccount.java",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "CurrentAccount.java",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+        "relative_path": "CurrentAccount.java",
+        "is_dependency": false,
+        "language": "java"
+      }
+    },
+    {
+      "id": "node-97e8cf08259d",
+      "name": "SavingsAccount.java",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "SavingsAccount.java",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+        "relative_path": "SavingsAccount.java",
+        "is_dependency": false,
+        "language": "java"
+      }
+    },
+    {
+      "id": "node-9bdc1845e33f",
+      "name": "StudentAccount.java",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+      "kind": "File",
+      "line_number": null,
+      "properties": {
+        "name": "StudentAccount.java",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+        "relative_path": "StudentAccount.java",
+        "is_dependency": false,
+        "language": "java"
+      }
+    },
+    {
+      "id": "node-b0d189a59934",
+      "name": "BankAccount",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+      "kind": "Class",
+      "line_number": 7,
+      "properties": {
+        "uid": "BankAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java70",
+        "name": "BankAccount",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+        "line_number": 7,
+        "occurrence_index": 0,
+        "end_line": 62,
+        "lang": "java",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-e649dbdf56bc",
+      "name": "BankAccount",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+      "kind": "Function",
+      "line_number": 20,
+      "properties": {
+        "uid": "BankAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java200",
+        "name": "BankAccount",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+        "line_number": 20,
+        "occurrence_index": 0,
+        "end_line": 28,
+        "lang": "java",
+        "cyclomatic_complexity": 1,
+        "context": "BankAccount",
+        "class_context": "BankAccount",
+        "is_dependency": false,
+        "args": [
+          "name",
+          "balance",
+          "min_balance"
+        ],
+        "arg_types": [
+          "String",
+          "Double",
+          "Double"
+        ]
+      }
+    },
+    {
+      "id": "node-6311c4b6c9a7",
+      "name": "deposit",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+      "kind": "Function",
+      "line_number": 31,
+      "properties": {
+        "uid": "depositC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java310",
+        "name": "deposit",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+        "line_number": 31,
+        "occurrence_index": 0,
+        "end_line": 37,
+        "lang": "java",
+        "cyclomatic_complexity": 1,
+        "context": "BankAccount",
+        "class_context": "BankAccount",
+        "is_dependency": false,
+        "args": [
+          "amount"
+        ],
+        "arg_types": [
+          "Double"
+        ]
+      }
+    },
+    {
+      "id": "node-819b3dd0cfc5",
+      "name": "getbalance",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+      "kind": "Function",
+      "line_number": 53,
+      "properties": {
+        "uid": "getbalanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java530",
+        "name": "getbalance",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+        "line_number": 53,
+        "occurrence_index": 0,
+        "end_line": 56,
+        "lang": "java",
+        "cyclomatic_complexity": 1,
+        "context": "BankAccount",
+        "class_context": "BankAccount",
+        "is_dependency": false,
+        "args": [],
+        "arg_types": []
+      }
+    },
+    {
+      "id": "node-3a84e89c1c73",
+      "name": "toString",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+      "kind": "Function",
+      "line_number": 58,
+      "properties": {
+        "uid": "toStringC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java580",
+        "name": "toString",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+        "line_number": 58,
+        "occurrence_index": 0,
+        "end_line": 61,
+        "lang": "java",
+        "cyclomatic_complexity": 1,
+        "context": "BankAccount",
+        "class_context": "BankAccount",
+        "is_dependency": false,
+        "args": [],
+        "arg_types": []
+      }
+    },
+    {
+      "id": "node-d62ad70b71e3",
+      "name": "withdraw",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+      "kind": "Function",
+      "line_number": 39,
+      "properties": {
+        "uid": "withdrawC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java390",
+        "name": "withdraw",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+        "line_number": 39,
+        "occurrence_index": 0,
+        "end_line": 51,
+        "lang": "java",
+        "cyclomatic_complexity": 1,
+        "context": "BankAccount",
+        "class_context": "BankAccount",
+        "is_dependency": false,
+        "args": [
+          "amount"
+        ],
+        "arg_types": [
+          "Double"
+        ]
+      }
+    },
+    {
+      "id": "node-2b1ba3a83d56",
+      "name": "balance",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java20",
+        "name": "balance",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+        "function_line_number": 20
+      }
+    },
+    {
+      "id": "node-d6f0cd834cf6",
+      "name": "min_balance",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "min_balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java20",
+        "name": "min_balance",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+        "function_line_number": 20
+      }
+    },
+    {
+      "id": "node-4f216d28f50e",
+      "name": "name",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "nameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java20",
+        "name": "name",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+        "function_line_number": 20
+      }
+    },
+    {
+      "id": "node-9b0d8adc0114",
+      "name": "Serializable",
+      "path": "",
+      "kind": "ExternalClass",
+      "line_number": null,
+      "properties": {
+        "name": "Serializable"
+      }
+    },
+    {
+      "id": "node-a3188585fb2f",
+      "name": "acc_num",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+      "kind": "Variable",
+      "line_number": 16,
+      "properties": {
+        "uid": "acc_numC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java160",
+        "name": "acc_num",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+        "line_number": 16,
+        "occurrence_index": 0,
+        "lang": "java",
+        "context": "BankAccount",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-23007612b055",
+      "name": "balance",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+      "kind": "Variable",
+      "line_number": 14,
+      "properties": {
+        "uid": "balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java140",
+        "name": "balance",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+        "line_number": 14,
+        "occurrence_index": 0,
+        "lang": "java",
+        "context": "BankAccount",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-72aa69e6b393",
+      "name": "min_balance",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+      "kind": "Variable",
+      "line_number": 15,
+      "properties": {
+        "uid": "min_balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java150",
+        "name": "min_balance",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+        "line_number": 15,
+        "occurrence_index": 0,
+        "lang": "java",
+        "context": "BankAccount",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-b620d69b6a1c",
+      "name": "name",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+      "kind": "Variable",
+      "line_number": 13,
+      "properties": {
+        "uid": "nameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java130",
+        "name": "name",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+        "line_number": 13,
+        "occurrence_index": 0,
+        "lang": "java",
+        "context": "BankAccount",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-0ab266bcaa17",
+      "name": "serialVersionUID",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+      "kind": "Variable",
+      "line_number": 12,
+      "properties": {
+        "uid": "serialVersionUIDC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java120",
+        "name": "serialVersionUID",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+        "line_number": 12,
+        "occurrence_index": 0,
+        "lang": "java",
+        "context": "BankAccount",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-fecce0ec0c95",
+      "name": "Exceptions.MaxBalance",
+      "path": "",
+      "kind": "Module",
+      "line_number": null,
+      "properties": {
+        "name": "Exceptions.MaxBalance",
+        "lang": "java",
+        "full_import_name": "Exceptions.MaxBalance"
+      }
+    },
+    {
+      "id": "node-6669f0588bbc",
+      "name": "Exceptions.MaxWithdraw",
+      "path": "",
+      "kind": "Module",
+      "line_number": null,
+      "properties": {
+        "name": "Exceptions.MaxWithdraw",
+        "lang": "java",
+        "full_import_name": "Exceptions.MaxWithdraw"
+      }
+    },
+    {
+      "id": "node-27829181c3b3",
+      "name": "java.io.Serializable",
+      "path": "",
+      "kind": "Module",
+      "line_number": null,
+      "properties": {
+        "name": "java.io.Serializable",
+        "lang": "java",
+        "full_import_name": "java.io.Serializable"
+      }
+    },
+    {
+      "id": "node-25bc58bbb7b6",
+      "name": "amount",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "amountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java31",
+        "name": "amount",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/BankAccount.java",
+        "function_line_number": 31
+      }
+    },
+    {
+      "id": "node-6488f5bc2678",
+      "name": "CurrentAccount",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+      "kind": "Class",
+      "line_number": 3,
+      "properties": {
+        "uid": "CurrentAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java30",
+        "name": "CurrentAccount",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+        "line_number": 3,
+        "occurrence_index": 0,
+        "end_line": 19,
+        "lang": "java",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-1fb63a0f7b20",
+      "name": "CurrentAccount",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+      "kind": "Function",
+      "line_number": 12,
+      "properties": {
+        "uid": "CurrentAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java120",
+        "name": "CurrentAccount",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+        "line_number": 12,
+        "occurrence_index": 0,
+        "end_line": 16,
+        "lang": "java",
+        "cyclomatic_complexity": 1,
+        "context": "CurrentAccount",
+        "class_context": "CurrentAccount",
+        "is_dependency": false,
+        "args": [
+          "name",
+          "balance",
+          "tradeLicenseNumber"
+        ],
+        "arg_types": [
+          "String",
+          "Double",
+          "String"
+        ]
+      }
+    },
+    {
+      "id": "node-14d2267e1688",
+      "name": "balance",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java12",
+        "name": "balance",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+        "function_line_number": 12
+      }
+    },
+    {
+      "id": "node-504e81d52967",
+      "name": "name",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "nameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java12",
+        "name": "name",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+        "function_line_number": 12
+      }
+    },
+    {
+      "id": "node-030c4ec9a41f",
+      "name": "tradeLicenseNumber",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "tradeLicenseNumberC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java12",
+        "name": "tradeLicenseNumber",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+        "function_line_number": 12
+      }
+    },
+    {
+      "id": "node-f647ce2ba755",
+      "name": "serialVersionUID",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+      "kind": "Variable",
+      "line_number": 8,
+      "properties": {
+        "uid": "serialVersionUIDC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java80",
+        "name": "serialVersionUID",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+        "line_number": 8,
+        "occurrence_index": 0,
+        "lang": "java",
+        "context": "CurrentAccount",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-915ae2bc0878",
+      "name": "tradeLicenseNumber",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+      "kind": "Variable",
+      "line_number": 9,
+      "properties": {
+        "uid": "tradeLicenseNumberC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java90",
+        "name": "tradeLicenseNumber",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/CurrentAccount.java",
+        "line_number": 9,
+        "occurrence_index": 0,
+        "lang": "java",
+        "context": "CurrentAccount",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-963598eb009b",
+      "name": "SavingsAccount",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+      "kind": "Class",
+      "line_number": 5,
+      "properties": {
+        "uid": "SavingsAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java50",
+        "name": "SavingsAccount",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+        "line_number": 5,
+        "occurrence_index": 0,
+        "end_line": 42,
+        "lang": "java",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-5f461dcb798c",
+      "name": "SavingsAccount",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+      "kind": "Function",
+      "line_number": 15,
+      "properties": {
+        "uid": "SavingsAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java150",
+        "name": "SavingsAccount",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+        "line_number": 15,
+        "occurrence_index": 0,
+        "end_line": 19,
+        "lang": "java",
+        "cyclomatic_complexity": 1,
+        "context": "SavingsAccount",
+        "class_context": "SavingsAccount",
+        "is_dependency": false,
+        "args": [
+          "name",
+          "balance",
+          "maxWithLimit"
+        ],
+        "arg_types": [
+          "String",
+          "Double",
+          "Double"
+        ]
+      }
+    },
+    {
+      "id": "node-3425b401779a",
+      "name": "getNetBalance",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+      "kind": "Function",
+      "line_number": 21,
+      "properties": {
+        "uid": "getNetBalanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java210",
+        "name": "getNetBalance",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+        "line_number": 21,
+        "occurrence_index": 0,
+        "end_line": 25,
+        "lang": "java",
+        "cyclomatic_complexity": 1,
+        "context": "SavingsAccount",
+        "class_context": "SavingsAccount",
+        "is_dependency": false,
+        "args": [],
+        "arg_types": []
+      }
+    },
+    {
+      "id": "node-a48b8acbe526",
+      "name": "withdraw",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+      "kind": "Function",
+      "line_number": 27,
+      "properties": {
+        "uid": "withdrawC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java270",
+        "name": "withdraw",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+        "line_number": 27,
+        "occurrence_index": 0,
+        "end_line": 39,
+        "lang": "java",
+        "cyclomatic_complexity": 1,
+        "context": "SavingsAccount",
+        "class_context": "SavingsAccount",
+        "is_dependency": false,
+        "args": [
+          "amount"
+        ],
+        "arg_types": [
+          "Double"
+        ]
+      }
+    },
+    {
+      "id": "node-63fc8a7e38a6",
+      "name": "balance",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java15",
+        "name": "balance",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+        "function_line_number": 15
+      }
+    },
+    {
+      "id": "node-3d725b0655f1",
+      "name": "maxWithLimit",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "maxWithLimitC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java15",
+        "name": "maxWithLimit",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+        "function_line_number": 15
+      }
+    },
+    {
+      "id": "node-f9dd53c0fb91",
+      "name": "name",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "nameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java15",
+        "name": "name",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+        "function_line_number": 15
+      }
+    },
+    {
+      "id": "node-85b3828448ce",
+      "name": "NetBalance",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+      "kind": "Variable",
+      "line_number": 23,
+      "properties": {
+        "uid": "NetBalanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java230",
+        "name": "NetBalance",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+        "line_number": 23,
+        "occurrence_index": 0,
+        "lang": "java",
+        "context": "getNetBalance",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-a56c971acd4a",
+      "name": "maxWithLimit",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+      "kind": "Variable",
+      "line_number": 12,
+      "properties": {
+        "uid": "maxWithLimitC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java120",
+        "name": "maxWithLimit",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+        "line_number": 12,
+        "occurrence_index": 0,
+        "lang": "java",
+        "context": "SavingsAccount",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-20cafbe34693",
+      "name": "rate",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+      "kind": "Variable",
+      "line_number": 11,
+      "properties": {
+        "uid": "rateC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java110",
+        "name": "rate",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+        "line_number": 11,
+        "occurrence_index": 0,
+        "lang": "java",
+        "context": "SavingsAccount",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-40d724ee0e76",
+      "name": "serialVersionUID",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+      "kind": "Variable",
+      "line_number": 10,
+      "properties": {
+        "uid": "serialVersionUIDC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java100",
+        "name": "serialVersionUID",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+        "line_number": 10,
+        "occurrence_index": 0,
+        "lang": "java",
+        "context": "SavingsAccount",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-3e24ca5bc848",
+      "name": "amount",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "amountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java27",
+        "name": "amount",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/SavingsAccount.java",
+        "function_line_number": 27
+      }
+    },
+    {
+      "id": "node-305b1a6b8f96",
+      "name": "StudentAccount",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+      "kind": "Class",
+      "line_number": 3,
+      "properties": {
+        "uid": "StudentAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java30",
+        "name": "StudentAccount",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+        "line_number": 3,
+        "occurrence_index": 0,
+        "end_line": 19,
+        "lang": "java",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-c3c2801f2f06",
+      "name": "StudentAccount",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+      "kind": "Function",
+      "line_number": 10,
+      "properties": {
+        "uid": "StudentAccountC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java100",
+        "name": "StudentAccount",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+        "line_number": 10,
+        "occurrence_index": 0,
+        "end_line": 15,
+        "lang": "java",
+        "cyclomatic_complexity": 1,
+        "context": "StudentAccount",
+        "class_context": "StudentAccount",
+        "is_dependency": false,
+        "args": [
+          "name",
+          "balance",
+          "institutionName"
+        ],
+        "arg_types": [
+          "String",
+          "Double",
+          "String"
+        ]
+      }
+    },
+    {
+      "id": "node-0e12c653b939",
+      "name": "balance",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "balanceC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java10",
+        "name": "balance",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+        "function_line_number": 10
+      }
+    },
+    {
+      "id": "node-18e20eb783b7",
+      "name": "institutionName",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "institutionNameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java10",
+        "name": "institutionName",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+        "function_line_number": 10
+      }
+    },
+    {
+      "id": "node-1c0d599726ef",
+      "name": "name",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+      "kind": "Parameter",
+      "line_number": null,
+      "properties": {
+        "uid": "nameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java10",
+        "name": "name",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+        "function_line_number": 10
+      }
+    },
+    {
+      "id": "node-f85c80f5bca2",
+      "name": "institutionName",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+      "kind": "Variable",
+      "line_number": 8,
+      "properties": {
+        "uid": "institutionNameC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java80",
+        "name": "institutionName",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+        "line_number": 8,
+        "occurrence_index": 0,
+        "lang": "java",
+        "context": "StudentAccount",
+        "is_dependency": false
+      }
+    },
+    {
+      "id": "node-4add2d63c1cc",
+      "name": "serialVersionUID",
+      "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+      "kind": "Variable",
+      "line_number": 7,
+      "properties": {
+        "uid": "serialVersionUIDC:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java70",
+        "name": "serialVersionUID",
+        "path": "C:/Users/ShreyasRaut/Desktop/code-understanding-project/code-understanding-agent/repositories/ssoad/BankingSystem/src/Bank/StudentAccount.java",
+        "line_number": 7,
+        "occurrence_index": 0,
+        "lang": "java",
+        "context": "StudentAccount",
+        "is_dependency": false
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-0",
+      "from": "node-f0cf73240beb",
+      "to": "node-57d61380ac41",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-1",
+      "from": "node-f0cf73240beb",
+      "to": "node-a32aff3384d5",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-2",
+      "from": "node-f0cf73240beb",
+      "to": "node-c3fe4fc6a3c6",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-3",
+      "from": "node-f0cf73240beb",
+      "to": "node-97e8cf08259d",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-4",
+      "from": "node-f0cf73240beb",
+      "to": "node-9bdc1845e33f",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-5",
+      "from": "node-b0d189a59934",
+      "to": "node-e649dbdf56bc",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-6",
+      "from": "node-b0d189a59934",
+      "to": "node-6311c4b6c9a7",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-7",
+      "from": "node-b0d189a59934",
+      "to": "node-819b3dd0cfc5",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-8",
+      "from": "node-b0d189a59934",
+      "to": "node-3a84e89c1c73",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-9",
+      "from": "node-b0d189a59934",
+      "to": "node-d62ad70b71e3",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-10",
+      "from": "node-e649dbdf56bc",
+      "to": "node-2b1ba3a83d56",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-11",
+      "from": "node-e649dbdf56bc",
+      "to": "node-d6f0cd834cf6",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-12",
+      "from": "node-e649dbdf56bc",
+      "to": "node-4f216d28f50e",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-13",
+      "from": "node-b0d189a59934",
+      "to": "node-9b0d8adc0114",
+      "relation": "INHERITS",
+      "properties": {
+        "confidence_label": "INFERRED"
+      }
+    },
+    {
+      "id": "edge-14",
+      "from": "node-a32aff3384d5",
+      "to": "node-e649dbdf56bc",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-15",
+      "from": "node-a32aff3384d5",
+      "to": "node-b0d189a59934",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-16",
+      "from": "node-a32aff3384d5",
+      "to": "node-a3188585fb2f",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-17",
+      "from": "node-a32aff3384d5",
+      "to": "node-23007612b055",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-18",
+      "from": "node-a32aff3384d5",
+      "to": "node-6311c4b6c9a7",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-19",
+      "from": "node-a32aff3384d5",
+      "to": "node-819b3dd0cfc5",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-20",
+      "from": "node-a32aff3384d5",
+      "to": "node-72aa69e6b393",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-21",
+      "from": "node-a32aff3384d5",
+      "to": "node-b620d69b6a1c",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-22",
+      "from": "node-a32aff3384d5",
+      "to": "node-0ab266bcaa17",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-23",
+      "from": "node-a32aff3384d5",
+      "to": "node-3a84e89c1c73",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-24",
+      "from": "node-a32aff3384d5",
+      "to": "node-d62ad70b71e3",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-25",
+      "from": "node-a32aff3384d5",
+      "to": "node-fecce0ec0c95",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 4,
+        "alias": "",
+        "full_import_name": "Exceptions.MaxBalance",
+        "imported_name": "Exceptions.MaxBalance",
+        "lang": "java"
+      }
+    },
+    {
+      "id": "edge-26",
+      "from": "node-a32aff3384d5",
+      "to": "node-6669f0588bbc",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 5,
+        "alias": "",
+        "full_import_name": "Exceptions.MaxWithdraw",
+        "imported_name": "Exceptions.MaxWithdraw",
+        "lang": "java"
+      }
+    },
+    {
+      "id": "edge-27",
+      "from": "node-a32aff3384d5",
+      "to": "node-27829181c3b3",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 2,
+        "alias": "",
+        "full_import_name": "java.io.Serializable",
+        "imported_name": "java.io.Serializable",
+        "lang": "java"
+      }
+    },
+    {
+      "id": "edge-28",
+      "from": "node-6311c4b6c9a7",
+      "to": "node-25bc58bbb7b6",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-29",
+      "from": "node-d62ad70b71e3",
+      "to": "node-25bc58bbb7b6",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-30",
+      "from": "node-6488f5bc2678",
+      "to": "node-1fb63a0f7b20",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-31",
+      "from": "node-1fb63a0f7b20",
+      "to": "node-14d2267e1688",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-32",
+      "from": "node-1fb63a0f7b20",
+      "to": "node-504e81d52967",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-33",
+      "from": "node-1fb63a0f7b20",
+      "to": "node-030c4ec9a41f",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-34",
+      "from": "node-c3fe4fc6a3c6",
+      "to": "node-1fb63a0f7b20",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-35",
+      "from": "node-c3fe4fc6a3c6",
+      "to": "node-6488f5bc2678",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-36",
+      "from": "node-c3fe4fc6a3c6",
+      "to": "node-f647ce2ba755",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-37",
+      "from": "node-c3fe4fc6a3c6",
+      "to": "node-915ae2bc0878",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-38",
+      "from": "node-963598eb009b",
+      "to": "node-5f461dcb798c",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-39",
+      "from": "node-963598eb009b",
+      "to": "node-3425b401779a",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-40",
+      "from": "node-963598eb009b",
+      "to": "node-a48b8acbe526",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-41",
+      "from": "node-5f461dcb798c",
+      "to": "node-63fc8a7e38a6",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-42",
+      "from": "node-5f461dcb798c",
+      "to": "node-3d725b0655f1",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-43",
+      "from": "node-5f461dcb798c",
+      "to": "node-f9dd53c0fb91",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-44",
+      "from": "node-97e8cf08259d",
+      "to": "node-85b3828448ce",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-45",
+      "from": "node-97e8cf08259d",
+      "to": "node-5f461dcb798c",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-46",
+      "from": "node-97e8cf08259d",
+      "to": "node-963598eb009b",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-47",
+      "from": "node-97e8cf08259d",
+      "to": "node-3425b401779a",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-48",
+      "from": "node-97e8cf08259d",
+      "to": "node-a56c971acd4a",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-49",
+      "from": "node-97e8cf08259d",
+      "to": "node-20cafbe34693",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-50",
+      "from": "node-97e8cf08259d",
+      "to": "node-40d724ee0e76",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-51",
+      "from": "node-97e8cf08259d",
+      "to": "node-a48b8acbe526",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-52",
+      "from": "node-97e8cf08259d",
+      "to": "node-fecce0ec0c95",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 2,
+        "alias": "",
+        "full_import_name": "Exceptions.MaxBalance",
+        "imported_name": "Exceptions.MaxBalance",
+        "lang": "java"
+      }
+    },
+    {
+      "id": "edge-53",
+      "from": "node-97e8cf08259d",
+      "to": "node-6669f0588bbc",
+      "relation": "IMPORTS",
+      "properties": {
+        "line_number": 3,
+        "alias": "",
+        "full_import_name": "Exceptions.MaxWithdraw",
+        "imported_name": "Exceptions.MaxWithdraw",
+        "lang": "java"
+      }
+    },
+    {
+      "id": "edge-54",
+      "from": "node-3425b401779a",
+      "to": "node-819b3dd0cfc5",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "EXTRACTED",
+        "confidence": 0.95,
+        "resolution_tier": 2,
+        "full_call_name": "getbalance",
+        "args_key": "[]",
+        "args": [],
+        "line_number": 23
+      }
+    },
+    {
+      "id": "edge-55",
+      "from": "node-a48b8acbe526",
+      "to": "node-d62ad70b71e3",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "INFERRED",
+        "confidence": 0.72,
+        "resolution_tier": 4,
+        "full_call_name": "super.withdraw",
+        "args_key": "[\"amount\"]",
+        "args": [
+          "amount"
+        ],
+        "line_number": 31
+      }
+    },
+    {
+      "id": "edge-56",
+      "from": "node-a48b8acbe526",
+      "to": "node-a48b8acbe526",
+      "relation": "CALLS",
+      "properties": {
+        "confidence_label": "INFERRED",
+        "confidence": 0.72,
+        "resolution_tier": 4,
+        "full_call_name": "super.withdraw",
+        "args_key": "[\"amount\"]",
+        "args": [
+          "amount"
+        ],
+        "line_number": 31
+      }
+    },
+    {
+      "id": "edge-57",
+      "from": "node-a48b8acbe526",
+      "to": "node-3e24ca5bc848",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-58",
+      "from": "node-305b1a6b8f96",
+      "to": "node-c3c2801f2f06",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-59",
+      "from": "node-c3c2801f2f06",
+      "to": "node-0e12c653b939",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-60",
+      "from": "node-c3c2801f2f06",
+      "to": "node-18e20eb783b7",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-61",
+      "from": "node-c3c2801f2f06",
+      "to": "node-1c0d599726ef",
+      "relation": "HAS_PARAMETER",
+      "properties": {}
+    },
+    {
+      "id": "edge-62",
+      "from": "node-9bdc1845e33f",
+      "to": "node-c3c2801f2f06",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-63",
+      "from": "node-9bdc1845e33f",
+      "to": "node-305b1a6b8f96",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-64",
+      "from": "node-9bdc1845e33f",
+      "to": "node-f85c80f5bca2",
+      "relation": "CONTAINS",
+      "properties": {}
+    },
+    {
+      "id": "edge-65",
+      "from": "node-9bdc1845e33f",
+      "to": "node-4add2d63c1cc",
+      "relation": "CONTAINS",
+      "properties": {}
+    }
+  ],
+  "total_edge_count": 66,
+  "total_call_edge_count": 3,
+  "edge_limit": 2000,
+  "truncated": false,
+  "call_graph_truncated": false
+}

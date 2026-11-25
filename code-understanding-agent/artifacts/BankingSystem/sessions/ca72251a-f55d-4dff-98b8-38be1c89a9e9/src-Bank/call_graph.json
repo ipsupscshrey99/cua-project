@@ -1,0 +1,86 @@
+{
+  "edges": [
+    {
+      "id": "edge:function:SavingsAccount.java:getNetBalance%4021-[CALLS]->function:BankAccount.java:getbalance%4053",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "args": [],
+          "args_key": "[]",
+          "confidence": 0.95,
+          "confidence_label": "EXTRACTED",
+          "full_call_name": "getbalance",
+          "line_number": 23,
+          "resolution_tier": 2
+        }
+      },
+      "source": "function:SavingsAccount.java:getNetBalance%4021",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:BankAccount.java:getbalance%4053",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:SavingsAccount.java:withdraw%4027-[CALLS]->function:BankAccount.java:withdraw%4039",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "args": [
+            "amount"
+          ],
+          "args_key": "[\"amount\"]",
+          "confidence": 0.72,
+          "confidence_label": "INFERRED",
+          "full_call_name": "super.withdraw",
+          "line_number": 31,
+          "resolution_tier": 4
+        }
+      },
+      "source": "function:SavingsAccount.java:withdraw%4027",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:BankAccount.java:withdraw%4039",
+      "type": "CALLS"
+    },
+    {
+      "id": "edge:function:SavingsAccount.java:withdraw%4027-[CALLS]->function:SavingsAccount.java:withdraw%4027",
+      "normalization": {
+        "schema_version": "1.0",
+        "source": "Integration"
+      },
+      "original_ids": {},
+      "properties": {
+        "CodeGraphContext": {
+          "args": [
+            "amount"
+          ],
+          "args_key": "[\"amount\"]",
+          "confidence": 0.72,
+          "confidence_label": "INFERRED",
+          "full_call_name": "super.withdraw",
+          "line_number": 31,
+          "resolution_tier": 4
+        }
+      },
+      "source": "function:SavingsAccount.java:withdraw%4027",
+      "source_facts": [],
+      "sources": [
+        "CodeGraphContext"
+      ],
+      "target": "function:SavingsAccount.java:withdraw%4027",
+      "type": "CALLS"
+    }
+  ]
+}

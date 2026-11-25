@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "metadata": {
-    "repository_root": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\sample-python-repository",
+    "repository_root": "%USERPROFILE%\\Documents\\code-understanding-project\\sample-python-repository",
     "repository_name": "sample-python-repository",
     "analysis_sources": [
       "CodeGraphContext",
@@ -21,8 +21,8 @@
         "success": true,
         "raw_node_count": 64,
         "raw_edge_count": 82,
-        "graph_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\graphify-out\\graph.json",
-        "analysis_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\graphify-out\\.graphify_analysis.json",
+        "graph_path": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\graphify-out\\graph.json",
+        "analysis_path": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository-lsp\\graphify-out\\.graphify_analysis.json",
         "normalization_success": true
       },
       "LSP:python:pyright": {

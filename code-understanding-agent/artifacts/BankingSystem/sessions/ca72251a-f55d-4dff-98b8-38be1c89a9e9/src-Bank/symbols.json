@@ -1,0 +1,576 @@
+{
+  "symbols": [
+    {
+      "id": "class:BankAccount.java:BankAccount%407",
+      "name": "BankAccount",
+      "type": "class",
+      "file_path": "BankAccount.java",
+      "line_number": 7,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "class:CurrentAccount.java:CurrentAccount%403",
+      "name": "CurrentAccount",
+      "type": "class",
+      "file_path": "CurrentAccount.java",
+      "line_number": 3,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "class:SavingsAccount.java:SavingsAccount%405",
+      "name": "SavingsAccount",
+      "type": "class",
+      "file_path": "SavingsAccount.java",
+      "line_number": 5,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "class:StudentAccount.java:StudentAccount%403",
+      "name": "StudentAccount",
+      "type": "class",
+      "file_path": "StudentAccount.java",
+      "line_number": 3,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "external_class:unlocated:Serializable%40unlocated",
+      "name": "Serializable",
+      "type": "external_class",
+      "file_path": null,
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "file:Bank.java",
+      "name": "Bank.java",
+      "type": "file",
+      "file_path": "Bank.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "file:BankAccount.java",
+      "name": "BankAccount.java",
+      "type": "file",
+      "file_path": "BankAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "file:CurrentAccount.java",
+      "name": "CurrentAccount.java",
+      "type": "file",
+      "file_path": "CurrentAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "file:SavingsAccount.java",
+      "name": "SavingsAccount.java",
+      "type": "file",
+      "file_path": "SavingsAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "file:StudentAccount.java",
+      "name": "StudentAccount.java",
+      "type": "file",
+      "file_path": "StudentAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "function:BankAccount.java:BankAccount%4020",
+      "name": "BankAccount",
+      "type": "function",
+      "file_path": "BankAccount.java",
+      "line_number": 20,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "function:BankAccount.java:deposit%4031",
+      "name": "deposit",
+      "type": "function",
+      "file_path": "BankAccount.java",
+      "line_number": 31,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "function:BankAccount.java:getbalance%4053",
+      "name": "getbalance",
+      "type": "function",
+      "file_path": "BankAccount.java",
+      "line_number": 53,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "function:BankAccount.java:toString%4058",
+      "name": "toString",
+      "type": "function",
+      "file_path": "BankAccount.java",
+      "line_number": 58,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "function:BankAccount.java:withdraw%4039",
+      "name": "withdraw",
+      "type": "function",
+      "file_path": "BankAccount.java",
+      "line_number": 39,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "function:CurrentAccount.java:CurrentAccount%4012",
+      "name": "CurrentAccount",
+      "type": "function",
+      "file_path": "CurrentAccount.java",
+      "line_number": 12,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "function:SavingsAccount.java:SavingsAccount%4015",
+      "name": "SavingsAccount",
+      "type": "function",
+      "file_path": "SavingsAccount.java",
+      "line_number": 15,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "function:SavingsAccount.java:getNetBalance%4021",
+      "name": "getNetBalance",
+      "type": "function",
+      "file_path": "SavingsAccount.java",
+      "line_number": 21,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "function:SavingsAccount.java:withdraw%4027",
+      "name": "withdraw",
+      "type": "function",
+      "file_path": "SavingsAccount.java",
+      "line_number": 27,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "function:StudentAccount.java:StudentAccount%4010",
+      "name": "StudentAccount",
+      "type": "function",
+      "file_path": "StudentAccount.java",
+      "line_number": 10,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "module:unlocated:Exceptions.MaxBalance%40unlocated",
+      "name": "Exceptions.MaxBalance",
+      "type": "module",
+      "file_path": null,
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "module:unlocated:Exceptions.MaxWithdraw%40unlocated",
+      "name": "Exceptions.MaxWithdraw",
+      "type": "module",
+      "file_path": null,
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "module:unlocated:java.io.Serializable%40unlocated",
+      "name": "java.io.Serializable",
+      "type": "module",
+      "file_path": null,
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "parameter:BankAccount.java:amount%40function%3A31",
+      "name": "amount",
+      "type": "parameter",
+      "file_path": "BankAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "parameter:BankAccount.java:amount%40function%3A39",
+      "name": "amount",
+      "type": "parameter",
+      "file_path": "BankAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "parameter:BankAccount.java:balance%40function%3A20",
+      "name": "balance",
+      "type": "parameter",
+      "file_path": "BankAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "parameter:BankAccount.java:min_balance%40function%3A20",
+      "name": "min_balance",
+      "type": "parameter",
+      "file_path": "BankAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "parameter:BankAccount.java:name%40function%3A20",
+      "name": "name",
+      "type": "parameter",
+      "file_path": "BankAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "parameter:CurrentAccount.java:balance%40function%3A12",
+      "name": "balance",
+      "type": "parameter",
+      "file_path": "CurrentAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "parameter:CurrentAccount.java:name%40function%3A12",
+      "name": "name",
+      "type": "parameter",
+      "file_path": "CurrentAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "parameter:CurrentAccount.java:tradeLicenseNumber%40function%3A12",
+      "name": "tradeLicenseNumber",
+      "type": "parameter",
+      "file_path": "CurrentAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "parameter:SavingsAccount.java:amount%40function%3A27",
+      "name": "amount",
+      "type": "parameter",
+      "file_path": "SavingsAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "parameter:SavingsAccount.java:balance%40function%3A15",
+      "name": "balance",
+      "type": "parameter",
+      "file_path": "SavingsAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "parameter:SavingsAccount.java:maxWithLimit%40function%3A15",
+      "name": "maxWithLimit",
+      "type": "parameter",
+      "file_path": "SavingsAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "parameter:SavingsAccount.java:name%40function%3A15",
+      "name": "name",
+      "type": "parameter",
+      "file_path": "SavingsAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "parameter:StudentAccount.java:balance%40function%3A10",
+      "name": "balance",
+      "type": "parameter",
+      "file_path": "StudentAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "parameter:StudentAccount.java:institutionName%40function%3A10",
+      "name": "institutionName",
+      "type": "parameter",
+      "file_path": "StudentAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "parameter:StudentAccount.java:name%40function%3A10",
+      "name": "name",
+      "type": "parameter",
+      "file_path": "StudentAccount.java",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "repository:.",
+      "name": "Bank",
+      "type": "repository",
+      "file_path": ".",
+      "line_number": null,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "variable:BankAccount.java:acc_num",
+      "name": "acc_num",
+      "type": "variable",
+      "file_path": "BankAccount.java",
+      "line_number": 16,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "variable:BankAccount.java:balance",
+      "name": "balance",
+      "type": "variable",
+      "file_path": "BankAccount.java",
+      "line_number": 14,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "variable:BankAccount.java:min_balance",
+      "name": "min_balance",
+      "type": "variable",
+      "file_path": "BankAccount.java",
+      "line_number": 15,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "variable:BankAccount.java:name",
+      "name": "name",
+      "type": "variable",
+      "file_path": "BankAccount.java",
+      "line_number": 13,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "variable:BankAccount.java:serialVersionUID",
+      "name": "serialVersionUID",
+      "type": "variable",
+      "file_path": "BankAccount.java",
+      "line_number": 12,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "variable:CurrentAccount.java:serialVersionUID",
+      "name": "serialVersionUID",
+      "type": "variable",
+      "file_path": "CurrentAccount.java",
+      "line_number": 8,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "variable:CurrentAccount.java:tradeLicenseNumber",
+      "name": "tradeLicenseNumber",
+      "type": "variable",
+      "file_path": "CurrentAccount.java",
+      "line_number": 9,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "variable:SavingsAccount.java:NetBalance",
+      "name": "NetBalance",
+      "type": "variable",
+      "file_path": "SavingsAccount.java",
+      "line_number": 23,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "variable:SavingsAccount.java:maxWithLimit",
+      "name": "maxWithLimit",
+      "type": "variable",
+      "file_path": "SavingsAccount.java",
+      "line_number": 12,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "variable:SavingsAccount.java:rate",
+      "name": "rate",
+      "type": "variable",
+      "file_path": "SavingsAccount.java",
+      "line_number": 11,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "variable:SavingsAccount.java:serialVersionUID",
+      "name": "serialVersionUID",
+      "type": "variable",
+      "file_path": "SavingsAccount.java",
+      "line_number": 10,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "variable:StudentAccount.java:institutionName",
+      "name": "institutionName",
+      "type": "variable",
+      "file_path": "StudentAccount.java",
+      "line_number": 8,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    },
+    {
+      "id": "variable:StudentAccount.java:serialVersionUID",
+      "name": "serialVersionUID",
+      "type": "variable",
+      "file_path": "StudentAccount.java",
+      "line_number": 7,
+      "qualified_name": null,
+      "sources": [
+        "CodeGraphContext"
+      ]
+    }
+  ]
+}

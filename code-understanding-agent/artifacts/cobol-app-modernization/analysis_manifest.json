@@ -1,0 +1,27 @@
+{
+  "repository": "%USERPROFILE%\\Desktop\\code-understanding-project\\cobol-app-modernization",
+  "analysis_path": "%USERPROFILE%\\Desktop\\code-understanding-project\\cobol-app-modernization",
+  "source_url": null,
+  "source_branch": null,
+  "database": "ladybugdb",
+  "integration": "CodeGraphContext MCP stdio",
+  "index_job_id": "c3257a99-37f5-44fa-867f-fec463b08fc6",
+  "index_status": "completed",
+  "edge_count": 133,
+  "total_edge_count": 133,
+  "graph_truncated": false,
+  "call_edge_count": 0,
+  "total_call_edge_count": 0,
+  "call_graph_truncated": false,
+  "node_count": 135,
+  "edge_limit": 2000,
+  "artifacts": {
+    "knowledge_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\cobol-app-modernization\\knowledge_graph.mmd",
+    "call_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\cobol-app-modernization\\call_graph.mmd",
+    "knowledge_graph_html": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\cobol-app-modernization\\knowledge_graph.html",
+    "call_graph_html": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\cobol-app-modernization\\call_graph.html",
+    "graph_data": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\cobol-app-modernization\\knowledge_graph.json",
+    "native_graph": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\cobol-app-modernization\\codegraphcontext_graph.json",
+    "report": "%USERPROFILE%\\Desktop\\code-understanding-project\\code-understanding-agent\\artifacts\\cobol-app-modernization\\CGC_REPORT.md"
+  }
+}

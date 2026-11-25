@@ -13,8 +13,8 @@
       "success": true,
       "raw_node_count": 64,
       "raw_edge_count": 82,
-      "graph_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\graphify-out\\graph.json",
-      "analysis_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\graphify-out\\.graphify_analysis.json",
+      "graph_path": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\graphify-out\\graph.json",
+      "analysis_path": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\graphify-out\\.graphify_analysis.json",
       "normalization_success": true
     }
   },
@@ -280,5 +280,5 @@
   "skipped_records": [],
   "skipped_record_count": 0,
   "record_disposition": "No separate skip filter is applied; malformed records and unresolved endpoints are reported as invalid or unmatched.",
-  "shared_graph_path": "C:\\Users\\ShreyasRaut\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\shared_graph.json"
+  "shared_graph_path": "%USERPROFILE%\\Documents\\code-understanding-project\\code-understanding-agent\\artifacts\\sample-python-repository\\shared_graph.json"
 }
