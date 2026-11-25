@@ -22,7 +22,7 @@ class TestAnalyzeRepository(unittest.TestCase):
             repository.mkdir()
             output_dir = root / "artifacts"
 
-            async def write_cgc_output(*args):
+            async def write_cgc_output(*args, **kwargs):
                 native_graph = args[1] / "codegraphcontext_graph.json"
                 native_graph.write_text(
                     '{"nodes":[],"edges":[],"total_node_count":0,"total_edge_count":0}',
@@ -46,6 +46,7 @@ class TestAnalyzeRepository(unittest.TestCase):
                     repository=repository,
                     output_dir=output_dir,
                     database="ladybugdb",
+                    routing_policy="hybrid",
                 )
 
             self.assertIn(output_dir.resolve() / "shared_graph.json", artifacts)
@@ -58,7 +59,13 @@ class TestAnalyzeRepository(unittest.TestCase):
             self.assertTrue(report["tool_status"]["CodeGraphContext"]["success"])
             self.assertTrue(report["tool_status"]["Graphify"]["success"])
             run_mcp.assert_awaited_once_with(
-                repository.resolve(), output_dir.resolve(), "ladybugdb", 2000, None, None
+                repository.resolve(),
+                output_dir.resolve(),
+                "ladybugdb",
+                2000,
+                None,
+                None,
+                job_timeout_seconds=7200,
             )
 
     def test_optional_lsp_results_merge_into_shared_graph(self):
@@ -69,7 +76,7 @@ class TestAnalyzeRepository(unittest.TestCase):
             output_dir = root / "artifacts"
             source = "LSP:python:pyright"
 
-            async def write_cgc_output(*args):
+            async def write_cgc_output(*args, **kwargs):
                 native_graph = args[1] / "codegraphcontext_graph.json"
                 native_graph.write_text(
                     '{"nodes":[],"edges":[],"total_node_count":0,"total_edge_count":0}',
@@ -112,7 +119,7 @@ class TestAnalyzeRepository(unittest.TestCase):
                 return_value={"graph_path": output_dir / "graphify-out" / "graph.json",
                              "analysis_path": None, "graph": graphify, "analysis": {}},
             ), patch("src.codegraph_client.run_lsp_analysis", return_value=lsp_result):
-                analyze_repository(repository, output_dir, lsp_enabled=True)
+                analyze_repository(repository, output_dir, lsp_enabled=True, routing_policy="hybrid")
 
             graph = __import__("json").loads(
                 (output_dir / "shared_graph.json").read_text(encoding="utf-8")
@@ -133,7 +140,7 @@ class TestAnalyzeRepository(unittest.TestCase):
             repository.mkdir()
             output_dir = root / "artifacts"
 
-            async def write_cgc_output(*args):
+            async def write_cgc_output(*args, **kwargs):
                 native_graph = args[1] / "codegraphcontext_graph.json"
                 native_graph.write_text(
                     '{"nodes":[],"edges":[],"total_node_count":0,"total_edge_count":0}',
@@ -151,7 +158,7 @@ class TestAnalyzeRepository(unittest.TestCase):
             ), patch(
                 "src.codegraph_client.run_lsp_analysis", side_effect=RuntimeError("server unavailable")
             ):
-                analyze_repository(repository, output_dir, lsp_enabled=True)
+                analyze_repository(repository, output_dir, lsp_enabled=True, routing_policy="hybrid")
 
             graph = __import__("json").loads(
                 (output_dir / "shared_graph.json").read_text(encoding="utf-8")
@@ -184,7 +191,7 @@ class TestAnalyzeRepository(unittest.TestCase):
                 new_callable=AsyncMock,
                 side_effect=RuntimeError("CGC unavailable"),
             ), patch("src.codegraph_client.run_graphify_analysis", return_value=graphify):
-                artifacts = analyze_repository(repository, output_dir)
+                artifacts = analyze_repository(repository, output_dir, routing_policy="hybrid")
 
             report = __import__("json").loads(
                 (output_dir / "merge_report.json").read_text(encoding="utf-8")
@@ -201,7 +208,7 @@ class TestAnalyzeRepository(unittest.TestCase):
             repository.mkdir()
             output_dir = root / "artifacts"
 
-            async def write_cgc_output(*args):
+            async def write_cgc_output(*args, **kwargs):
                 (args[1] / "codegraphcontext_graph.json").write_text(
                     '{"nodes":[],"edges":[],"total_node_count":0,"total_edge_count":0}',
                     encoding="utf-8",
@@ -215,7 +222,7 @@ class TestAnalyzeRepository(unittest.TestCase):
                 "src.codegraph_client.run_graphify_analysis",
                 side_effect=RuntimeError("Graphify unavailable"),
             ):
-                artifacts = analyze_repository(repository, output_dir)
+                artifacts = analyze_repository(repository, output_dir, routing_policy="hybrid")
 
             import json
             report = json.loads((output_dir / "merge_report.json").read_text(encoding="utf-8"))
@@ -288,6 +295,7 @@ class TestMain(unittest.TestCase):
             "https://gitlab.com/acme/service",
             "https://user:token@github.com/acme/service",
             "https://github.com/acme",
+            "https://github.com/acme/%2e%2e",
         ):
             with self.subTest(url=url), self.assertRaises(ValueError):
                 parse_github_url(url)
@@ -315,63 +323,49 @@ class TestMain(unittest.TestCase):
             self.assertIn("main", command)
             self.assertEqual(command[-2], "https://github.com/acme/service.git")
 
-    def test_github_url_is_cloned_before_mcp_analysis(self):
+    def test_github_url_is_cloned_before_lightweight_discovery(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             clone_root = Path(temp_dir) / "clone-root"
             repository = clone_root / "service"
             repository.mkdir(parents=True)
-            output_dir = Path(temp_dir) / "artifacts"
-
-            def analyze(**kwargs):
-                self.write_success_report(kwargs["output_dir"])
-                return []
+            (repository / "Main.java").write_text("class Main {}", encoding="utf-8")
 
             with patch("main.clone_github_repository", return_value=repository) as clone, patch(
-                "main.analyze_repository", side_effect=analyze
+                "main.run_scoped_analysis"
             ) as analyze:
                 result = main.main([
-                    "https://github.com/acme/service/tree/main", "--output-dir", str(output_dir)
+                    "https://github.com/acme/service/tree/main"
                 ])
 
             self.assertEqual(result, 0)
             clone.assert_called_once()
-            self.assertEqual(analyze.call_args.kwargs["repository"], repository)
-            self.assertEqual(
-                analyze.call_args.kwargs["source_url"],
-                "https://github.com/acme/service/tree/main",
-            )
-            self.assertEqual(analyze.call_args.kwargs["source_branch"], "main")
+            analyze.assert_not_called()
 
-    def test_local_repository_is_passed_to_codegraph(self):
+    def test_local_repository_without_scope_only_discovers(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             repository = Path(temp_dir) / "local-repo"
             repository.mkdir()
-            artifacts = [Path(temp_dir) / "result.json"]
-            output_dir = Path(temp_dir) / "artifacts"
-
-            def analyze(**kwargs):
-                self.write_success_report(kwargs["output_dir"])
-                return artifacts
-
-            with patch("main.analyze_repository", side_effect=analyze) as analyze:
-                result = main.main([str(repository), "--output-dir", str(output_dir)])
+            (repository / "main.py").write_text("print('hello')", encoding="utf-8")
+            with patch("main.run_scoped_analysis") as analyze:
+                result = main.main([str(repository)])
 
             self.assertEqual(result, 0)
-            self.assertEqual(analyze.call_args.kwargs["repository"], repository.resolve())
+            analyze.assert_not_called()
 
     def test_lsp_options_are_forwarded_to_analysis(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             repository = Path(temp_dir) / "local-repo"
-            repository.mkdir()
+            scope = repository / "src"
+            scope.mkdir(parents=True)
+            (scope / "main.py").write_text("print('hello')", encoding="utf-8")
             output_dir = Path(temp_dir) / "artifacts"
-
-            def analyze(**kwargs):
-                self.write_success_report(kwargs["output_dir"])
-                return []
-
-            with patch("main.analyze_repository", side_effect=analyze) as run_analysis:
+            result_data = {
+                "status": "success",
+                "manifest": {"selected_tools": [], "tool_errors": {}},
+            }
+            with patch("main.run_scoped_analysis", return_value=result_data) as run_analysis:
                 result = main.main([
-                    str(repository), "--output-dir", str(output_dir), "--lsp",
+                    str(repository), "--scope", "src", "--output-dir", str(output_dir), "--lsp",
                     "--lsp-server", "python=pyright-langserver", "--lsp-timeout", "12",
                 ])
 
@@ -379,41 +373,49 @@ class TestMain(unittest.TestCase):
         self.assertTrue(run_analysis.call_args.kwargs["lsp_enabled"])
         self.assertEqual(run_analysis.call_args.kwargs["lsp_servers"], {"python": "pyright-langserver"})
         self.assertEqual(run_analysis.call_args.kwargs["lsp_timeout"], 12.0)
+        self.assertEqual(run_analysis.call_args.kwargs["scope"], scope.resolve())
 
     def test_visualize_opens_local_artifact_index(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             repository = Path(temp_dir) / "local-repo"
-            repository.mkdir()
+            scope = repository / "src"
+            scope.mkdir(parents=True)
+            (scope / "main.py").write_text("print('hello')", encoding="utf-8")
             output_dir = Path(temp_dir) / "artifacts"
             output_dir.mkdir()
             (output_dir / "index.html").write_text("<html></html>", encoding="utf-8")
-            self.write_success_report(output_dir)
-
-            with patch("main.analyze_repository", return_value=[]), patch(
+            result_data = {
+                "status": "success",
+                "manifest": {"selected_tools": [], "tool_errors": {}},
+            }
+            with patch("main.run_scoped_analysis", return_value=result_data), patch(
                 "main.webbrowser.open", return_value=True
             ) as open_browser:
-                result = main.main([str(repository), "--output-dir", str(output_dir), "--visualize"])
+                result = main.main([
+                    str(repository), "--scope", "src", "--output-dir", str(output_dir), "--visualize"
+                ])
 
             self.assertEqual(result, 0)
             open_browser.assert_called_once_with((output_dir / "index.html").resolve().as_uri(), new=2)
 
     def test_partial_analysis_returns_nonzero(self):
-        import json
-
         with tempfile.TemporaryDirectory() as temp_dir:
             repository = Path(temp_dir) / "local-repo"
-            repository.mkdir()
+            scope = repository / "src"
+            scope.mkdir(parents=True)
+            (scope / "main.py").write_text("print('hello')", encoding="utf-8")
             output_dir = Path(temp_dir) / "artifacts"
-            output_dir.mkdir()
-            (output_dir / "merge_report.json").write_text(json.dumps({
-                "tool_status": {
-                    "CodeGraphContext": {"success": True},
-                    "Graphify": {"success": False, "error": "missing"},
+            result_data = {
+                "status": "partial",
+                "manifest": {
+                    "selected_tools": ["CodeGraphContext"],
+                    "tool_errors": {"Graphify": "missing"},
                 },
-                "shared_graph_saved": True,
-            }), encoding="utf-8")
-            with patch("main.analyze_repository", return_value=[]):
-                result = main.main([str(repository), "--output-dir", str(output_dir)])
+            }
+            with patch("main.run_scoped_analysis", return_value=result_data):
+                result = main.main([
+                    str(repository), "--scope", "src", "--output-dir", str(output_dir)
+                ])
         self.assertEqual(result, 1)
 
 

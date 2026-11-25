@@ -1,5 +1,10 @@
 # Code Understanding Agent
 
+A module-first code-understanding assistant. Repository discovery is lightweight; analyzers do not
+run until a user explicitly selects and confirms a directory or source file. Scoped analysis
+reuses the available CGC, Graphify, and optional LSP tooling, then produces module-specific graph,
+dependency, report, and evidence artifacts.
+
 A code understanding CLI that runs **CodeGraphContext (CGC)** as a child MCP server and **Graphify**
 against the same local repository. It preserves both native outputs, normalizes and merges their
 nodes and relationships into a versioned shared graph, and runs independently of VS Code's MCP
@@ -45,25 +50,62 @@ python -m codegraphcontext doctor
 
 ## Usage
 
-Run the complete analysis pipeline from this directory:
-```bash
-python main.py ../sample-python-repository
+From the project root (`code-understanding-project`), start the browser application with:
+
+```powershell
+.\.venv\Scripts\python.exe .\code-understanding-agent\main.py --web
 ```
 
-For a GitHub repository, pass its HTTPS URL instead. A branch is inferred from a GitHub
-`/tree/<branch>` URL, or can be supplied explicitly:
+Alternatively, change to this directory (`code-understanding-agent`) and run:
+
+```powershell
+python main.py --web
+```
+
+Open the displayed loopback URL if the browser does not open automatically. In the UI, create or
+select a session, enter a local repository path or GitHub HTTPS URL, select a discovered module,
+review the language/scope confirmation, and explicitly confirm before analysis begins. Repository
+and session state is stored in `repositories/`, `data/sessions/`, and `artifacts/` under this
+project. After analysis, use **Open interactive graph** to explore the selected scope's generated
+graph in the browser. The web server binds only to localhost.
+
+The CLI also supports discovery-only and confirmed-scope workflows:
+
+```bash
+python main.py ../sample-python-repository
+python main.py ../sample-python-repository --scope src/module-a
+python main.py https://github.com/owner/repository --scope src/module-a
+```
+
+Without `--scope`, the command only inventories the repository and prints candidate modules; it
+does not run analyzers. For GitHub URLs, a branch is inferred from a `/tree/<branch>` URL, or can
+be supplied explicitly:
 
 ```bash
 python main.py https://github.com/owner/repository
-python main.py https://github.com/owner/repository/tree/main --visualize
-python main.py https://github.com/owner/repository --branch release/next
+python main.py https://github.com/owner/repository/tree/main --scope src/module-a --visualize
+python main.py https://github.com/owner/repository --branch release/next --scope src/module-a
 ```
+
+For follow-up questions in the browser app, configure an OpenAI-compatible provider. Copy
+`.env.example` to `.env` and set `LLM_PROVIDER`, `LLM_MODEL`, and `LLM_API_KEY`. For a local
+Ollama instance, set `LLM_PROVIDER=ollama`, the model name, and its OpenAI-compatible base URL;
+an API key is not required. The app does not send source code to an LLM until a user asks a
+question; retrieved evidence is bounded to the selected scope and its generated graph/references.
+If the provider is not configured, Q&A reports that explicitly and analysis/artifact generation
+remain available.
+
+CodeGraphContext can take longer on large repositories. Indexing has a 2-hour default limit;
+adjust it with `--cgc-timeout SECONDS`, for example `--cgc-timeout 10800` for three hours.
+The limit allows a long-running index job to finish; it does not speed up indexing.
+On Windows, the launcher also applies a LadybugDB 0.19 compatibility workaround that prepares
+multi-row numeric batches afresh to avoid cached integer-width mismatches in large call graphs.
 
 Enable the optional Python LSP analysis after installing Pyright in the active environment:
 
 ```powershell
 python -m pip install pyright
-python main.py ../sample-python-repository --lsp
+python main.py ../sample-python-repository --scope . --lsp
 ```
 
 The LSP stage is disabled unless `--lsp` is supplied. Registered servers are selected by detected
@@ -71,7 +113,7 @@ source language; override a server executable with repeatable `--lsp-server LANG
 options and set per-request timeout with `--lsp-timeout SECONDS`. For example:
 
 ```powershell
-python main.py ../sample-python-repository --lsp `
+python main.py ../sample-python-repository --scope . --lsp `
   --lsp-server python=pyright-langserver --lsp-timeout 60
 ```
 
@@ -83,9 +125,33 @@ recorded in `merge_report.json`; it does not prevent CGC + Graphify output from 
 implementation reports the capabilities actually advertised by each server and does not treat a
 registered language as verified support until its server successfully runs.
 
-Git performs a shallow clone into a temporary directory; the clone is removed after analysis.
-Generated artifacts remain under `artifacts/<repository-name>/`. Git must be installed, and
-private repositories require Git credentials already configured on the machine.
+COBOL and JCL use the IBM Z Open Editor language servers. Run the repository setup script to
+download Java 21 and install the extension into the ignored, repo-local `.tools` folder. The setup
+requires internet access and the VS Code `code` CLI on `PATH`:
+
+```powershell
+.\scripts\setup-legacy-lsp.ps1
+python main.py <legacy-repository> --scope . --lsp --lsp-timeout 60
+```
+
+The analyzer locates the repo-local extension and launches its bundled server directly. COBOL
+files (`.cbl`, `.cob`, `.cobol`, `.cpy`) and JCL files (`.jcl`, `.cntl`, `.prc`, `.proc`, `.job`) are
+then included when `--lsp` is enabled. If the server assets or Java runtime are missing, the LSP
+status records the failure and the primary CGC + Graphify analysis still completes. IBM's servers
+support z/OS dialects; include-file/copybook resolution may need ZAPP configuration and local
+copybooks. See [IBM Z Open Editor setup](https://ibm.github.io/zopeneditor-about/Docs/getting_started.html).
+
+CLI Git runs perform a shallow clone into a temporary directory; the clone is removed after
+analysis. The browser app clones GitHub repositories persistently under `repositories/` so
+sessions can be resumed. Generated scoped artifacts remain under
+`artifacts/<repository-name>/sessions/<session-id>/<scope>/`; Git must be installed, and private
+repositories require Git credentials already configured on the machine.
+
+Scoped runs include an `analysis_manifest.json`, `merge_report.json`, `CGC_REPORT.md`,
+`external_dependencies.json` (including explicitly labeled incoming textual candidates),
+`internal_dependencies.json`, language analysis, a scoped dependency graph, and any native/shared
+graphs successfully produced by available analyzers. Failed/partial tools are recorded in the
+manifest and report rather than represented as successful analysis.
 
 The pipeline runs both analyzers on the same repository. CGC uses its isolated temporary database;
 Graphify runs in code-only, forced-fresh mode and does not need an LLM key. Outputs are written under
@@ -141,7 +207,7 @@ Sensitive property names and common token formats are redacted in the displayed/
 Open the generated interactive graph views in your default browser after generating the artifacts:
 
 ```bash
-python main.py ../sample-python-repository --visualize
+python main.py ../sample-python-repository --scope . --visualize
 ```
 
 The HTML visualizations are stored in the artifact folder and can also be opened directly from

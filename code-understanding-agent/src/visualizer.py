@@ -7,7 +7,10 @@ import re
 from collections import Counter
 from typing import Any, Dict, List
 
-from pyvis.network import Network
+try:
+    from pyvis.network import Network
+except ImportError:  # pragma: no cover
+    Network = None  # type: ignore
 
 
 _SENSITIVE_PROPERTY = re.compile(

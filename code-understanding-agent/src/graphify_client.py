@@ -1,6 +1,7 @@
 """Run the installed Graphify CLI and validate its generated artifacts."""
 
 import json
+import importlib.util
 import os
 import shutil
 import subprocess
@@ -13,6 +14,13 @@ GRAPHIFY_TIMEOUT_SECONDS = 1800
 
 
 def _graphify_command() -> list[str]:
+    # The generated graphify.exe launcher can silently exit with status 1 in
+    # some Windows virtual environments (including Python 3.14). Running the
+    # installed package through this environment's interpreter avoids a stale
+    # launcher and guarantees Graphify uses the same dependencies as the agent.
+    if importlib.util.find_spec("graphify") is not None:
+        return [sys.executable, "-m", "graphify"]
+
     scripts = Path(sys.executable).resolve().parent
     for name in ("graphify.exe", "graphify"):
         candidate = scripts / name

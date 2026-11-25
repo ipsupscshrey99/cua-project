@@ -3,6 +3,7 @@
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -14,6 +15,11 @@ from typing import List, Optional
 from urllib.parse import parse_qs, unquote, urlsplit
 
 from src.codegraph_client import analyze_repository
+from src.language_detector import detect_repository_languages
+from src.capability_registry import CapabilityRegistry
+from src.routing_engine import RoutingPolicy, create_routing_plan
+from src.repository_discovery import discover_repository, resolve_scope
+from src.selective_analysis import run_scoped_analysis
 
 
 @dataclass(frozen=True)
@@ -40,6 +46,16 @@ def _positive_float(value: str) -> float:
     return parsed
 
 
+def _positive_int(value: str) -> int:
+    try:
+        parsed = int(value)
+    except ValueError as error:
+        raise argparse.ArgumentTypeError("Timeout must be a positive whole number of seconds") from error
+    if parsed <= 0:
+        raise argparse.ArgumentTypeError("Timeout must be a positive whole number of seconds")
+    return parsed
+
+
 def parse_github_url(value: str, branch_override: Optional[str] = None) -> GitHubRepository:
     """Parse a GitHub repository URL, including optional /tree/<branch> links."""
     parsed = urlsplit(value)
@@ -58,7 +74,12 @@ def parse_github_url(value: str, branch_override: Optional[str] = None) -> GitHu
     owner, repository = segments[:2]
     if repository.endswith(".git"):
         repository = repository[:-4]
-    if not owner or not repository or repository in {".", ".."}:
+    if (
+        not re.fullmatch(r"[A-Za-z0-9_.-]+", owner)
+        or not re.fullmatch(r"[A-Za-z0-9_.-]+", repository)
+        or owner in {".", ".."}
+        or repository in {".", ".."}
+    ):
         raise ValueError("GitHub URL contains an invalid owner or repository name")
 
     branch = branch_override
@@ -84,7 +105,9 @@ def clone_github_repository(source: GitHubRepository, destination_root: Path) ->
         raise RuntimeError("Git is required to analyze a GitHub URL; install Git and retry")
 
     destination = destination_root / source.name
-    command = [git, "clone", "--depth", "1", "--quiet"]
+    # Configure this in the clone before checkout. On Windows, Git otherwise
+    # rejects long Java/Gradle source paths even when the repository fetch succeeds.
+    command = [git, "clone", "-c", "core.longpaths=true", "--depth", "1", "--quiet"]
     if source.branch:
         command.extend(("--branch", source.branch))
     command.extend((source.clone_url, str(destination)))
@@ -119,7 +142,12 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
     )
     parser.add_argument(
         "repository",
+        nargs="?",
         help="Path to a local repository folder or an HTTPS GitHub repository URL",
+    )
+    parser.add_argument(
+        "--scope",
+        help="Repository-relative folder or source file to analyze; without it, only lightweight discovery runs",
     )
     parser.add_argument(
         "--branch", help="Branch to clone (also inferred from GitHub /tree/<branch> URLs)"
@@ -160,11 +188,57 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
         default=30.0,
         help="Timeout in seconds for individual LSP requests (default: 30)",
     )
+    parser.add_argument(
+        "--cgc-timeout",
+        type=_positive_int,
+        default=7200,
+        help="Maximum seconds to wait for CodeGraphContext indexing (default: 7200)",
+    )
+    parser.add_argument(
+        "--show-languages",
+        action="store_true",
+        help="Detect and display languages present in the repository",
+    )
+    parser.add_argument(
+        "--show-routing",
+        action="store_true",
+        help="Display the analyzer capability assessment and planned routing decision",
+    )
+    parser.add_argument(
+        "--routing-policy",
+        choices=["selective", "hybrid", "lsp_preferred", "graphify_only"],
+        default="selective",
+        help="Analyzer routing policy: selective (default), hybrid, or lsp_preferred",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Generate routing preview and manifest without executing expensive repository analyzers",
+    )
+    parser.add_argument(
+        "--web",
+        action="store_true",
+        help="Start the local browser-based selective analysis application",
+    )
+    parser.add_argument("--host", default="127.0.0.1", help=argparse.SUPPRESS)
+    parser.add_argument("--port", type=int, default=8765, help=argparse.SUPPRESS)
     return parser.parse_args(argv)
 
 
 def main(argv: Optional[List[str]] = None) -> int:
     args = parse_args(argv)
+    if args.web:
+        from src.web_app import start_server
+
+        try:
+            start_server(args.host, args.port)
+        except (OSError, ValueError) as error:
+            print(f"Could not start the browser application: {error}", file=sys.stderr)
+            return 1
+        return 0
+    if not args.repository:
+        print("Provide a repository path/URL, or use --web to start the browser application.", file=sys.stderr)
+        return 2
     source = args.repository
     local_repository = Path(source).expanduser()
     github_source = None
@@ -184,15 +258,91 @@ def main(argv: Optional[List[str]] = None) -> int:
         return 2
 
     repository_name = github_source.name if github_source else local_repository.resolve().name
-    output_dir = args.output_dir or Path(__file__).resolve().parent / "artifacts" / repository_name
-
+    default_output_dir = Path(__file__).resolve().parent / "artifacts" / repository_name
+    # Handle GitHub repository cloning if required
+    clone_context = tempfile.TemporaryDirectory(prefix="code-understanding-clone-") if github_source else None
     try:
         if github_source:
-            with tempfile.TemporaryDirectory(prefix="code-understanding-clone-") as clone_root:
-                repository = clone_github_repository(github_source, Path(clone_root))
-                artifacts = analyze_repository(
-                    repository=repository,
-                    output_dir=output_dir,
+            repository = clone_github_repository(github_source, Path(clone_context.name))
+        else:
+            repository = local_repository.resolve()
+
+        print(f"Repository: {repository_name}\n")
+
+        if not args.scope:
+            discovery = discover_repository(repository)
+            print("[1] Lightweight repository discovery (analysis not started)")
+            print(f"    Files inventoried: {discovery.files_seen}")
+            print(f"    Detected languages: {', '.join(f'{name} ({count})' for name, count in discovery.languages.items()) or 'None'}")
+            print("    Candidate modules:")
+            for module in discovery.modules[:60]:
+                markers = f" [{', '.join(module['markers'])}]" if module["markers"] else ""
+                print(f"      {module['path']}{markers}")
+            if discovery.truncated:
+                print("    Discovery stopped at the configured file-count limit.")
+            print("\nNo analyzer was run. Select a module with --scope PATH or start the UI with --web.")
+            return 0
+
+        scope = resolve_scope(repository, args.scope)
+        print(f"Selected scope: {scope.relative_to(repository).as_posix()}")
+        print("\n[1] Detecting languages inside the selected scope...")
+        detection = detect_repository_languages(scope)
+        if detection.languages:
+            for lang_name, info in sorted(detection.languages.items()):
+                print(f"    {lang_name.capitalize()}: detected ({info.file_count} files)")
+        else:
+            print("    None detected")
+        if detection.unknown_files:
+            print(f"    Unknown/Unclassified: {len(detection.unknown_files)} files")
+
+        if args.show_languages and not args.show_routing and not args.dry_run:
+            return 0
+
+        # Step 2: Capability Assessment
+        print("\n[2] Checking analyzer capabilities...")
+        registry = CapabilityRegistry()
+        availabilities = registry.check_all_availabilities(
+            detection.languages, dict(args.lsp_server or [])
+        )
+        for name in ("Graphify", "CodeGraphContext", "LSP"):
+            avail = availabilities.get(name)
+            if avail and avail.is_available:
+                print(f"    {name}: available")
+            else:
+                reason = avail.reason if avail else "unknown"
+                print(f"    {name}: unavailable ({reason})")
+
+        # Step 3: Routing Decision
+        print("\n[3] Routing decision...")
+        plan = create_routing_plan(
+            repository_root=scope,
+            detection_report=detection,
+            registry=registry,
+            policy=args.routing_policy,
+            lsp_enabled=args.lsp,
+            lsp_servers=dict(args.lsp_server or []),
+            database=args.database,
+        )
+
+        if plan.selected_analyzers:
+            for tool in plan.selected_analyzers:
+                print(f"    Selected: {tool}")
+                print(f"    Reason: {plan.reasons.get(tool, 'Selected by routing policy')}\n")
+        else:
+            print("    Selected: None (no analyzer available or suitable for detected languages)\n")
+
+        for tool, reason in sorted(plan.skipped_analyzers.items()):
+            print(f"    Skipped: {tool}")
+            print(f"    Reason: {reason}\n")
+
+        for lim in plan.limitations:
+            print(f"    Limitation: {lim}")
+
+        if args.dry_run or args.show_routing:
+            if args.dry_run:
+                analyze_repository(
+                    repository=scope,
+                    output_dir=args.output_dir or default_output_dir,
                     database=args.database,
                     max_edges=args.max_edges,
                     source_url=source_url,
@@ -200,70 +350,55 @@ def main(argv: Optional[List[str]] = None) -> int:
                     lsp_enabled=args.lsp,
                     lsp_servers=dict(args.lsp_server or []),
                     lsp_timeout=args.lsp_timeout,
+                    cgc_timeout=args.cgc_timeout,
+                    routing_policy=args.routing_policy,
+                    dry_run=True,
+                    routing_plan=plan,
                 )
-        else:
-            repository = local_repository.resolve()
-            artifacts = analyze_repository(
-                repository=repository,
-                output_dir=output_dir,
-                database=args.database,
-                max_edges=args.max_edges,
-                lsp_enabled=args.lsp,
-                lsp_servers=dict(args.lsp_server or []),
-                lsp_timeout=args.lsp_timeout,
-            )
+                print(f"\nRouting preview generated: {(args.output_dir or default_output_dir) / 'analysis_manifest.json'}")
+            return 0
+
+        # Step 4: Executing Selected Analyzers
+        print("\n[4] Executing selected analyzers...")
+        scope_slug = re.sub(r"[^A-Za-z0-9._-]+", "-", scope.relative_to(repository).as_posix()).strip(".-") or "root"
+        output_dir = args.output_dir or (default_output_dir / scope_slug)
+        result = run_scoped_analysis(
+            repository_root=repository,
+            scope=scope,
+            output_dir=output_dir,
+            routing_policy=args.routing_policy,
+            lsp_enabled=args.lsp,
+            lsp_servers=dict(args.lsp_server or []),
+            lsp_timeout=args.lsp_timeout,
+            cgc_timeout=args.cgc_timeout,
+            progress=lambda stage, state, details: (
+                print(f"    {stage}: {state}" + (f" ({details.get('tool')})" if details.get("tool") else ""))
+            ),
+        )
+
     except (OSError, RuntimeError, TimeoutError, ValueError) as error:
         print(f"Code understanding failed: {error}", file=sys.stderr)
         return 1
+    finally:
+        if clone_context:
+            clone_context.cleanup()
 
-    print("Generated artifacts:")
-    for artifact in artifacts:
-        print(f"  {artifact}")
-    report_path = output_dir.resolve() / "merge_report.json"
-    if not report_path.is_file():
-        print(f"Integration report was not generated: {report_path}", file=sys.stderr)
+    # Step 5: Verify the scoped artifact set.
+    print("\n[5] Generating shared graph...")
+    successful = result["manifest"].get("selected_tools", [])
+    failures = result["manifest"].get("tool_errors", {})
+    print("\nFinal summary:")
+    print(f"    Selected analyzers: {', '.join(plan.selected_analyzers) or 'None'}")
+    print(f"    Successfully executed: {', '.join(successful) or 'None'}")
+    print(f"    Failed: {', '.join(failures) or 'None'}")
+    print(f"    Skipped: {', '.join(plan.skipped_analyzers.keys()) or 'None'}")
+    print(f"    Output: {output_dir.resolve()}\n")
+
+    if failures:
+        print("Analysis completed with tool errors; inspect merge_report.json and CGC_REPORT.md.", file=sys.stderr)
+    if result["status"] in {"failed", "partial"}:
         return 1
-    try:
-        report = json.loads(report_path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as error:
-        print(f"Could not read integration report: {error}", file=sys.stderr)
-        return 1
-    statuses = report.get("tool_status", {})
-    for tool_name in ("CodeGraphContext", "Graphify"):
-        status = statuses.get(tool_name, {})
-        if status.get("success"):
-            state = "succeeded"
-            if status.get("normalization_success") is False:
-                state = "ran, but normalization FAILED"
-        else:
-            state = "FAILED"
-        detail = f": {status['error']}" if status.get("error") else ""
-        if status.get("normalization_error"):
-            detail = f": {status['normalization_error']}"
-        print(f"{tool_name}: {state}{detail}")
-    for source_name, status in statuses.items():
-        if not source_name.startswith("LSP:"):
-            continue
-        state = "succeeded" if status.get("success") else "FAILED"
-        if status.get("partial") or status.get("normalization_success") is False:
-            state = "partial"
-        detail = f": {status['error']}" if status.get("error") else ""
-        print(f"{source_name}: {state}{detail}")
-    lsp_report = report.get("lsp", {})
-    for unsupported in lsp_report.get("unsupported_languages", []):
-        print(f"LSP {unsupported['language']}: unsupported ({unsupported['reason']})")
-    if report.get("shared_graph_saved"):
-        print(f"Shared graph: {output_dir.resolve() / 'shared_graph.json'}")
-    else:
-        print("Shared graph was not saved.", file=sys.stderr)
-        return 1
-    if not all(
-        statuses.get(name, {}).get("success")
-        and statuses.get(name, {}).get("normalization_success") is not False
-        for name in ("CodeGraphContext", "Graphify")
-    ):
-        print("Analysis is partial; inspect merge_report.json for stage errors.", file=sys.stderr)
-        return 1
+
     if args.visualize:
         index_path = output_dir.resolve() / "index.html"
         if not index_path.is_file():
@@ -271,6 +406,7 @@ def main(argv: Optional[List[str]] = None) -> int:
             return 1
         print(f"Opening visualizations from: {index_path}")
         webbrowser.open(index_path.as_uri(), new=2)
+
     return 0
 
 

@@ -9,9 +9,15 @@ import time
 from pathlib import Path
 from typing import Any, Dict, List, Mapping, Optional
 
-from mcp import ClientSession, StdioServerParameters
-from mcp.client.stdio import stdio_client
-from mcp.shared.exceptions import McpError
+try:
+    from mcp import ClientSession, StdioServerParameters
+    from mcp.client.stdio import stdio_client
+    from mcp.shared.exceptions import McpError
+except ImportError:  # pragma: no cover
+    ClientSession = None
+    StdioServerParameters = None
+    stdio_client = None
+    McpError = Exception
 
 from .graphify_client import run_graphify_analysis
 from .entry_points import detect_python_entry_points
@@ -25,6 +31,9 @@ from .shared_graph import (
     write_json_atomic,
 )
 from .lsp_analyzer import run_lsp_analysis
+from .language_detector import detect_repository_languages, DetectionReport
+from .capability_registry import CapabilityRegistry
+from .routing_engine import RoutingPlan, RoutingPolicy, create_routing_plan
 from .visualizer import (
     build_visualization_data,
     render_diagram_visualization,
@@ -34,7 +43,7 @@ from .visualizer import (
 
 PAGE_SIZE = 40
 JOB_POLL_INTERVAL_SECONDS = 1
-JOB_TIMEOUT_SECONDS = 1800
+DEFAULT_JOB_TIMEOUT_SECONDS = 7200
 NODE_PROPERTY_NAMES = (
     "uid", "name", "path", "relative_path", "line_number", "occurrence_index",
     "end_line", "docstring", "lang", "cyclomatic_complexity", "context",
@@ -102,7 +111,16 @@ async def _call_tool(session: ClientSession, name: str, arguments: Dict[str, Any
 async def _wait_for_index(session: ClientSession, job_id: str, timeout: int) -> Dict[str, Any]:
     deadline = time.monotonic() + timeout
     while time.monotonic() < deadline:
-        response = await _call_tool(session, "check_job_status", {"job_id": job_id})
+        remaining = deadline - time.monotonic()
+        try:
+            response = await asyncio.wait_for(
+                _call_tool(session, "check_job_status", {"job_id": job_id}),
+                timeout=remaining,
+            )
+        except asyncio.TimeoutError as error:
+            raise TimeoutError(
+                f"CodeGraphContext indexing exceeded {timeout} seconds while waiting for job status"
+            ) from error
         job = response.get("job", response)
         status = job.get("status")
         if status == "completed":
@@ -170,11 +188,16 @@ async def _query_edges(session: ClientSession, max_edges: int) -> List[Dict[str,
     return edges
 
 
-async def _query_nodes(session: ClientSession) -> List[Dict[str, Any]]:
-    """Read all CGC nodes and native properties, including isolated nodes."""
+async def _query_nodes(session: ClientSession, max_nodes: int = 100_000) -> Tuple[List[Dict[str, Any]], bool]:
+    """Read CGC nodes and native properties, including isolated nodes.
+
+    Returns (nodes, truncated) where truncated is True when the cap was hit.
+    """
     nodes: List[Dict[str, Any]] = []
     offset = 0
-    while True:
+    truncated = False
+    while len(nodes) < max_nodes:
+        page_limit = min(PAGE_SIZE, max_nodes - len(nodes))
         response = await _call_tool(
             session,
             "execute_cypher_query",
@@ -185,7 +208,7 @@ async def _query_nodes(session: ClientSession) -> List[Dict[str, Any]]:
                     + ", ".join(f"node.{name} AS {name}" for name in NODE_PROPERTY_NAMES)
                     + " "
                     "ORDER BY node.path, node.name "
-                    f"SKIP {offset} LIMIT {PAGE_SIZE}"
+                    f"SKIP {offset} LIMIT {page_limit}"
                 ),
                 "params": {},
             },
@@ -205,10 +228,15 @@ async def _query_nodes(session: ClientSession) -> List[Dict[str, Any]]:
             nodes.append(
                 {"id": native_id, "labels": row.get("labels", []), "properties": properties}
             )
-        if len(page) < PAGE_SIZE:
+        if len(page) < page_limit:
             break
         offset += len(page)
-    return nodes
+        if len(nodes) >= max_nodes:
+            truncated = True
+            break
+    if len(nodes) >= max_nodes:
+        truncated = True
+    return nodes, truncated
 
 
 async def _count_edges(session: ClientSession, calls_only: bool = False) -> int:
@@ -282,12 +310,19 @@ async def _analyze_with_mcp(
     max_edges: int,
     source_url: Optional[str],
     source_branch: Optional[str],
+    job_timeout_seconds: int = DEFAULT_JOB_TIMEOUT_SECONDS,
+    max_nodes: int = 100_000,
 ) -> List[Path]:
     with tempfile.TemporaryDirectory(prefix="code-understanding-") as temporary_db:
         db_path = Path(temporary_db) / "codegraphcontext.db"
         env = os.environ.copy()
         env["CGC_RUNTIME_DB_TYPE"] = database
         env["CGC_RUNTIME_DB_PATH"] = str(db_path)
+        compat_dir = Path(__file__).resolve().parents[1] / "scripts" / "cgc_compat"
+        existing_pythonpath = env.get("PYTHONPATH", "")
+        env["PYTHONPATH"] = os.pathsep.join(
+            part for part in (str(compat_dir), existing_pythonpath) if part
+        )
 
         native_library = Path(__file__).resolve().parents[1] / "lib" / "lbug_shared.dll"
         if database == "ladybugdb" and native_library.exists():
@@ -341,17 +376,26 @@ async def _analyze_with_mcp(
                 job_id = index_result.get("job_id")
                 if not job_id:
                     raise RuntimeError(f"Index tool did not return a job ID: {index_result}")
-                job = await _wait_for_index(session, str(job_id), JOB_TIMEOUT_SECONDS)
+                job = await _wait_for_index(session, str(job_id), job_timeout_seconds)
 
-                edges = await _query_edges(session, max_edges)
-                nodes = await _query_nodes(session)
-                total_edge_count = await _count_edges(session)
+                edges = []
+                nodes = []
+                nodes_truncated = False
+                total_edge_count = 0
+                total_call_edge_count = 0
+                query_errors: List[str] = []
+                try:
+                    edges = await _query_edges(session, max_edges)
+                    nodes, nodes_truncated = await _query_nodes(session, max_nodes)
+                    total_edge_count = await _count_edges(session)
+                    total_call_edge_count = await _count_edges(session, calls_only=True)
+                except (RuntimeError, TimeoutError, OSError, ValueError) as error:
+                    query_errors.append(str(error))
                 call_edges = [
                     edge for edge in edges
                     if str(edge.get("relation", "")).casefold()
                     in {"calls", "heuristic_calls"}
                 ]
-                total_call_edge_count = await _count_edges(session, calls_only=True)
 
                 artifacts = {
                     "knowledge_graph": output_dir / "knowledge_graph.mmd",
@@ -420,7 +464,10 @@ async def _analyze_with_mcp(
                             "total_node_count": len(nodes),
                             "total_edge_count": total_edge_count,
                             "edge_limit": max_edges,
+                            "node_limit": max_nodes,
+                            "nodes_truncated": nodes_truncated,
                             "truncated": total_edge_count > len(edges),
+                            "query_errors": query_errors,
                         },
                         indent=2,
                     )
@@ -499,92 +546,173 @@ def analyze_repository(
     lsp_enabled: bool = False,
     lsp_servers: Optional[Mapping[str, str]] = None,
     lsp_timeout: float = 30.0,
+    routing_policy: str = "selective",
+    required_capabilities: Optional[List[str]] = None,
+    dry_run: bool = False,
+    routing_plan: Optional[RoutingPlan] = None,
+    execution_callbacks: Optional[Dict[str, Any]] = None,
+    cgc_timeout: int = DEFAULT_JOB_TIMEOUT_SECONDS,
 ) -> List[Path]:
     repository = repository.expanduser().resolve()
     if not repository.is_dir():
         raise ValueError(f"Repository folder does not exist: {repository}")
     if max_edges < 1:
         raise ValueError("Maximum graph edges must be greater than zero")
+    if cgc_timeout < 1:
+        raise ValueError("CodeGraphContext timeout must be greater than zero")
 
     output_dir = output_dir.expanduser().resolve()
     output_dir.mkdir(parents=True, exist_ok=True)
+
+    if routing_plan is not None:
+        plan = routing_plan
+        detection_report = getattr(plan, "detected_languages", {})
+    else:
+        detection_report = detect_repository_languages(repository)
+        plan = create_routing_plan(
+            repository_root=repository,
+            detection_report=detection_report,
+            policy=routing_policy,
+            required_capabilities=required_capabilities,
+            lsp_enabled=lsp_enabled,
+            lsp_servers=lsp_servers,
+            database=database,
+        )
+
+    manifest_path = output_dir / "analysis_manifest.json"
+    if dry_run:
+        manifest = {
+            "dry_run": True,
+            "repository": str(repository),
+            "source_url": source_url,
+            "source_branch": source_branch,
+            "cgc_timeout_seconds": cgc_timeout,
+            "routing_policy": plan.policy,
+            "routing_plan": plan.to_dict(),
+            "detected_languages": detection_report.to_dict() if hasattr(detection_report, "to_dict") else detection_report,
+            "selected_analyzers": plan.selected_analyzers,
+            "skipped_analyzers": plan.skipped_analyzers,
+            "unavailable_analyzers": plan.unavailable_analyzers,
+            "unsupported_capabilities": plan.unsupported_capabilities,
+            "limitations": plan.limitations,
+            "expected_outputs": plan.expected_outputs,
+        }
+        write_json_atomic(manifest_path, manifest)
+        return [manifest_path]
+
     stages: Dict[str, float] = {}
     tool_status: Dict[str, Dict[str, Any]] = {}
     normalized: Dict[str, Dict[str, Any]] = {}
     raw_counts: Dict[str, Dict[str, int]] = {}
     generated: List[Path] = []
     lsp_report: Dict[str, Any] = {
-        "enabled": lsp_enabled,
+        "enabled": "LSP" in plan.selected_analyzers,
         "detected_languages": {},
         "unsupported_languages": [],
         "source_status": {},
     }
 
-    started = time.monotonic()
-    try:
-        generated.extend(asyncio.run(
-            _analyze_with_mcp(repository, output_dir, database, max_edges, source_url, source_branch)
-        ))
-        cgc_path = output_dir / "codegraphcontext_graph.json"
-        cgc_data = json.loads(cgc_path.read_text(encoding="utf-8"))
-        raw_counts["CodeGraphContext"] = {
-            "nodes": int(cgc_data.get("total_node_count", len(cgc_data.get("nodes", [])))),
-            "edges": int(cgc_data.get("total_edge_count", len(cgc_data.get("edges", [])))),
-        }
-        stages["codegraphcontext"] = time.monotonic() - started
-        tool_status["CodeGraphContext"] = {
+    # Record skipped and unavailable analyzers
+    for name, reason in plan.skipped_analyzers.items():
+        tool_status[name] = {
             "success": True,
-            "raw_node_count": raw_counts["CodeGraphContext"]["nodes"],
-            "raw_edge_count": raw_counts["CodeGraphContext"]["edges"],
-            "exported_edge_count": len(cgc_data.get("edges", [])),
-            "truncated": bool(cgc_data.get("truncated", False)),
+            "skipped": True,
+            "state": "skipped",
+            "reason": reason,
         }
-    except Exception as error:
-        stages["codegraphcontext"] = time.monotonic() - started
-        tool_status["CodeGraphContext"] = {"success": False, "error": _format_error(error)}
-    else:
+    for name, reason in plan.unavailable_analyzers.items():
+        tool_status[name] = {
+            "success": False,
+            "unavailable": True,
+            "state": "unavailable",
+            "reason": reason,
+        }
+
+    # Execute CodeGraphContext ONLY if selected
+    if "CodeGraphContext" in plan.selected_analyzers:
+        if execution_callbacks and "on_start" in execution_callbacks:
+            execution_callbacks["on_start"]("CodeGraphContext")
         started = time.monotonic()
         try:
-            normalized["CodeGraphContext"] = normalize_codegraphcontext(cgc_data, repository)
-            tool_status["CodeGraphContext"]["normalization_success"] = True
+            generated.extend(asyncio.run(
+                _analyze_with_mcp(
+                    repository, output_dir, database, max_edges, source_url, source_branch,
+                    job_timeout_seconds=cgc_timeout,
+                )
+            ))
+            cgc_path = output_dir / "codegraphcontext_graph.json"
+            cgc_data = json.loads(cgc_path.read_text(encoding="utf-8"))
+            raw_counts["CodeGraphContext"] = {
+                "nodes": int(cgc_data.get("total_node_count", len(cgc_data.get("nodes", [])))),
+                "edges": int(cgc_data.get("total_edge_count", len(cgc_data.get("edges", [])))),
+            }
+            stages["codegraphcontext"] = time.monotonic() - started
+            tool_status["CodeGraphContext"] = {
+                "success": True,
+                "state": "success",
+                "raw_node_count": raw_counts["CodeGraphContext"]["nodes"],
+                "raw_edge_count": raw_counts["CodeGraphContext"]["edges"],
+                "exported_edge_count": len(cgc_data.get("edges", [])),
+                "truncated": bool(cgc_data.get("truncated", False)),
+            }
         except Exception as error:
-            tool_status["CodeGraphContext"]["normalization_success"] = False
-            tool_status["CodeGraphContext"]["normalization_error"] = str(error)
-        stages["cgc_normalization"] = time.monotonic() - started
+            stages["codegraphcontext"] = time.monotonic() - started
+            tool_status["CodeGraphContext"] = {"success": False, "state": "failed", "error": _format_error(error)}
+        else:
+            started = time.monotonic()
+            try:
+                normalized["CodeGraphContext"] = normalize_codegraphcontext(cgc_data, repository)
+                tool_status["CodeGraphContext"]["normalization_success"] = True
+            except Exception as error:
+                tool_status["CodeGraphContext"]["normalization_success"] = False
+                tool_status["CodeGraphContext"]["normalization_error"] = str(error)
+            stages["cgc_normalization"] = time.monotonic() - started
+        if execution_callbacks and "on_finish" in execution_callbacks:
+            execution_callbacks["on_finish"]("CodeGraphContext", tool_status["CodeGraphContext"].get("success"))
 
-    started = time.monotonic()
-    graphify_result = None
-    try:
-        graphify_result = run_graphify_analysis(repository, output_dir, force=True)
-        raw_graph = graphify_result["graph"]
-        raw_counts["Graphify"] = {
-            "nodes": len(raw_graph["nodes"]),
-            "edges": len(raw_graph["links"]),
-        }
-        stages["graphify"] = time.monotonic() - started
-        tool_status["Graphify"] = {
-            "success": True,
-            "raw_node_count": raw_counts["Graphify"]["nodes"],
-            "raw_edge_count": raw_counts["Graphify"]["edges"],
-            "graph_path": str(graphify_result["graph_path"]),
-            "analysis_path": str(graphify_result["analysis_path"]) if graphify_result.get("analysis_path") else None,
-        }
-    except Exception as error:
-        stages["graphify"] = time.monotonic() - started
-        tool_status["Graphify"] = {"success": False, "error": _format_error(error)}
-    if graphify_result is not None:
+    # Execute Graphify ONLY if selected
+    if "Graphify" in plan.selected_analyzers:
+        if execution_callbacks and "on_start" in execution_callbacks:
+            execution_callbacks["on_start"]("Graphify")
         started = time.monotonic()
+        graphify_result = None
         try:
-            normalized["Graphify"] = normalize_graphify(
-                graphify_result["graph"], repository, graphify_result.get("analysis")
-            )
-            tool_status["Graphify"]["normalization_success"] = True
+            graphify_result = run_graphify_analysis(repository, output_dir, force=True)
+            raw_graph = graphify_result["graph"]
+            raw_counts["Graphify"] = {
+                "nodes": len(raw_graph["nodes"]),
+                "edges": len(raw_graph["links"]),
+            }
+            stages["graphify"] = time.monotonic() - started
+            tool_status["Graphify"] = {
+                "success": True,
+                "state": "success",
+                "raw_node_count": raw_counts["Graphify"]["nodes"],
+                "raw_edge_count": raw_counts["Graphify"]["edges"],
+                "graph_path": str(graphify_result["graph_path"]),
+                "analysis_path": str(graphify_result["analysis_path"]) if graphify_result.get("analysis_path") else None,
+            }
         except Exception as error:
-            tool_status["Graphify"]["normalization_success"] = False
-            tool_status["Graphify"]["normalization_error"] = str(error)
-        stages["graphify_normalization"] = time.monotonic() - started
+            stages["graphify"] = time.monotonic() - started
+            tool_status["Graphify"] = {"success": False, "state": "failed", "error": _format_error(error)}
+        if graphify_result is not None:
+            started = time.monotonic()
+            try:
+                normalized["Graphify"] = normalize_graphify(
+                    graphify_result["graph"], repository, graphify_result.get("analysis")
+                )
+                tool_status["Graphify"]["normalization_success"] = True
+            except Exception as error:
+                tool_status["Graphify"]["normalization_success"] = False
+                tool_status["Graphify"]["normalization_error"] = str(error)
+            stages["graphify_normalization"] = time.monotonic() - started
+        if execution_callbacks and "on_finish" in execution_callbacks:
+            execution_callbacks["on_finish"]("Graphify", tool_status["Graphify"].get("success"))
 
-    if lsp_enabled:
+    # Execute LSP ONLY if selected
+    if "LSP" in plan.selected_analyzers:
+        if execution_callbacks and "on_start" in execution_callbacks:
+            execution_callbacks["on_start"]("LSP")
         started = time.monotonic()
         try:
             lsp_result = run_lsp_analysis(repository, lsp_servers, lsp_timeout)
@@ -604,13 +732,20 @@ def analyze_repository(
                 except Exception as error:
                     status["normalization_success"] = False
                     status["normalization_error"] = str(error)
+            tool_status["LSP"] = {
+                "success": any(s.get("success") for s in lsp_result.get("tool_status", {}).values()) if lsp_result.get("tool_status") else True,
+                "state": "success",
+            }
         except Exception as error:
             tool_status["LSP:integration"] = {"success": False, "error": str(error)}
+            tool_status["LSP"] = {"success": False, "state": "failed", "error": str(error)}
         stages["lsp"] = time.monotonic() - started
         lsp_report["source_status"] = {
             source: status for source, status in tool_status.items() if source.startswith("LSP:")
         }
         lsp_report["stage_duration_seconds"] = stages["lsp"]
+        if execution_callbacks and "on_finish" in execution_callbacks:
+            execution_callbacks["on_finish"]("LSP", tool_status["LSP"].get("success"))
 
     started = time.monotonic()
     inferred_entry_points = detect_python_entry_points(repository)
@@ -621,7 +756,18 @@ def analyze_repository(
         normalized, repository, tool_status, stages, raw_counts, inferred_entry_points
     )
     shared_graph["metadata"]["lsp"] = lsp_report
+    shared_graph["metadata"]["routing"] = plan.to_dict()
+    shared_graph["metadata"]["routing_policy"] = plan.policy
+    shared_graph["metadata"]["limitations"] = plan.limitations
+    shared_graph["metadata"]["unsupported_capabilities"] = plan.unsupported_capabilities
+
     merge_report["lsp"] = lsp_report
+    merge_report["routing"] = plan.to_dict()
+    merge_report["routing_policy"] = plan.policy
+    merge_report["cgc_timeout_seconds"] = cgc_timeout
+    merge_report["limitations"] = plan.limitations
+    merge_report["unsupported_capabilities"] = plan.unsupported_capabilities
+
     for unsupported in lsp_report["unsupported_languages"]:
         merge_report["warnings"].append(
             f"LSP has no registered server for {unsupported['language']}"
@@ -640,6 +786,9 @@ def analyze_repository(
             merge_report["warnings"].append(
                 f"{source} analysis is partial; unsupported or failed capabilities: {unsupported}"
             )
+    for lim in plan.limitations:
+        merge_report["warnings"].append(f"Routing limitation: {lim}")
+
     stages["merge"] = time.monotonic() - started
     shared_path = output_dir / "shared_graph.json"
     report_path = output_dir / "merge_report.json"
@@ -672,7 +821,16 @@ def analyze_repository(
         manifest = {}
     manifest.update({
         "repository": str(repository),
-        "integration": "CodeGraphContext + Graphify shared graph",
+        "integration": "Intelligent Selective Routing Shared Graph",
+        "routing_policy": plan.policy,
+        "cgc_timeout_seconds": cgc_timeout,
+        "routing_plan": plan.to_dict(),
+        "detected_languages": detection_report.to_dict() if hasattr(detection_report, "to_dict") else detection_report,
+        "selected_analyzers": plan.selected_analyzers,
+        "skipped_analyzers": plan.skipped_analyzers,
+        "unavailable_analyzers": plan.unavailable_analyzers,
+        "unsupported_capabilities": plan.unsupported_capabilities,
+        "limitations": plan.limitations,
         "tool_status": tool_status,
         "stage_durations_seconds": stages,
         "lsp": lsp_report,
@@ -701,6 +859,19 @@ def analyze_repository(
         f'<a href="{href}">{label}</a>'
         for label, href in index_links if (output_dir / href).is_file()
     )
+
+    # Build human-readable execution summary for index.html
+    summary_html = f"""
+    <div style="background:#fff;border:1px solid #c8d1cc;padding:16px;margin-top:20px;border-radius:4px;">
+      <h2 style="margin-top:0;font-size:18px;color:#176b5b;">Analyzer Execution Summary</h2>
+      <p><strong>Routing Policy:</strong> <code>{plan.policy}</code></p>
+      <p><strong>Detected Languages:</strong> {', '.join(f'{k} ({v.file_count if hasattr(v, "file_count") else v.get("file_count", 0)} files)' for k, v in plan.detected_languages.get("languages", {}).items()) or 'None'}</p>
+      <p><strong>Selected Analyzers:</strong> {', '.join(plan.selected_analyzers) or 'None'}</p>
+      <p><strong>Skipped Analyzers:</strong> {', '.join(f'{k} ({v})' for k, v in plan.skipped_analyzers.items()) or 'None'}</p>
+      {f'<p style="color:#d9534f;"><strong>Limitations / Unsupported:</strong> {"; ".join(plan.limitations)}</p>' if plan.limitations else ''}
+    </div>
+    """
+
     index_path.write_text(
         "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\">"
         "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Shared graph artifacts</title>"
@@ -708,7 +879,7 @@ def analyze_repository(
         "color:#263238;background:#f5f7f4}nav{display:grid;gap:10px;margin-top:28px}"
         "a{color:#176b5b;padding:14px;border:1px solid #c8d1cc;text-decoration:none;background:#fff}"
         "a:hover{border-color:#176b5b}</style></head><body><h1>Shared graph analysis</h1>"
-        f"<nav>{link_markup}</nav></body></html>\n",
+        f"{summary_html}<nav>{link_markup}</nav></body></html>\n",
         encoding="utf-8",
     )
     manifest["artifacts"]["index"] = str(index_path)

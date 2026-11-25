@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Code Understanding Assistant</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101514;
+      --panel: #171f1d;
+      --panel-2: #1d2825;
+      --border: #2b3a35;
+      --text: #e8efeb;
+      --muted: #9caca5;
+      --accent: #61d6a5;
+      --accent-2: #a4f0cf;
+      --danger: #ff9a90;
+      font-family: Inter, "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--text); }
+    button, input, textarea { font: inherit; }
+    button { cursor: pointer; }
+    .layout { min-height: 100vh; display: grid; grid-template-columns: 260px minmax(0, 1fr); }
+    aside { background: #131a18; border-right: 1px solid var(--border); padding: 20px 14px; display: flex; flex-direction: column; gap: 18px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; padding: 4px 8px; }
+    .logo { width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; color: #10251c; background: var(--accent); font-weight: 900; }
+    .button { border: 1px solid var(--border); border-radius: 9px; background: var(--panel-2); color: var(--text); padding: 10px 13px; }
+    .button:hover { border-color: var(--accent); }
+    .button.primary { background: var(--accent); color: #10251c; border-color: var(--accent); font-weight: 700; }
+    .button.ghost { background: transparent; }
+    .side-label, .eyebrow { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .12em; }
+    .session-list { display: grid; gap: 5px; overflow-y: auto; max-height: 45vh; }
+    .session-item { display: block; width: 100%; text-align: left; border: 0; border-radius: 8px; padding: 9px 10px; color: var(--muted); background: transparent; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .session-item.active, .session-item:hover { color: var(--text); background: var(--panel-2); }
+    .sidebar-footer { margin-top: auto; display: grid; gap: 9px; }
+    .connection { font-size: 12px; color: var(--muted); padding: 8px; }
+    .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #e39b69; margin-right: 7px; }
+    .dot.online { background: var(--accent); }
+    main { min-width: 0; display: grid; grid-template-rows: auto minmax(0, 1fr); }
+    header { min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 24px; border-bottom: 1px solid var(--border); background: rgba(16,21,20,.88); }
+    header strong { font-size: 14px; }
+    .context { color: var(--muted); font-size: 12px; text-align: right; }
+    .main-grid { min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 300px; }
+    .chat-column { min-height: 0; display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+    .chat { overflow-y: auto; padding: 30px clamp(18px, 5vw, 72px); }
+    .welcome { max-width: 760px; margin: 9vh auto 40px; }
+    h1 { font-size: clamp(28px, 4vw, 42px); letter-spacing: -.04em; margin: 8px 0 12px; }
+    p { line-height: 1.65; }
+    .muted { color: var(--muted); }
+    .repo-form { display: flex; gap: 9px; margin: 24px 0 9px; }
+    input, textarea { color: var(--text); background: #0f1513; border: 1px solid var(--border); border-radius: 9px; padding: 12px; outline: none; }
+    input:focus, textarea:focus { border-color: var(--accent); }
+    .repo-form input { min-width: 0; flex: 1; }
+    .hint { color: var(--muted); font-size: 12px; }
+    .messages { max-width: 850px; margin: 0 auto; display: grid; gap: 18px; }
+    .message { border: 1px solid var(--border); background: var(--panel); border-radius: 12px; padding: 14px 16px; }
+    .message.user { margin-left: 9%; background: #1b2b25; }
+    .message.assistant { margin-right: 5%; }
+    .message-role { color: var(--accent-2); font-size: 12px; font-weight: 700; margin-bottom: 7px; }
+    .message-body { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.6; }
+    .composer { padding: 13px clamp(18px, 5vw, 72px) 20px; }
+    .composer-inner { max-width: 850px; margin: auto; display: flex; gap: 9px; align-items: end; border: 1px solid var(--border); border-radius: 12px; background: var(--panel); padding: 8px; }
+    .composer textarea { border: 0; background: transparent; resize: vertical; flex: 1; min-height: 42px; max-height: 180px; }
+    .context-panel { border-left: 1px solid var(--border); background: #131a18; padding: 20px 16px; overflow-y: auto; }
+    .context-section { padding: 0 0 18px; margin-bottom: 18px; border-bottom: 1px solid var(--border); }
+    .context-section h3 { font-size: 13px; margin: 0 0 10px; }
+    .context-value { color: var(--muted); font-size: 12px; overflow-wrap: anywhere; line-height: 1.6; }
+    .module-search { width: 100%; margin: 9px 0; }
+    .module-list, .artifact-list, .stage-list { display: grid; gap: 6px; }
+    .module-card, .artifact-button { width: 100%; text-align: left; color: var(--text); background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 9px; font-size: 12px; overflow-wrap: anywhere; }
+    .module-card:hover, .artifact-button:hover { border-color: var(--accent); }
+    .scope-card { border: 1px solid #477f68; background: #17251f; border-radius: 10px; padding: 13px; margin: 14px 0; }
+    .scope-card strong { color: var(--accent-2); }
+    .stage { display: flex; justify-content: space-between; gap: 8px; font-size: 11px; color: var(--muted); }
+    .stage .done { color: var(--accent); }
+    .stage .failed { color: var(--danger); }
+    .stage .running { color: #e9c36e; }
+    .suggestions { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 12px; }
+    .suggestions button { font-size: 11px; color: var(--muted); background: transparent; border: 1px solid var(--border); border-radius: 20px; padding: 7px 10px; }
+    .notice { border: 1px solid #725f31; color: #e9d59c; background: #272316; padding: 10px; border-radius: 8px; font-size: 12px; line-height: 1.5; }
+    .error { border-color: #75463f; color: var(--danger); background: #291a18; }
+    .artifact-view { position: fixed; inset: 5vh 5vw; z-index: 4; background: #111816; border: 1px solid var(--border); border-radius: 12px; padding: 18px; display: none; overflow: auto; box-shadow: 0 20px 90px #000b; }
+    .artifact-view.open { display: block; }
+    .artifact-view pre { white-space: pre-wrap; overflow-wrap: anywhere; color: #c8d8d0; line-height: 1.5; }
+    .artifact-view iframe { width: 100%; height: calc(90vh - 100px); border: 1px solid var(--border); border-radius: 8px; background: #0b1115; }
+    .mobile-context { display: none; }
+    @media (max-width: 980px) {
+      .layout { grid-template-columns: 210px minmax(0, 1fr); }
+      .main-grid { grid-template-columns: minmax(0, 1fr); }
+      .context-panel { border: 0; border-top: 1px solid var(--border); max-height: 38vh; }
+    }
+    @media (max-width: 680px) {
+      .layout { display: block; }
+      aside { position: sticky; top: 0; z-index: 2; padding: 9px 12px; display: grid; grid-template-columns: 1fr auto; align-items: center; }
+      .brand { padding: 0; }
+      #newAnalysis { padding: 8px; }
+      aside > .side-label, .session-list, .sidebar-footer { display: none; }
+      header { padding: 10px 14px; }
+      .context-panel { max-height: none; }
+      .repo-form { flex-direction: column; }
+      .repo-form .button { width: 100%; }
+      .chat { padding: 20px 14px; }
+      .composer { padding: 10px 14px 15px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <aside>
+      <div class="brand"><span class="logo">CU</span><span>Code Understanding<br>Assistant</span></div>
+      <button id="newAnalysis" class="button primary">＋ New analysis</button>
+      <div class="side-label">Recent analyses</div>
+      <div id="sessionList" class="session-list"></div>
+      <div class="sidebar-footer">
+        <button id="settingsButton" class="button ghost">Settings</button>
+        <div id="connection" class="connection"><span class="dot"></span>Checking LLM…</div>
+      </div>
+    </aside>
+    <main>
+      <header>
+        <strong id="headerTitle">New analysis</strong>
+        <div id="headerContext" class="context">Select a repository to get started</div>
+      </header>
+      <div class="main-grid">
+        <section class="chat-column">
+          <div id="chat" class="chat"></div>
+          <form id="composer" class="composer" hidden>
+            <div class="composer-inner">
+              <textarea id="question" placeholder="Ask anything about your selected codebase…" aria-label="Ask a question"></textarea>
+              <button class="button primary" type="submit">Send</button>
+            </div>
+            <div class="hint" style="max-width:850px;margin:6px auto 0">Enter to send · Shift + Enter for a new line</div>
+          </form>
+        </section>
+        <aside class="context-panel">
+          <section class="context-section">
+            <h3>Analysis context</h3>
+            <div id="repoContext" class="context-value">No repository selected</div>
+          </section>
+          <section id="moduleSection" class="context-section" hidden>
+            <h3>Choose a module or folder</h3>
+            <input id="moduleSearch" class="module-search" placeholder="Search modules or enter a path…">
+            <div id="moduleList" class="module-list"></div>
+            <button id="resolveModule" class="button" style="width:100%;margin-top:8px">Select this path</button>
+          </section>
+          <section id="scopeConfirmation" class="context-section" hidden>
+            <h3>Confirm analysis scope</h3>
+            <div class="scope-card">
+              <strong id="selectedScope"></strong>
+              <div id="selectedLanguageSummary" class="context-value" style="margin-top:7px"></div>
+              <div class="context-value" style="margin-top:8px">Only this selected folder or file will be analyzed. Related external references are searched selectively.</div>
+            </div>
+            <button id="confirmAnalysis" class="button primary" style="width:100%">Confirm and analyse</button>
+            <button id="changeScope" class="button ghost" style="width:100%;margin-top:6px">Change selection</button>
+          </section>
+          <section id="stagesSection" class="context-section" hidden>
+            <h3>Analysis progress</h3>
+            <div id="stageList" class="stage-list"></div>
+          </section>
+          <section id="artifactsSection" class="context-section" hidden>
+            <h3>Generated artifacts</h3>
+            <button id="graphVisualization" class="button primary" style="width:100%;margin-bottom:8px" hidden>Open interactive graph</button>
+            <div id="artifactList" class="artifact-list"></div>
+          </section>
+          <section id="setupNotice" class="context-section"></section>
+        </aside>
+      </div>
+    </main>
+  </div>
+  <div id="artifactView" class="artifact-view" role="dialog" aria-modal="true">
+    <button id="closeArtifact" class="button">Close</button>
+    <h3 id="artifactTitle"></h3>
+    <pre id="artifactContent"></pre>
+    <iframe id="artifactFrame" title="Interactive repository graph" sandbox="allow-scripts" hidden></iframe>
+  </div>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    const STAGE_TITLES = {
+      scope_validation: "Validate selected module",
+      language_detection: "Detect languages",
+      capability_routing: "Check capabilities and route",
+      analyzer_execution: "Run selected analyzer",
+      analyzer_fallback: "Try analyzer fallback",
+      cross_boundary_references: "Find cross-module references",
+      artifact_generation: "Generate scoped artifacts"
+    };
+    const ARTIFACT_TITLES = {
+      "CGC_REPORT.md": "Analysis report",
+      "analysis_manifest.json": "Analysis manifest",
+      "graph.json": "Scoped graph",
+      "dependency_graph.json": "Dependency graph",
+      "call_graph.json": "Call graph",
+      "symbols.json": "Symbols",
+      "external_dependencies.json": "External references",
+      "internal_dependencies.json": "Internal dependencies",
+      "language_analysis.json": "Language analysis",
+      "evidence.json": "Evidence",
+      "shared_graph.json": "Shared graph",
+      "merge_report.json": "Tool report",
+      "shared_graph.html": "Interactive graph view",
+      "index.html": "Artifact index"
+    };
+    let activeSession = null;
+    let discovery = null;
+    let llmReady = false;
+    let pollTimer = null;
+
+    async function api(url, options = {}) {
+      const response = await fetch(url, {
+        headers: { "Content-Type": "application/json" },
+        ...options
+      });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || `Request failed (${response.status})`);
+      return data;
+    }
+    function showError(message) {
+      const notice = document.createElement("div");
+      notice.className = "notice error";
+      notice.textContent = message;
+      $("chat").appendChild(notice);
+      notice.scrollIntoView({ block: "nearest" });
+    }
+    function addMessage(role, text) {
+      const card = document.createElement("article");
+      card.className = `message ${role}`;
+      const label = document.createElement("div");
+      label.className = "message-role";
+      label.textContent = role === "user" ? "You" : "Code Understanding Assistant";
+      const body = document.createElement("div");
+      body.className = "message-body";
+      body.textContent = text;
+      card.append(label, body);
+      $("chat").appendChild(card);
+      card.scrollIntoView({ block: "nearest" });
+    }
+    function showWelcome() {
+      $("chat").replaceChildren();
+      const box = document.createElement("div");
+      box.className = "welcome";
+      const eyebrow = document.createElement("div");
+      eyebrow.className = "eyebrow";
+      eyebrow.textContent = "Selective code intelligence";
+      const title = document.createElement("h1");
+      title.textContent = "Understand the code that matters.";
+      const text = document.createElement("p");
+      text.className = "muted";
+      text.textContent = "Explore a large codebase without analyzing everything. Start with a local repository path or GitHub URL; analysis will not begin until you choose and confirm a module.";
+      const form = document.createElement("form");
+      form.className = "repo-form";
+      const input = document.createElement("input");
+      input.id = "repositoryInput";
+      input.placeholder = "C:\\Projects\\apache-fineract or https://github.com/apache/fineract";
+      input.setAttribute("aria-label", "Repository path or URL");
+      const button = document.createElement("button");
+      button.className = "button primary";
+      button.textContent = "Explore repository";
+      form.append(input, button);
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        discoverRepository(input.value);
+      });
+      const hint = document.createElement("div");
+      hint.className = "hint";
+      hint.textContent = "Local folder paths are supported. GitHub repositories are cloned into the app's local repositories folder.";
+      box.append(eyebrow, title, text, form, hint);
+      $("chat").appendChild(box);
+      $("composer").hidden = true;
+      $("moduleSection").hidden = true;
+      $("stagesSection").hidden = true;
+      $("artifactsSection").hidden = true;
+      $("repoContext").textContent = "No repository selected";
+      $("headerTitle").textContent = "New analysis";
+      $("headerContext").textContent = "Discovery is lightweight; analysis requires module confirmation";
+    }
+    async function newAnalysis() {
+      try {
+        if (pollTimer) clearInterval(pollTimer);
+        activeSession = await api("/api/sessions", { method: "POST", body: "{}" });
+        discovery = null;
+        showWelcome();
+        await refreshSessions();
+      } catch (error) { showError(error.message); }
+    }
+    async function refreshSessions() {
+      try {
+        const data = await api("/api/sessions");
+        $("sessionList").replaceChildren();
+        data.sessions.forEach((session) => {
+          const button = document.createElement("button");
+          button.className = `session-item ${activeSession && session.id === activeSession.id ? "active" : ""}`;
+          button.textContent = session.selected_path || (session.discovery && session.discovery.repository) || "New analysis";
+          button.title = button.textContent;
+          button.addEventListener("click", () => loadSession(session.id));
+          $("sessionList").appendChild(button);
+        });
+      } catch (error) { showError(error.message); }
+    }
+    async function loadSession(id) {
+      try {
+        activeSession = await api(`/api/sessions/${id}`);
+        discovery = activeSession.discovery;
+        $("chat").replaceChildren();
+        const history = activeSession.history || [];
+        if (history.length) {
+          history.forEach((item) => addMessage(item.role, item.content));
+        } else {
+          addMessage(
+            "assistant",
+            activeSession.selected_path
+              ? `Resumed analysis for ${activeSession.selected_path}.`
+              : activeSession.repository
+                ? "Repository discovery is ready. Select a module to continue."
+                : "This session is ready for a repository."
+          );
+        }
+        renderSession();
+        await refreshSessions();
+        if (["queued", "running"].includes(activeSession.status)) startPolling();
+      } catch (error) { showError(error.message); }
+    }
+    async function discoverRepository(repository) {
+      if (!activeSession) await newAnalysis();
+      addMessage("user", repository);
+      addMessage("assistant", "I’ll inspect directory names and file types only. No analysis tool will run until you confirm a module.");
+      try {
+        activeSession = await api(`/api/sessions/${activeSession.id}/discover`, {
+          method: "POST", body: JSON.stringify({ repository })
+        });
+        discovery = activeSession.discovery;
+        renderSession();
+        addMessage("assistant", `I found ${discovery.modules.length} likely module folders and detected ${Object.keys(discovery.languages).join(", ") || "no recognized languages"}. Which module, folder, or source file would you like to understand?`);
+        await refreshSessions();
+      } catch (error) { showError(error.message); }
+    }
+    function renderModules(filter = "") {
+      const list = $("moduleList");
+      list.replaceChildren();
+      if (!discovery) return;
+      const normalized = filter.trim().toLowerCase();
+      const suggestions = discovery.modules.filter((item) =>
+        !normalized || item.path.toLowerCase().includes(normalized)
+      ).slice(0, 40);
+      suggestions.forEach((item) => {
+        const button = document.createElement("button");
+        button.className = "module-card";
+        button.textContent = `${item.path}${item.markers.length ? ` · ${item.markers.join(", ")}` : ""}`;
+        button.addEventListener("click", () => {
+          $("moduleSearch").value = item.path;
+          selectScope(item.path);
+        });
+        list.appendChild(button);
+      });
+      if (!suggestions.length) {
+        const empty = document.createElement("div");
+        empty.className = "hint";
+        empty.textContent = "No suggested folder matches. Enter an exact repository-relative path.";
+        list.appendChild(empty);
+      }
+    }
+    async function selectScope(selection) {
+      if (!activeSession || !selection.trim()) return;
+      try {
+        activeSession = await api(`/api/sessions/${activeSession.id}/select`, {
+          method: "POST", body: JSON.stringify({ selection })
+        });
+        renderSession();
+        addMessage("assistant", `Selected scope: ${activeSession.selected_path}\nDetected languages: ${Object.keys(activeSession.selected_languages || {}).join(", ") || "none detected"}.\n\nAnalysis will process only this folder or file. Cross-module reference checks are limited to imports and selected type names. Confirm below to start.`);
+      } catch (error) { showError(error.message); }
+    }
+    async function startAnalysis() {
+      if (!activeSession) return;
+      try {
+        activeSession = await api(`/api/sessions/${activeSession.id}/analyze`, {
+          method: "POST", body: JSON.stringify({ confirmed: true })
+        });
+        renderSession();
+        addMessage("user", `Confirm and analyze ${activeSession.selected_path}`);
+        addMessage("assistant", "Analysis started. The progress panel will update from backend stage events.");
+        startPolling();
+      } catch (error) { showError(error.message); }
+    }
+    function startPolling() {
+      if (pollTimer) clearInterval(pollTimer);
+      pollTimer = setInterval(async () => {
+        if (!activeSession) return;
+        try {
+          activeSession = await api(`/api/sessions/${activeSession.id}`);
+          renderSession();
+          if (!["queued", "running"].includes(activeSession.status)) {
+            clearInterval(pollTimer);
+            pollTimer = null;
+            await refreshSessions();
+          }
+        } catch (error) {
+          clearInterval(pollTimer);
+          pollTimer = null;
+          showError(error.message);
+        }
+      }, 1200);
+    }
+    function renderStages() {
+      const section = $("stagesSection");
+      const stages = activeSession && activeSession.stages;
+      section.hidden = !stages || !["queued", "running", "success", "partial", "failed"].includes(activeSession.status);
+      const list = $("stageList");
+      list.replaceChildren();
+      if (!stages) return;
+      Object.entries(STAGE_TITLES).forEach(([key, title]) => {
+        const stage = stages[key] || { status: "pending" };
+        const row = document.createElement("div");
+        row.className = "stage";
+        const name = document.createElement("span");
+        name.textContent = title;
+        const status = document.createElement("span");
+        status.className = stage.status;
+        status.textContent = stage.status;
+        row.append(name, status);
+        list.appendChild(row);
+        if (stage.tool) {
+          const detail = document.createElement("div");
+          detail.className = "hint";
+          detail.textContent = `${stage.tool}${stage.success === false ? " failed" : ""}`;
+          list.appendChild(detail);
+        }
+      });
+    }
+    function renderArtifacts() {
+      const section = $("artifactsSection");
+      const artifacts = activeSession && activeSession.artifacts;
+      section.hidden = !artifacts || !Object.keys(artifacts).length;
+      $("graphVisualization").hidden = !artifacts || !artifacts["shared_graph.html"];
+      const list = $("artifactList");
+      list.replaceChildren();
+      if (!artifacts) return;
+      Object.keys(artifacts).forEach((name) => {
+        const button = document.createElement("button");
+        button.className = "artifact-button";
+        button.textContent = ARTIFACT_TITLES[name] || name;
+        button.addEventListener("click", () => viewArtifact(name));
+        list.appendChild(button);
+      });
+    }
+    async function viewArtifact(name) {
+      try {
+        const url = `/api/sessions/${activeSession.id}/artifacts/${encodeURIComponent(name)}`;
+        if (name === "shared_graph.html") {
+          $("artifactTitle").textContent = ARTIFACT_TITLES[name];
+          $("artifactContent").hidden = true;
+          $("artifactFrame").hidden = false;
+          $("artifactFrame").src = url;
+          $("artifactView").classList.add("open");
+          return;
+        }
+        $("artifactFrame").hidden = true;
+        $("artifactFrame").src = "about:blank";
+        $("artifactContent").hidden = false;
+        const response = await fetch(url);
+        if (!response.ok) throw new Error("Could not load this artifact.");
+        const text = await response.text();
+        $("artifactTitle").textContent = ARTIFACT_TITLES[name] || name;
+        $("artifactContent").textContent = text;
+        $("artifactView").classList.add("open");
+      } catch (error) { showError(error.message); }
+    }
+    function renderSession() {
+      if (!activeSession) return showWelcome();
+      const repo = activeSession.discovery && activeSession.discovery.repository;
+      $("headerTitle").textContent = activeSession.selected_path || repo || "New analysis";
+      $("headerContext").textContent = activeSession.status === "running" ? "Analysis in progress" : activeSession.status;
+      $("repoContext").textContent = activeSession.repository || "No repository selected";
+      $("moduleSection").hidden = !activeSession.discovery || Boolean(activeSession.selected_path);
+      $("scopeConfirmation").hidden = !activeSession.selected_path || activeSession.status !== "scope_selected";
+      if (activeSession.selected_path) {
+        $("selectedScope").textContent = activeSession.selected_path;
+        const languages = activeSession.selected_languages || {};
+        $("selectedLanguageSummary").textContent = `Languages: ${Object.entries(languages).map(([name, count]) => `${name} (${count})`).join(", ") || "none detected"}`;
+      }
+      if (!activeSession.selected_path && activeSession.discovery) renderModules($("moduleSearch").value);
+      renderStages();
+      renderArtifacts();
+      $("composer").hidden = !["success", "partial"].includes(activeSession.status);
+      if (activeSession.error) showError(activeSession.error);
+      if (activeSession.status === "success" || activeSession.status === "partial") {
+        $("headerContext").textContent = `${activeSession.status} · ${activeSession.analysis_duration_seconds || 0}s`;
+      }
+    }
+    async function askQuestion(question) {
+      if (!activeSession || !question.trim()) return;
+      addMessage("user", question);
+      $("question").value = "";
+      try {
+        const result = await api(`/api/sessions/${activeSession.id}/ask`, {
+          method: "POST", body: JSON.stringify({ question })
+        });
+        addMessage("assistant", result.answer);
+      } catch (error) { showError(error.message); }
+    }
+    $("newAnalysis").addEventListener("click", newAnalysis);
+    $("resolveModule").addEventListener("click", () => selectScope($("moduleSearch").value));
+    $("confirmAnalysis").addEventListener("click", startAnalysis);
+    $("graphVisualization").addEventListener("click", () => viewArtifact("shared_graph.html"));
+    $("changeScope").addEventListener("click", async () => {
+      if (!activeSession) return;
+      try {
+        activeSession = await api(`/api/sessions/${activeSession.id}/clear-selection`, {
+          method: "POST", body: "{}"
+        });
+        renderSession();
+      } catch (error) { showError(error.message); }
+    });
+    $("moduleSearch").addEventListener("input", () => renderModules($("moduleSearch").value));
+    $("settingsButton").addEventListener("click", () => {
+      const panel = $("setupNotice");
+      panel.replaceChildren();
+      api("/api/config").then((data) => {
+        const title = document.createElement("h3");
+        title.textContent = "LLM connection";
+        const status = document.createElement("div");
+        status.className = data.llm.configured ? "context-value" : "notice";
+        status.textContent = data.llm.configured
+          ? `${data.llm.provider} · ${data.llm.model}`
+          : data.setup_instructions;
+        panel.append(title, status);
+      }).catch((error) => { panel.textContent = error.message; });
+    });
+    $("composer").addEventListener("submit", (event) => {
+      event.preventDefault();
+      askQuestion($("question").value);
+    });
+    $("question").addEventListener("keydown", (event) => {
+      if (event.key === "Enter" && !event.shiftKey) {
+        event.preventDefault();
+        $("composer").requestSubmit();
+      }
+    });
+    function closeArtifact() {
+      $("artifactView").classList.remove("open");
+      $("artifactFrame").src = "about:blank";
+    }
+    $("closeArtifact").addEventListener("click", closeArtifact);
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeArtifact();
+    });
+
+    async function initialize() {
+      showWelcome();
+      try {
+        const config = await api("/api/config");
+        llmReady = config.llm.configured;
+        $("connection").innerHTML = "";
+        const dot = document.createElement("span");
+        dot.className = `dot ${llmReady ? "online" : ""}`;
+        $("connection").append(dot, document.createTextNode(llmReady
+          ? `${config.llm.provider} connected`
+          : "LLM not configured"));
+        if (!llmReady) {
+          $("setupNotice").className = "notice";
+          $("setupNotice").textContent = config.setup_instructions;
+        }
+      } catch (error) { $("connection").textContent = error.message; }
+      await refreshSessions();
+      let data;
+      try {
+        data = await api("/api/sessions");
+      } catch (error) {
+        showError(error.message);
+        return;
+      }
+      if (data.sessions.length) {
+        await loadSession(data.sessions[0].id);
+      } else {
+        await newAnalysis();
+      }
+    }
+    initialize();
+  </script>
+</body>
+</html>

@@ -157,10 +157,20 @@ class GraphLoader:
 
         # --- 4. Load .graphify_root (optional) ---
         if self.root_path.exists():
-            self.project_root = self.root_path.read_text(encoding="utf-8").strip()
-            print(f"[GraphLoader] Project root: {self.project_root}")
+            stored_root = pathlib.Path(
+                self.root_path.read_text(encoding="utf-8").strip()
+            )
+            if stored_root.is_dir():
+                self.project_root = str(stored_root)
+            else:
+                candidate = self.base_dir.parent
+                self.project_root = str(candidate) if candidate.is_dir() else None
+        elif self.base_dir.parent.is_dir():
+            self.project_root = str(self.base_dir.parent)
         else:
             self.project_root = None
+        if self.project_root:
+            print(f"[GraphLoader] Project root: {self.project_root}")
 
         return self
 

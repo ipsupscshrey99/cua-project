@@ -6,6 +6,7 @@ import queue
 import shutil
 import subprocess
 import sys
+import tempfile
 import threading
 import time
 from dataclasses import dataclass
@@ -22,11 +23,15 @@ LANGUAGE_EXTENSIONS = {
     ".py": "python", ".pyi": "python",
     ".js": "javascript", ".jsx": "javascript", ".mjs": "javascript", ".cjs": "javascript",
     ".ts": "typescript", ".tsx": "typescript", ".mts": "typescript", ".cts": "typescript",
+    ".cbl": "cobol", ".cob": "cobol", ".cobol": "cobol", ".cpy": "cobol",
+    ".jcl": "jcl", ".cntl": "jcl", ".prc": "jcl", ".proc": "jcl", ".job": "jcl",
 }
 PROJECT_MARKERS = {
     "python": ("pyproject.toml", "setup.py", "setup.cfg", "requirements.txt", "Pipfile"),
     "javascript": ("package.json", "jsconfig.json"),
     "typescript": ("package.json", "tsconfig.json"),
+    "cobol": ("zapp.yaml", "zapp.yml", "zapp.json"),
+    "jcl": ("zapp.yaml", "zapp.yml", "zapp.json"),
 }
 
 
@@ -40,7 +45,72 @@ SERVER_REGISTRY: Dict[str, ServerConfig] = {
     "python": ServerConfig("pyright", ("pyright-langserver", "--stdio")),
     "javascript": ServerConfig("typescript-language-server", ("typescript-language-server", "--stdio")),
     "typescript": ServerConfig("typescript-language-server", ("typescript-language-server", "--stdio")),
+    # IBM Z Open Editor servers are discovered dynamically from the installed VS Code extension.
 }
+
+
+def _ibm_zopeneditor_config(language: str) -> Optional[ServerConfig]:
+    """Build a direct Java launch command for IBM Z Open Editor's bundled LSP."""
+    if language not in {"cobol", "jcl"}:
+        return None
+    java = shutil.which("java")
+    if not java:
+        java_home = os.environ.get("JAVA_HOME")
+        if java_home:
+            candidate = Path(java_home) / "bin" / ("java.exe" if os.name == "nt" else "java")
+            if candidate.is_file():
+                java = str(candidate)
+    if not java:
+        bundled_java = Path(__file__).resolve().parents[1] / ".tools" / "java"
+        candidates = list(bundled_java.glob("*/bin/java.exe" if os.name == "nt" else "*/bin/java"))
+        if candidates:
+            java = str(candidates[0])
+    if not java:
+        return None
+
+    roots = []
+    if os.environ.get("VSCODE_EXTENSIONS"):
+        roots.append(Path(os.environ["VSCODE_EXTENSIONS"]))
+    roots.append(Path(__file__).resolve().parents[1] / ".tools" / "vscode-extensions")
+    home = Path.home()
+    roots.extend([
+        home / ".vscode" / "extensions",
+        home / ".vscode-insiders" / "extensions",
+        home / ".vscode-server" / "extensions",
+    ])
+    extension_dirs = []
+    for root in roots:
+        if root.is_dir():
+            extension_dirs.extend(root.glob("ibm.zopeneditor-*"))
+    extension_dirs.sort(key=lambda path: path.stat().st_mtime, reverse=True)
+    for extension in extension_dirs:
+        server_dir = extension / "language-server"
+        plugins = server_dir / "plugins"
+        launchers = sorted(plugins.glob("org.eclipse.equinox.launcher_*.jar"))
+        configs = sorted(server_dir.glob(f"{language}_config_*"))
+        if not launchers or not configs:
+            continue
+        platform = {"win32": "win", "darwin": "mac", "linux": "linux"}.get(sys.platform)
+        config = next((item for item in configs if platform and item.name.endswith(platform)), configs[0])
+        config_text = (config / "config.ini").read_text(encoding="utf-8", errors="replace")
+        application = next((line.partition("=")[2].strip() for line in config_text.splitlines()
+                            if line.startswith("eclipse.application=")), None)
+        product = next((line.partition("=")[2].strip() for line in config_text.splitlines()
+                        if line.startswith("eclipse.product=")), None)
+        if not application or not product:
+            continue
+        command = (
+            java,
+            "-Dosgi.bundles.defaultStartLevel=4",
+            f"-Declipse.application={application}",
+            f"-Declipse.product={product}",
+            "-Xmx1024m",
+            "-jar", str(launchers[-1]),
+            "-configuration", str(config),
+            "-data", str(Path(tempfile.mkdtemp(prefix=f"lsp-{language}-"))),
+        )
+        return ServerConfig(f"ibm-zopeneditor-{language}", command)
+    return None
 
 
 class LspError(RuntimeError):
@@ -116,10 +186,17 @@ def _read_frame(stream: Any) -> Optional[Dict[str, Any]]:
 class LspClient:
     """Small synchronous JSON-RPC/LSP client backed by a child process."""
 
-    def __init__(self, command: Iterable[str], workspace_root: Path, timeout: float = 30.0):
+    def __init__(
+        self,
+        command: Iterable[str],
+        workspace_root: Path,
+        timeout: float = 30.0,
+        initialization_options: Optional[Mapping[str, Any]] = None,
+    ):
         self.command = tuple(command)
         self.workspace_root = workspace_root.resolve()
         self.timeout = timeout
+        self.initialization_options = dict(initialization_options or {})
         self.process: Optional[subprocess.Popen[bytes]] = None
         self.messages: queue.Queue[Any] = queue.Queue()
         self.diagnostics: Dict[str, List[Dict[str, Any]]] = {}
@@ -166,6 +243,7 @@ class LspClient:
             "rootUri": root_uri,
             "rootPath": str(self.workspace_root),
             "workspaceFolders": [{"uri": root_uri, "name": self.workspace_root.name}],
+            "initializationOptions": self.initialization_options,
             "capabilities": {
                 "workspace": {"workspaceFolders": True, "configuration": True},
                 "textDocument": {
@@ -403,7 +481,17 @@ def _analyze_language(
 ) -> Tuple[Dict[str, Any], Dict[str, Any]]:
     detected = detect_languages(root).get(language, {})
     files = detected.get("files", [])
-    client = LspClient(config.command, root, timeout)
+    initialization_options: Dict[str, Any] = {}
+    if language == "cobol" and config.name.startswith("ibm-zopeneditor"):
+        # IBM's COBOL server dereferences these options during initialize. VS Code supplies
+        # them through its extension client, so direct LSP clients must send them explicitly.
+        initialization_options = {
+            "enableUnreachableCodeWarnings": True,
+            "publishDiagnostics": True,
+            "includeFileExtensions": [".cpy", ".copybook", ".copy", ".cobcopy"],
+            "compilerOptions": "",
+        }
+    client = LspClient(config.command, root, timeout, initialization_options)
     nodes: List[Dict[str, Any]] = []
     edges: List[Dict[str, Any]] = []
     symbols_by_uri: Dict[str, List[Dict[str, Any]]] = {}
@@ -607,7 +695,7 @@ def run_lsp_analysis(
     overrides = {key.casefold(): value for key, value in (server_overrides or {}).items()}
 
     for language, details in detected.items():
-        config = SERVER_REGISTRY.get(language)
+        config = SERVER_REGISTRY.get(language) or _ibm_zopeneditor_config(language)
         if config is None:
             unsupported.append({"language": language, "file_count": details["file_count"], "reason": "No language server is registered"})
             continue

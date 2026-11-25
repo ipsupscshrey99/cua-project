@@ -50,6 +50,9 @@ unmatched records.
 - Python with Pyright: real-server integration and the full combined pipeline were verified.
 - JavaScript and TypeScript: `typescript-language-server` is registered but was not installed or
   tested. Node.js/npm and the server are still needed to verify those languages.
+- COBOL and JCL: the analyzer now detects these file types and can launch IBM Z Open Editor's
+  bundled servers. The setup script installs Java 21 and the extension under `.tools/`; execution
+  against a real legacy repository has not yet been verified.
 - Pyright reported one diagnostic. Its severity and whether it indicates a sample-code defect have
   not been investigated.
 - LSP is optional and disabled by default. Pyright is installed separately from the project's
