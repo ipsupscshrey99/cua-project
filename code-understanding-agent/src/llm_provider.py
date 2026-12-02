@@ -1,12 +1,14 @@
-"""Configurable OpenAI-compatible and Ollama chat-completion client."""
+"""Configurable OpenAI-compatible, Gemini, and Ollama chat-completion client."""
 
 import json
+import math
 import os
 import urllib.error
 import urllib.request
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Dict, List, Optional
+from urllib.parse import urlsplit
 
 
 DEFAULT_BASE_URLS = {
@@ -14,6 +16,7 @@ DEFAULT_BASE_URLS = {
     "ollama": "http://localhost:11434/v1",
     "gemini": "https://generativelanguage.googleapis.com/v1beta/openai",
 }
+SUPPORTED_PROVIDERS = {"openai", "openai-compatible", "gemini", "ollama"}
 
 
 @dataclass(frozen=True)
@@ -22,14 +25,45 @@ class LLMConfig:
     model: str
     base_url: str
     api_key: Optional[str]
+    temperature: float = 0.2
+    max_tokens: int = 4096
+    timeout: float = 120.0
+
+    def configuration_error(self) -> Optional[str]:
+        if self.provider not in SUPPORTED_PROVIDERS:
+            if not self.provider:
+                return f"LLM is not configured. {llm_setup_instructions()}"
+            return (
+                f"Unsupported LLM_PROVIDER '{self.provider}'. Use openai, "
+                "openai-compatible, gemini, or ollama."
+            )
+        if not self.model:
+            return "LLM_MODEL is required."
+        if not self.base_url:
+            return "LLM_BASE_URL is required for the selected provider."
+        try:
+            parsed_url = urlsplit(self.base_url)
+        except ValueError:
+            return "LLM_BASE_URL must be a valid absolute HTTP or HTTPS URL."
+        if parsed_url.scheme not in {"http", "https"} or not parsed_url.netloc:
+            return "LLM_BASE_URL must be an absolute HTTP or HTTPS URL."
+        if self.provider != "ollama" and not self.api_key:
+            return f"LLM API key is missing. {llm_setup_instructions()}"
+        if not math.isfinite(self.temperature) or not 0 <= self.temperature <= 2:
+            return "LLM_TEMPERATURE must be between 0 and 2."
+        if self.max_tokens < 1:
+            return "LLM_MAX_TOKENS must be a positive integer."
+        if not math.isfinite(self.timeout) or self.timeout <= 0:
+            return "LLM_TIMEOUT must be greater than zero."
+        return None
 
     def public_status(self) -> Dict[str, Any]:
+        configuration_error = self.configuration_error()
         return {
-            "configured": bool(self.model and (self.api_key or self.provider == "ollama")),
+            "configured": configuration_error is None,
             "provider": self.provider or None,
             "model": self.model or None,
-            "base_url": self.base_url or None,
-            "api_key_configured": bool(self.api_key),
+            "configuration_error": configuration_error,
         }
 
 
@@ -56,7 +90,21 @@ def load_llm_config(project_root: Optional[Path] = None) -> LLMConfig:
     model = setting("LLM_MODEL")
     base_url = setting("LLM_BASE_URL", DEFAULT_BASE_URLS.get(provider, "")).rstrip("/")
     api_key = setting("LLM_API_KEY") or None
-    return LLMConfig(provider, model, base_url, api_key)
+    try:
+        temperature = float(setting("LLM_TEMPERATURE", "0.2"))
+        max_tokens = int(setting("LLM_MAX_TOKENS", "4096"))
+        timeout = float(setting("LLM_TIMEOUT", "120"))
+    except ValueError as error:
+        raise ValueError(
+            "LLM_TEMPERATURE, LLM_MAX_TOKENS, and LLM_TIMEOUT must be numeric values."
+        ) from error
+    config = LLMConfig(provider, model, base_url, api_key, temperature, max_tokens, timeout)
+    configuration_error = config.configuration_error()
+    if configuration_error and configuration_error.startswith(
+        ("LLM_TEMPERATURE", "LLM_MAX_TOKENS", "LLM_TIMEOUT")
+    ):
+        raise ValueError(configuration_error)
+    return config
 
 
 def llm_setup_instructions() -> str:
@@ -72,16 +120,14 @@ def complete_chat(
     system_prompt: str,
     user_prompt: str,
     history: Optional[List[Dict[str, str]]] = None,
-    timeout: float = 120.0,
+    timeout: Optional[float] = None,
 ) -> str:
-    if not config.model or not config.base_url:
-        raise RuntimeError(f"LLM is not configured. {llm_setup_instructions()}")
-    if config.provider != "ollama" and not config.api_key:
-        raise RuntimeError(f"LLM API key is missing. {llm_setup_instructions()}")
-    if config.provider not in {"openai", "openai-compatible", "gemini", "ollama"}:
-        raise RuntimeError(
-            f"Unsupported LLM_PROVIDER '{config.provider}'. Use openai, openai-compatible, gemini, or ollama."
-        )
+    configuration_error = config.configuration_error()
+    if configuration_error:
+        raise RuntimeError(configuration_error)
+    effective_timeout = config.timeout if timeout is None else timeout
+    if not math.isfinite(effective_timeout) or effective_timeout <= 0:
+        raise RuntimeError("LLM request timeout must be greater than zero.")
 
     messages = [{"role": "system", "content": system_prompt}]
     for item in (history or [])[-8:]:
@@ -93,7 +139,8 @@ def complete_chat(
     payload = json.dumps({
         "model": config.model,
         "messages": messages,
-        "temperature": 0.2,
+        "temperature": config.temperature,
+        "max_tokens": config.max_tokens,
     }).encode("utf-8")
     headers = {"Content-Type": "application/json"}
     if config.api_key:
@@ -105,11 +152,31 @@ def complete_chat(
         method="POST",
     )
     try:
-        with urllib.request.urlopen(request, timeout=timeout) as response:
+        with urllib.request.urlopen(
+            request, timeout=effective_timeout
+        ) as response:
             result = json.loads(response.read().decode("utf-8"))
     except urllib.error.HTTPError as error:
-        raise RuntimeError(f"LLM provider returned HTTP {error.code}. Check provider settings.") from error
+        if error.code in {401, 403}:
+            detail = "The LLM provider rejected the API key. Check LLM_API_KEY."
+        elif error.code == 404:
+            detail = "The LLM model or endpoint was not found. Check LLM_MODEL and LLM_BASE_URL."
+        elif error.code == 429:
+            detail = "The LLM provider rate limit was reached. Wait briefly and try again."
+        elif error.code in {400, 413}:
+            detail = (
+                "The LLM request was rejected. Verify the model and context window, "
+                "or ask a narrower question."
+            )
+        else:
+            detail = f"LLM provider returned HTTP {error.code}. Check provider settings."
+        raise RuntimeError(detail) from error
     except urllib.error.URLError as error:
+        if config.provider == "ollama":
+            raise RuntimeError(
+                f"Could not connect to Ollama at {urlsplit(config.base_url).hostname or config.base_url}. "
+                "Start Ollama and verify the configured model is available."
+            ) from error
         raise RuntimeError(f"Could not connect to the configured LLM provider: {error.reason}") from error
     except (TimeoutError, json.JSONDecodeError) as error:
         raise RuntimeError(f"LLM provider response was invalid or timed out: {error}") from error

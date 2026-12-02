@@ -5,6 +5,7 @@ import json
 import os
 import sys
 import tempfile
+import threading
 import time
 from pathlib import Path
 from typing import Any, Dict, List, Mapping, Optional
@@ -20,6 +21,7 @@ except ImportError:  # pragma: no cover
     McpError = Exception
 
 from .graphify_client import run_graphify_analysis
+from .analysis_runtime import AnalysisCancelled, raise_if_cancelled
 from .entry_points import detect_python_entry_points
 from .shared_graph import (
     merge_normalized_graphs,
@@ -32,6 +34,7 @@ from .shared_graph import (
 )
 from .lsp_analyzer import run_lsp_analysis
 from .language_detector import detect_repository_languages, DetectionReport
+from .language_support import LEGACY_LANGUAGE_EXTENSIONS
 from .capability_registry import CapabilityRegistry
 from .routing_engine import RoutingPlan, RoutingPolicy, create_routing_plan
 from .visualizer import (
@@ -108,27 +111,40 @@ async def _call_tool(session: ClientSession, name: str, arguments: Dict[str, Any
     return _decode_tool_result(result)
 
 
-async def _wait_for_index(session: ClientSession, job_id: str, timeout: int) -> Dict[str, Any]:
+async def _wait_for_index(
+    session: ClientSession,
+    job_id: str,
+    timeout: int,
+    cancel_event: Optional[threading.Event] = None,
+) -> Dict[str, Any]:
     deadline = time.monotonic() + timeout
+    poll_interval = 0.15
     while time.monotonic() < deadline:
+        raise_if_cancelled(cancel_event)
         remaining = deadline - time.monotonic()
         try:
             response = await asyncio.wait_for(
                 _call_tool(session, "check_job_status", {"job_id": job_id}),
-                timeout=remaining,
+                timeout=min(remaining, 1.0),
             )
         except asyncio.TimeoutError as error:
-            raise TimeoutError(
-                f"CodeGraphContext indexing exceeded {timeout} seconds while waiting for job status"
-            ) from error
+            raise_if_cancelled(cancel_event)
+            if time.monotonic() >= deadline:
+                raise TimeoutError(
+                    f"CodeGraphContext indexing exceeded {timeout} seconds while waiting for job status"
+                ) from error
+            await asyncio.sleep(poll_interval)
+            continue
         job = response.get("job", response)
         status = job.get("status")
         if status == "completed":
+            raise_if_cancelled(cancel_event)
             return job
         if status in {"failed", "cancelled", "not_found"}:
             errors = job.get("errors", [])
             raise RuntimeError(f"CodeGraphContext indexing {status}: {errors or job}")
-        await asyncio.sleep(JOB_POLL_INTERVAL_SECONDS)
+        await asyncio.sleep(poll_interval)
+        poll_interval = min(JOB_POLL_INTERVAL_SECONDS, poll_interval * 1.8)
 
     raise TimeoutError(f"CodeGraphContext indexing exceeded {timeout} seconds")
 
@@ -312,7 +328,9 @@ async def _analyze_with_mcp(
     source_branch: Optional[str],
     job_timeout_seconds: int = DEFAULT_JOB_TIMEOUT_SECONDS,
     max_nodes: int = 100_000,
+    cancel_event: Optional[threading.Event] = None,
 ) -> List[Path]:
+    raise_if_cancelled(cancel_event)
     with tempfile.TemporaryDirectory(prefix="code-understanding-") as temporary_db:
         db_path = Path(temporary_db) / "codegraphcontext.db"
         env = os.environ.copy()
@@ -355,6 +373,7 @@ async def _analyze_with_mcp(
         async with stdio_client(server) as (read_stream, write_stream):
             async with ClientSession(read_stream, write_stream) as session:
                 await session.initialize()
+                raise_if_cancelled(cancel_event)
                 tool_names = {tool.name for tool in (await session.list_tools()).tools}
                 required_tools = {
                     "add_code_to_graph",
@@ -373,11 +392,15 @@ async def _analyze_with_mcp(
                     "add_code_to_graph",
                     {"repo_path": str(repository), "is_dependency": False},
                 )
+                raise_if_cancelled(cancel_event)
                 job_id = index_result.get("job_id")
                 if not job_id:
                     raise RuntimeError(f"Index tool did not return a job ID: {index_result}")
-                job = await _wait_for_index(session, str(job_id), job_timeout_seconds)
+                job = await _wait_for_index(
+                    session, str(job_id), job_timeout_seconds, cancel_event
+                )
 
+                raise_if_cancelled(cancel_event)
                 edges = []
                 nodes = []
                 nodes_truncated = False
@@ -385,12 +408,17 @@ async def _analyze_with_mcp(
                 total_call_edge_count = 0
                 query_errors: List[str] = []
                 try:
-                    edges = await _query_edges(session, max_edges)
-                    nodes, nodes_truncated = await _query_nodes(session, max_nodes)
-                    total_edge_count = await _count_edges(session)
-                    total_call_edge_count = await _count_edges(session, calls_only=True)
+                    edges, (nodes, nodes_truncated), total_edge_count, total_call_edge_count = (
+                        await asyncio.gather(
+                            _query_edges(session, max_edges),
+                            _query_nodes(session, max_nodes),
+                            _count_edges(session),
+                            _count_edges(session, calls_only=True),
+                        )
+                    )
                 except (RuntimeError, TimeoutError, OSError, ValueError) as error:
                     query_errors.append(str(error))
+                raise_if_cancelled(cancel_event)
                 call_edges = [
                     edge for edge in edges
                     if str(edge.get("relation", "")).casefold()
@@ -475,6 +503,7 @@ async def _analyze_with_mcp(
                     encoding="utf-8",
                 )
 
+                raise_if_cancelled(cancel_event)
                 report = await _call_tool(
                     session,
                     "generate_report",
@@ -536,6 +565,86 @@ async def _analyze_with_mcp(
     return [*artifacts.values(), manifest_path, index_path]
 
 
+def aggregate_analyzer_execution_status(
+    tool_status: Dict[str, Any],
+    selected_analyzers: Optional[List[str]] = None,
+) -> Dict[str, Any]:
+    """Aggregate CodeGraphContext, Graphify, and LSP statuses without overwriting primary results."""
+    analyzers: Dict[str, Dict[str, Any]] = {}
+    tracked = ("CodeGraphContext", "Graphify", "LSP")
+    selected_set = set(selected_analyzers) if selected_analyzers is not None else None
+
+    for name in tracked:
+        entry = tool_status.get(name)
+        if not isinstance(entry, dict):
+            continue
+        is_skipped = bool(entry.get("skipped"))
+        is_unavailable = bool(entry.get("unavailable"))
+        success = entry.get("success")
+        state = entry.get("state")
+        if is_skipped:
+            normalized_state = "skipped"
+        elif is_unavailable:
+            normalized_state = "unavailable"
+        elif success is True and state == "partial":
+            normalized_state = "partial_success"
+        elif success is True:
+            normalized_state = "success"
+        else:
+            normalized_state = "failed"
+        analyzers[name] = {
+            "status": normalized_state,
+            "success": bool(success) if success is not None else False,
+            "skipped": is_skipped,
+            "unavailable": is_unavailable,
+            "reason": entry.get("reason") or entry.get("error"),
+        }
+
+    primary_names = ("CodeGraphContext", "Graphify")
+    optional_names = ("LSP",)
+
+    def _is_active(name: str) -> bool:
+        if name not in analyzers:
+            return False
+        if selected_set is not None and name not in selected_set:
+            return False
+        return not analyzers[name]["skipped"] and not analyzers[name]["unavailable"]
+
+    primary_active = [name for name in primary_names if _is_active(name)]
+    optional_active = [name for name in optional_names if _is_active(name)]
+
+    primary_succeeded = any(analyzers[name]["success"] for name in primary_active)
+    primary_failed = any(not analyzers[name]["success"] for name in primary_active)
+    optional_succeeded = any(analyzers[name]["success"] for name in optional_active)
+    optional_failed = any(
+        not analyzers[name]["success"] or analyzers[name]["status"] == "partial_success"
+        for name in optional_active
+    )
+
+    selected_entries = [
+        analyzers[name]
+        for name in (selected_analyzers or tracked)
+        if name in analyzers
+    ]
+    all_skipped = bool(selected_entries) and all(item["skipped"] for item in selected_entries)
+
+    if primary_succeeded and not primary_failed:
+        overall = "partial_success" if optional_failed else "success"
+    elif primary_succeeded and primary_failed:
+        overall = "partial_success"
+    elif all_skipped:
+        overall = "skipped"
+    elif optional_succeeded:
+        overall = "partial_success" if (primary_failed or optional_failed) else "success"
+    else:
+        overall = "failed"
+
+    return {
+        "status": overall,
+        "analyzers": analyzers,
+    }
+
+
 def analyze_repository(
     repository: Path,
     output_dir: Path,
@@ -543,15 +652,19 @@ def analyze_repository(
     max_edges: int = 2000,
     source_url: Optional[str] = None,
     source_branch: Optional[str] = None,
-    lsp_enabled: bool = False,
+    lsp_enabled: bool = True,
     lsp_servers: Optional[Mapping[str, str]] = None,
     lsp_timeout: float = 30.0,
+    lsp_workspace_root: Optional[Path] = None,
+    lsp_selected_files: Optional[List[Path]] = None,
     routing_policy: str = "selective",
     required_capabilities: Optional[List[str]] = None,
     dry_run: bool = False,
     routing_plan: Optional[RoutingPlan] = None,
     execution_callbacks: Optional[Dict[str, Any]] = None,
     cgc_timeout: int = DEFAULT_JOB_TIMEOUT_SECONDS,
+    legacy_integration_enabled: bool = True,
+    cancel_event: Optional[threading.Event] = None,
 ) -> List[Path]:
     repository = repository.expanduser().resolve()
     if not repository.is_dir():
@@ -630,6 +743,7 @@ def analyze_repository(
 
     # Execute CodeGraphContext ONLY if selected
     if "CodeGraphContext" in plan.selected_analyzers:
+        raise_if_cancelled(cancel_event)
         if execution_callbacks and "on_start" in execution_callbacks:
             execution_callbacks["on_start"]("CodeGraphContext")
         started = time.monotonic()
@@ -638,6 +752,7 @@ def analyze_repository(
                 _analyze_with_mcp(
                     repository, output_dir, database, max_edges, source_url, source_branch,
                     job_timeout_seconds=cgc_timeout,
+                    cancel_event=cancel_event,
                 )
             ))
             cgc_path = output_dir / "codegraphcontext_graph.json"
@@ -655,6 +770,8 @@ def analyze_repository(
                 "exported_edge_count": len(cgc_data.get("edges", [])),
                 "truncated": bool(cgc_data.get("truncated", False)),
             }
+        except AnalysisCancelled:
+            raise
         except Exception as error:
             stages["codegraphcontext"] = time.monotonic() - started
             tool_status["CodeGraphContext"] = {"success": False, "state": "failed", "error": _format_error(error)}
@@ -672,12 +789,15 @@ def analyze_repository(
 
     # Execute Graphify ONLY if selected
     if "Graphify" in plan.selected_analyzers:
+        raise_if_cancelled(cancel_event)
         if execution_callbacks and "on_start" in execution_callbacks:
             execution_callbacks["on_start"]("Graphify")
         started = time.monotonic()
         graphify_result = None
         try:
-            graphify_result = run_graphify_analysis(repository, output_dir, force=True)
+            graphify_result = run_graphify_analysis(
+                repository, output_dir, force=True, cancel_event=cancel_event
+            )
             raw_graph = graphify_result["graph"]
             raw_counts["Graphify"] = {
                 "nodes": len(raw_graph["nodes"]),
@@ -692,6 +812,8 @@ def analyze_repository(
                 "graph_path": str(graphify_result["graph_path"]),
                 "analysis_path": str(graphify_result["analysis_path"]) if graphify_result.get("analysis_path") else None,
             }
+        except AnalysisCancelled:
+            raise
         except Exception as error:
             stages["graphify"] = time.monotonic() - started
             tool_status["Graphify"] = {"success": False, "state": "failed", "error": _format_error(error)}
@@ -711,11 +833,18 @@ def analyze_repository(
 
     # Execute LSP ONLY if selected
     if "LSP" in plan.selected_analyzers:
+        raise_if_cancelled(cancel_event)
         if execution_callbacks and "on_start" in execution_callbacks:
             execution_callbacks["on_start"]("LSP")
         started = time.monotonic()
         try:
-            lsp_result = run_lsp_analysis(repository, lsp_servers, lsp_timeout)
+            lsp_result = run_lsp_analysis(
+                (lsp_workspace_root or repository).expanduser().resolve(),
+                lsp_servers,
+                lsp_timeout,
+                selected_files=lsp_selected_files,
+                cancel_event=cancel_event,
+            )
             lsp_report["detected_languages"] = lsp_result.get("detected_languages", {})
             lsp_report["unsupported_languages"] = lsp_result.get("unsupported_languages", [])
             for source, status in lsp_result.get("tool_status", {}).items():
@@ -729,13 +858,54 @@ def analyze_repository(
                 try:
                     normalized[source] = normalize_lsp(lsp_data, repository, source)
                     status["normalization_success"] = True
+                except AnalysisCancelled:
+                    raise
                 except Exception as error:
                     status["normalization_success"] = False
                     status["normalization_error"] = str(error)
-            tool_status["LSP"] = {
-                "success": any(s.get("success") for s in lsp_result.get("tool_status", {}).values()) if lsp_result.get("tool_status") else True,
-                "state": "success",
+            lsp_source_status = {
+                source: status for source, status in tool_status.items()
+                if source.startswith("LSP:")
             }
+            if lsp_result.get("status") == "skipped":
+                lsp_report["status"] = "skipped"
+                lsp_report["reason"] = lsp_result.get(
+                    "reason", "No configured LSP servers for selected file languages"
+                )
+                lsp_report["selected_file_count"] = lsp_result.get("selected_file_count", 0)
+                lsp_report["detected_selected_languages"] = lsp_result.get(
+                    "detected_selected_languages", {}
+                )
+                tool_status["LSP"] = {
+                    "success": True,
+                    "skipped": True,
+                    "state": "skipped",
+                    "reason": lsp_report["reason"],
+                    "selected_file_count": lsp_report["selected_file_count"],
+                    "detected_selected_languages": lsp_report["detected_selected_languages"],
+                    "unsupported_language_count": len(lsp_report["unsupported_languages"]),
+                }
+            else:
+                lsp_succeeded = any(
+                    status.get("success") is True
+                    and status.get("normalization_success") is not False
+                    for status in lsp_source_status.values()
+                )
+                lsp_partial = bool(lsp_report["unsupported_languages"]) or any(
+                    status.get("success") is not True
+                    or status.get("partial")
+                    or status.get("normalization_success") is False
+                    for status in lsp_source_status.values()
+                )
+                tool_status["LSP"] = {
+                    "success": lsp_succeeded,
+                    "state": (
+                        "failed" if not lsp_succeeded
+                        else "partial" if lsp_partial
+                        else "success"
+                    ),
+                    "unsupported_language_count": len(lsp_report["unsupported_languages"]),
+                }
         except Exception as error:
             tool_status["LSP:integration"] = {"success": False, "error": str(error)}
             tool_status["LSP"] = {"success": False, "state": "failed", "error": str(error)}
@@ -747,6 +917,13 @@ def analyze_repository(
         if execution_callbacks and "on_finish" in execution_callbacks:
             execution_callbacks["on_finish"]("LSP", tool_status["LSP"].get("success"))
 
+    raise_if_cancelled(cancel_event)
+    analyzer_execution_summary = aggregate_analyzer_execution_status(
+        tool_status, plan.selected_analyzers
+    )
+    if execution_callbacks and "on_complete" in execution_callbacks:
+        execution_callbacks["on_complete"](analyzer_execution_summary)
+
     started = time.monotonic()
     inferred_entry_points = detect_python_entry_points(repository)
     stages["entry_point_detection"] = time.monotonic() - started
@@ -755,11 +932,63 @@ def analyze_repository(
     shared_graph, merge_report = merge_normalized_graphs(
         normalized, repository, tool_status, stages, raw_counts, inferred_entry_points
     )
+    detected_language_names = set(getattr(detection_report, "languages", {}))
+    if not detected_language_names and isinstance(detection_report, dict):
+        detected_language_names = set(detection_report.get("languages", {}))
+    legacy_result = None
+    legacy_languages = detected_language_names.intersection(LEGACY_LANGUAGE_EXTENSIONS)
+    if legacy_integration_enabled and legacy_languages:
+        started = time.monotonic()
+        try:
+            from .selective_analysis import integrate_legacy_repository_analysis
+
+            legacy_result = integrate_legacy_repository_analysis(shared_graph, repository)
+            if legacy_result is not None:
+                legacy_summary = legacy_result["summary"]
+                legacy_file_statuses = legacy_summary["files"]
+                legacy_has_results = any(
+                    item["status"] in {"success", "partial", "empty"}
+                    for item in legacy_file_statuses.values()
+                )
+                tool_status["LegacyDependencyResolver"] = {
+                    "success": legacy_has_results,
+                    "state": (
+                        legacy_summary["status"] if legacy_has_results else "failed"
+                    ),
+                    "partial": legacy_summary["status"] == "partial",
+                    "file_count": legacy_summary["legacy_file_count"],
+                    "relationship_count": legacy_summary["relationship_count"],
+                    "source_fact_count": legacy_summary["source_fact_count"],
+                    "error": (
+                        None if legacy_has_results
+                        else "No legacy file could be analyzed."
+                    ),
+                }
+                shared_graph["metadata"]["legacy_analysis"] = legacy_summary
+                merge_report["legacy_analysis"] = legacy_summary
+                if legacy_summary["status"] == "partial":
+                    merge_report["warnings"].append(
+                        "Legacy dependency analysis is partial; inspect per-file statuses."
+                    )
+        except Exception as error:
+            error_message = _format_error(error)
+            tool_status["LegacyDependencyResolver"] = {
+                "success": False,
+                "state": "failed",
+                "error": error_message,
+            }
+            merge_report["warnings"].append(
+                f"Legacy dependency analysis failed: {error_message}"
+            )
+        stages["legacy_integration"] = time.monotonic() - started
+
     shared_graph["metadata"]["lsp"] = lsp_report
     shared_graph["metadata"]["routing"] = plan.to_dict()
     shared_graph["metadata"]["routing_policy"] = plan.policy
     shared_graph["metadata"]["limitations"] = plan.limitations
     shared_graph["metadata"]["unsupported_capabilities"] = plan.unsupported_capabilities
+    shared_graph["metadata"]["analyzer_execution"] = analyzer_execution_summary
+    shared_graph["metadata"]["tool_status"] = tool_status
 
     merge_report["lsp"] = lsp_report
     merge_report["routing"] = plan.to_dict()
@@ -767,6 +996,8 @@ def analyze_repository(
     merge_report["cgc_timeout_seconds"] = cgc_timeout
     merge_report["limitations"] = plan.limitations
     merge_report["unsupported_capabilities"] = plan.unsupported_capabilities
+    merge_report["analyzer_execution"] = analyzer_execution_summary
+    merge_report["tool_status"] = tool_status
 
     for unsupported in lsp_report["unsupported_languages"]:
         merge_report["warnings"].append(
@@ -788,6 +1019,78 @@ def analyze_repository(
             )
     for lim in plan.limitations:
         merge_report["warnings"].append(f"Routing limitation: {lim}")
+
+    legacy_artifacts: Dict[str, Path] = {}
+    if legacy_result is not None:
+        legacy_summary = legacy_result["summary"]
+        relationships = legacy_result["legacy_relationships"]
+        graph_edges = list(legacy_result["merged_edges"].values())
+        dependency_data = legacy_result["dependency_data"]
+        control_flow_edges = [
+            edge for edge in graph_edges
+            if str(edge.get("type", "")).casefold()
+            in {"performs", "go_to", "conditional_flow"}
+        ]
+        data_lineage_edges = [
+            edge for edge in graph_edges
+            if str(edge.get("type", "")).casefold() in {"reads", "writes", "updates"}
+        ]
+        relevant_extensions = frozenset().union(*LEGACY_LANGUAGE_EXTENSIONS.values())
+        external_references = [
+            item for item in dependency_data["outgoing"]
+            if Path(item["source_file"]).suffix.casefold() in relevant_extensions
+        ]
+        unresolved_references = [
+            item for item in relationships
+            if item.get("resolution_status") in {"unresolved", "ambiguous", "dynamic"}
+        ]
+        artifact_payloads = {
+            "legacy_analysis": {
+                "summary": legacy_summary,
+                "files": legacy_summary["files"],
+                "relationships": relationships,
+                "graph_edges": graph_edges,
+            },
+            "source_facts": {"source_facts": legacy_result["source_facts"]},
+            "external_references": {"references": external_references},
+            "unresolved_references": {"references": unresolved_references},
+            "control_flow_graph": {
+                "edges": control_flow_edges,
+                "empty_reason": (
+                    None if control_flow_edges else
+                    "No supported PERFORM, GO TO, or conditional-flow relationships were found."
+                ),
+            },
+            "data_lineage_graph": {
+                "edges": data_lineage_edges,
+                "empty_reason": (
+                    None if data_lineage_edges else
+                    "No direction-specific READS, WRITES, or UPDATES relationships were resolved."
+                ),
+            },
+        }
+        for artifact_name, payload in artifact_payloads.items():
+            artifact_path = output_dir / f"{artifact_name}.json"
+            try:
+                write_json_atomic(artifact_path, payload)
+            except (OSError, TypeError, ValueError) as error:
+                tool_status["LegacyArtifacts"] = {
+                    "success": False,
+                    "state": "failed",
+                    "error": str(error),
+                }
+                merge_report["warnings"].append(
+                    f"Could not write {artifact_name}.json: {error}"
+                )
+                break
+            else:
+                legacy_artifacts[artifact_name] = artifact_path
+        if len(legacy_artifacts) == len(artifact_payloads):
+            tool_status["LegacyArtifacts"] = {
+                "success": True,
+                "state": "success",
+                "file_count": len(legacy_artifacts),
+            }
 
     stages["merge"] = time.monotonic() - started
     shared_path = output_dir / "shared_graph.json"
@@ -837,6 +1140,11 @@ def analyze_repository(
         "shared_graph": str(shared_path),
         "merge_report": str(report_path),
     })
+    if legacy_result is not None:
+        manifest["legacy_analysis"] = legacy_result["summary"]
+        manifest.setdefault("artifacts", {}).update({
+            name: str(path) for name, path in legacy_artifacts.items()
+        })
     write_json_atomic(manifest_path, manifest)
 
     shared_visualization = output_dir / "shared_graph.html"
@@ -854,6 +1162,12 @@ def analyze_repository(
         ("CodeGraphContext call graph", "call_graph.html"),
         ("CodeGraphContext report", "CGC_REPORT.md"),
         ("CodeGraphContext native graph data", "codegraphcontext_graph.json"),
+        ("Legacy analysis", "legacy_analysis.json"),
+        ("Legacy source facts", "source_facts.json"),
+        ("Legacy external references", "external_references.json"),
+        ("Legacy unresolved references", "unresolved_references.json"),
+        ("Legacy control flow", "control_flow_graph.json"),
+        ("Legacy data lineage", "data_lineage_graph.json"),
     ]
     link_markup = "".join(
         f'<a href="{href}">{label}</a>'
@@ -888,6 +1202,9 @@ def analyze_repository(
     generated.extend(path for path in (shared_path, report_path, manifest_path)
                      if path.is_file() and path not in generated)
     generated.extend(path for path in (shared_visualization, index_path) if path not in generated)
+    generated.extend(
+        path for path in legacy_artifacts.values() if path not in generated
+    )
     graphify_dir = output_dir / "graphify-out"
     if tool_status.get("Graphify", {}).get("success"):
         for path in (graphify_dir / "graph.json", graphify_dir / ".graphify_analysis.json", graphify_dir / "manifest.json"):

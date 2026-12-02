@@ -51,6 +51,16 @@ returns resolvable source/target declarations. LSP records with unresolved edge 
 reported as unmatched, and matching canonical IDs merge producer provenance without changing the
 schema version.
 
+## Cross-Boundary References and External Nodes
+
+When analyzing a scoped subrepo or module, references to files and symbols outside the selected
+scope are resolved repository-wide without triggering deep Graphify/CGC/LSP runs on external directories.
+Discovered external files appear in `nodes` with their relative repository path and have:
+- `properties.LegacyDependencyResolver.external: true` (or `properties.external: true`)
+- Visual differentiation in the interactive visualizer (distinct external color and `[External]` tag).
+- Relationships (e.g. `CALLS`, `INCLUDES`, `IMPORTS`, `EXECUTES`) preserved in the call graph and dependency graph.
+- Unresolved references flagged with `resolution_status = "unresolved"` or `"ambiguous"` and reported separately.
+
 A missing `entry_point` fact is not false. Python functions called from a module-level
 `if __name__ == "__main__"` guard are recorded as `inferred_true` when a unique function node matches
 the file, name, and declaration line. The evidence points to the guard, and the fact is attributed to

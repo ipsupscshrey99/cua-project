@@ -126,6 +126,26 @@ class TestLanguageDetector(unittest.TestCase):
         self.assertIn("DAILYJOB.jcl", report.languages["jcl"].files)
         self.assertIn("NIGHTLY.txt", report.languages["jcl"].files)
 
+    def test_detects_additional_legacy_language_extensions(self):
+        examples = {
+            "pl1": "program.pli",
+            "hlasm": "module.hlasm",
+            "rexx": "script.rexx",
+            "rpg": "program.rpgle",
+            "natural": "module.nsp",
+            "easytrieve": "report.ezt",
+            "fortran": "program.f90",
+            "vb6": "form.frm",
+        }
+        for filename in examples.values():
+            (self.root / filename).write_text("", encoding="utf-8")
+
+        report = _detect_with_fallback(self.root)
+
+        for language, filename in examples.items():
+            with self.subTest(language=language):
+                self.assertEqual(report.languages[language].files, [filename])
+
     def test_ignores_vendored_binary_and_cache_directories(self):
         (self.root / "node_modules" / "pkg").mkdir(parents=True)
         (self.root / "node_modules" / "pkg" / "lib.js").write_text("ignored\n", encoding="utf-8")

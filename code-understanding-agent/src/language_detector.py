@@ -9,6 +9,12 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Set, Tuple
 
+from .language_support import (
+    CORE_LANGUAGE_EXTENSIONS,
+    LEGACY_LANGUAGE_EXTENSIONS,
+    classify_file_language,
+)
+
 
 IGNORED_DIRECTORIES: Set[str] = {
     ".git", ".venv", "venv", "env", "ENV", "node_modules", "__pycache__",
@@ -33,35 +39,7 @@ VENDORED_PATTERNS: List[re.Pattern] = [
     re.compile(r"poetry\.lock$", re.IGNORECASE),
 ]
 
-LANGUAGE_EXTENSIONS: Dict[str, str] = {
-    # Python
-    ".py": "python", ".pyi": "python", ".pyw": "python",
-    # JavaScript & TypeScript
-    ".js": "javascript", ".jsx": "javascript", ".mjs": "javascript", ".cjs": "javascript",
-    ".ts": "typescript", ".tsx": "typescript", ".mts": "typescript", ".cts": "typescript",
-    # Java
-    ".java": "java",
-    # C & C++
-    ".c": "c", ".h": "c",
-    ".cpp": "cpp", ".hpp": "cpp", ".cc": "cpp", ".cxx": "cpp", ".hxx": "cpp",
-    # Legacy Languages
-    ".cbl": "cobol", ".cob": "cobol", ".cpy": "cobol", ".cobol": "cobol",
-    ".jcl": "jcl", ".cntl": "jcl", ".prc": "jcl", ".proc": "jcl", ".job": "jcl",
-    # Other Common Languages
-    ".go": "go",
-    ".rs": "rust",
-    ".cs": "csharp", ".csx": "csharp",
-    ".rb": "ruby",
-    ".php": "php",
-    ".sh": "shell", ".bash": "shell", ".zsh": "shell",
-    ".ps1": "powershell", ".psm1": "powershell", ".psd1": "powershell",
-    ".sql": "sql",
-    ".html": "html", ".htm": "html",
-    ".css": "css", ".scss": "css", ".sass": "css", ".less": "css",
-    ".json": "json",
-    ".yaml": "yaml", ".yml": "yaml",
-    ".md": "markdown", ".markdown": "markdown",
-}
+LANGUAGE_EXTENSIONS: Dict[str, str] = dict(CORE_LANGUAGE_EXTENSIONS)
 
 PROJECT_MARKERS: Dict[str, Tuple[str, ...]] = {
     "python": ("pyproject.toml", "setup.py", "setup.cfg", "requirements.txt", "Pipfile"),
@@ -75,6 +53,12 @@ PROJECT_MARKERS: Dict[str, Tuple[str, ...]] = {
     "csharp": ("*.csproj", "*.sln"),
     "ruby": ("Gemfile",),
     "php": ("composer.json",),
+}
+_PROJECT_MARKER_FILENAMES: Set[str] = {
+    name.casefold()
+    for markers in PROJECT_MARKERS.values()
+    for name in markers
+    if "*" not in name
 }
 
 COBOL_HEURISTIC_KEYWORDS = [
@@ -260,17 +244,14 @@ def _detect_with_fallback(repository_root: Path) -> DetectionReport:
             total_scanned += 1
             rel_posix = rel_path.as_posix()
 
-            # Check direct extension mapping
-            language = LANGUAGE_EXTENSIONS.get(suffix)
-            if language:
-                detected_files.setdefault(language, []).append(rel_posix)
+            # Project marker filenames (e.g. pom.xml, go.mod) are recorded via PROJECT_MARKERS
+            if filename.casefold() in _PROJECT_MARKER_FILENAMES:
                 continue
 
-            # Check heuristics for legacy or ambiguous files
-            heuristic_match = _check_legacy_heuristics(file_path)
-            if heuristic_match:
-                lang, _ = heuristic_match
-                detected_files.setdefault(lang, []).append(rel_posix)
+            # Centralized deterministic classification (special filename -> extension -> content heuristics)
+            language, _ = classify_file_language(file_path)
+            if language:
+                detected_files.setdefault(language, []).append(rel_posix)
                 continue
 
             # Unclassified / unknown

@@ -280,7 +280,37 @@ def render_shared_graph_visualization(shared_graph: Dict[str, Any]) -> str:
         }
         for record in shared_graph.get("edges", [])
     ]
-    return render_visualization({"directed": True, "nodes": nodes, "links": edges})
+    rendered = render_visualization({"directed": True, "nodes": nodes, "links": edges})
+    if edges:
+        return rendered
+
+    metadata = shared_graph.get("metadata", {})
+    legacy_analysis = metadata.get("legacy_analysis", {}) if isinstance(metadata, dict) else {}
+    message = None
+    if isinstance(legacy_analysis, dict):
+        message = legacy_analysis.get("empty_reason") or legacy_analysis.get("analysis_note")
+    if not message:
+        tool_status = metadata.get("tool_status", {}) if isinstance(metadata, dict) else {}
+        failed_tools = [
+            name for name, status in tool_status.items()
+            if isinstance(status, dict) and status.get("state") in {"failed", "error"}
+        ] if isinstance(tool_status, dict) else []
+        if failed_tools:
+            message = "No relationship edges were generated. Analyzer failures: " + ", ".join(
+                failed_tools
+            )
+        else:
+            message = (
+                "No relationship edges were generated. Check analyzer capabilities and "
+                "per-file statuses for this analysis."
+            )
+    notice = (
+        '<div style="position:fixed;top:64px;left:16px;z-index:10;padding:10px 14px;'
+        'background:#fff3cd;border:1px solid #d6b656;border-radius:4px;color:#3b3215">'
+        + html.escape(str(message))
+        + "</div>"
+    )
+    return rendered.replace("</body>", notice + "</body>", 1)
 
 
 def render_visualization(graph_data: Dict[str, Any]) -> str:
@@ -301,17 +331,25 @@ def render_visualization(graph_data: Dict[str, Any]) -> str:
         "class": {"color": {"background": "#f1c75b", "border": "#9a6b00"}},
         "function": {"color": {"background": "#63b6a5", "border": "#237868"}},
         "symbol": {"color": {"background": "#83a9d1", "border": "#456b91"}},
+        "external": {"color": {"background": "#e28743", "border": "#b34700"}},
     }
 
     for node in graph_data.get("nodes", []):
+        props = node.get("_properties", {})
+        is_external = bool(
+            props.get("LegacyDependencyResolver", {}).get("external")
+            or props.get("external")
+        )
         is_class = node.get("_callable_class", False)
         is_function = node.get("_callable", False) and not is_class
-        group = "class" if is_class else "function" if is_function else "symbol"
+        group = "external" if is_external else "class" if is_class else "function" if is_function else "symbol"
         label = str(node.get("label", node.get("id", "")))
+        ext_tag = " [External]" if is_external else ""
         details = "<br>".join(
             html.escape(value)
             for value in (
-                f"Type: {group}",
+                f"Type: {group}{ext_tag}",
+                f"External: {'Yes' if is_external else 'No'}",
                 f"File: {node.get('source_file', 'unknown')}",
                 f"Location: {node.get('source_location', '')}",
                 f"Community: {node.get('community', 'unassigned')}",

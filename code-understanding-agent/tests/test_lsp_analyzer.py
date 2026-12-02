@@ -14,6 +14,7 @@ from src.lsp_analyzer import (
     LspError,
     SERVER_REGISTRY,
     ServerConfig,
+    _symbol_query_position,
     detect_languages,
     run_lsp_analysis,
 )
@@ -99,6 +100,41 @@ class TestLanguageDetection(unittest.TestCase):
         self.assertEqual(detected["python"]["file_count"], 1)
         self.assertEqual(detected["python"]["project_markers"], ["pyproject.toml"])
         self.assertEqual(detected["typescript"]["project_markers"], ["package.json"])
+
+    def test_lsp_scanner_detects_legacy_languages_and_reports_missing_providers(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            for filename in ("app.pli", "macro.hlasm", "script.rexx", "program.rpgle"):
+                (root / filename).write_text("", encoding="utf-8")
+
+            detected = detect_languages(root)
+            with patch("src.lsp_analyzer._ibm_zopeneditor_config", return_value=None):
+                result = run_lsp_analysis(root)
+
+        self.assertEqual(set(detected), {"pl1", "hlasm", "rexx", "rpg"})
+        self.assertEqual(
+            {item["language"] for item in result["unsupported_languages"]},
+            {"pl1", "hlasm", "rexx", "rpg"},
+        )
+
+
+class TestCobolQueryPositions(unittest.TestCase):
+    def test_positions_references_on_identifiers_in_fixed_and_free_format(self):
+        fixed_position, fixed_source = _symbol_query_position(
+            "cobol",
+            {"name": "05 CUST-ID", "start": {"line": 0, "character": 0}},
+            "       05 CUST-ID PIC X(10).\n",
+        )
+        free_position, free_source = _symbol_query_position(
+            "cobol",
+            {"name": "PROGRAM: MAIN", "start": {"line": 0, "character": 0}},
+            "PROGRAM-ID. MAIN.\n",
+        )
+
+        self.assertEqual(fixed_position, {"line": 0, "character": 10})
+        self.assertEqual(fixed_source, "cobol_identifier")
+        self.assertEqual(free_position, {"line": 0, "character": 12})
+        self.assertEqual(free_source, "cobol_identifier")
 
 
 class TestLspClient(unittest.TestCase):
@@ -226,6 +262,19 @@ class TestLspNormalization(unittest.TestCase):
         self.assertIn("call_hierarchy", status["unsupported_capabilities"])
         self.assertFalse(status["capabilities"]["call_hierarchy"])
         self.assertFalse(any(edge["type"] == "CALLS" for edge in result["analyses"]["LSP:python:mock-lsp"]["edges"]))
+
+    def test_server_override_can_register_provider_for_detected_language(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / "program.rpgle").write_text("DCL-S value INT(10);\n", encoding="utf-8")
+            data = {"nodes": [], "edges": [], "analysis": {"language": "rpg"}}
+            status = {"success": True, "capabilities": {}}
+            with patch("src.lsp_analyzer._analyze_language", return_value=(data, status)) as analyze:
+                result = run_lsp_analysis(root, {"rpg": "custom-rpg-lsp"})
+
+        self.assertEqual(result["unsupported_languages"], [])
+        self.assertTrue(result["tool_status"]["LSP:rpg:custom-rpg"]["success"])
+        self.assertEqual(analyze.call_args.args[2].command, ("custom-rpg-lsp",))
 
 
 RUN_REAL_LSP = os.environ.get("RUN_LSP_INTEGRATION_TESTS") == "1"

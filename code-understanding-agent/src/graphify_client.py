@@ -6,8 +6,11 @@ import os
 import shutil
 import subprocess
 import sys
+import threading
 from pathlib import Path
 from typing import Any, Dict, Optional
+
+from .analysis_runtime import run_cancellable_process
 
 
 GRAPHIFY_TIMEOUT_SECONDS = 1800
@@ -38,6 +41,7 @@ def run_graphify_analysis(
     repository: Path,
     output_dir: Path,
     force: bool = False,
+    cancel_event: Optional[threading.Event] = None,
 ) -> Dict[str, Any]:
     """Run a code-only Graphify analysis into output_dir/graphify-out."""
     repository = repository.resolve()
@@ -50,16 +54,12 @@ def run_graphify_analysis(
     environment = os.environ.copy()
     environment["GRAPHIFY_NO_AUTO_REFRESH"] = "1"
     try:
-        result = subprocess.run(
+        result = run_cancellable_process(
             command,
+            timeout=GRAPHIFY_TIMEOUT_SECONDS,
+            cancel_event=cancel_event,
             cwd=str(repository.parent),
             env=environment,
-            check=False,
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-            errors="replace",
-            timeout=GRAPHIFY_TIMEOUT_SECONDS,
         )
     except subprocess.TimeoutExpired as error:
         raise TimeoutError(

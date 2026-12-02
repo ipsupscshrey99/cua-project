@@ -6,6 +6,7 @@ from typing import Any, Dict, List, Mapping, Optional, Set
 
 from .capability_registry import CapabilityRegistry
 from .language_detector import DetectionReport
+from .language_support import LEGACY_LANGUAGE_EXTENSIONS
 
 
 class RoutingPolicy:
@@ -64,7 +65,7 @@ def create_routing_plan(
     registry: Optional[CapabilityRegistry] = None,
     policy: str = RoutingPolicy.SELECTIVE,
     required_capabilities: Optional[List[str]] = None,
-    lsp_enabled: bool = False,
+    lsp_enabled: bool = True,
     lsp_servers: Optional[Mapping[str, str]] = None,
     database: str = "ladybugdb",
 ) -> RoutingPlan:
@@ -101,7 +102,7 @@ def create_routing_plan(
     limitations: List[str] = []
 
     # Flag legacy languages
-    legacy_langs = [lang for lang in detected_langs if lang in {"cobol", "jcl"}]
+    legacy_langs = [lang for lang in detected_langs if lang in LEGACY_LANGUAGE_EXTENSIONS]
     lsp_languages = set(availabilities["LSP"].details.get("available_servers", {}))
     for lang in legacy_langs:
         info = detected_langs[lang]
@@ -126,8 +127,23 @@ def create_routing_plan(
             limitations.append(
                 f"JCL detected ({info.file_count} files): job execution semantics are not modeled in the shared graph."
             )
+        else:
+            unsupported_capabilities.append({
+                "language": lang,
+                "file_count": info.file_count,
+                "unsupported": ["graph_generation"] + ([] if lsp_supported else ["lsp"]),
+                "reason": (
+                    "A language server is available; whole-repository graph semantics are not registered."
+                    if lsp_supported else
+                    "No language server is registered for this language."
+                ),
+            })
+            if not lsp_supported:
+                limitations.append(
+                    f"{lang} detected ({info.file_count} files): no language server is configured."
+                )
 
-    active_langs = [lang for lang in detected_langs if lang not in {"cobol", "jcl"}]
+    active_langs = [lang for lang in detected_langs if lang not in LEGACY_LANGUAGE_EXTENSIONS]
 
     if norm_policy == RoutingPolicy.GRAPHIFY_ONLY:
         if availabilities["Graphify"].is_available:
@@ -289,17 +305,63 @@ def create_routing_plan(
         has_java = "java" in active_langs
         has_python_or_js_ts = any(l in active_langs for l in ("python", "javascript", "typescript"))
 
+        # Legacy-only repositories should use only analyzers registered for those languages.
+        if legacy_langs and not active_langs:
+            graphify_languages = [
+                language for language in legacy_langs
+                if reg.supports_language("Graphify", language) == "verified"
+            ]
+            cgc_languages = [
+                language for language in legacy_langs
+                if reg.supports_language("CodeGraphContext", language) in ("verified", "partial")
+            ]
+            if availabilities["Graphify"].is_available and graphify_languages:
+                selected_analyzers.append("Graphify")
+                reasons["Graphify"] = "Selected for legacy languages with experimental Graphify support."
+                scopes["Graphify"] = {"languages": graphify_languages, "scope": "whole_repository"}
+                expected_outputs.append("graphify-out/graph.json")
+            elif availabilities["CodeGraphContext"].is_available and cgc_languages:
+                selected_analyzers.append("CodeGraphContext")
+                reasons["CodeGraphContext"] = "Selected for legacy languages supported by CodeGraphContext."
+                scopes["CodeGraphContext"] = {"languages": cgc_languages, "scope": "whole_repository"}
+                expected_outputs.append("codegraphcontext_graph.json")
+            else:
+                skipped_analyzers["Graphify"] = (
+                    "No detected legacy language has verified whole-repository Graphify support; "
+                    "use its registered language-specific analyzer."
+                )
+                skipped_analyzers["CodeGraphContext"] = (
+                    "No detected legacy language has registered CodeGraphContext support."
+                )
+
         # Case 1: Pure Java repository
-        if has_java and not has_python_or_js_ts:
+        elif has_java and not has_python_or_js_ts:
             if availabilities["CodeGraphContext"].is_available:
                 selected_analyzers.append("CodeGraphContext")
                 reasons["CodeGraphContext"] = "CodeGraphContext provides verified whole-repository analysis for Java."
                 scopes["CodeGraphContext"] = {"languages": ["java"], "scope": "whole_repository"}
                 expected_outputs.append("codegraphcontext_graph.json")
+            elif (
+                availabilities["Graphify"].is_available
+                and reg.supports_language("Graphify", "java") != "unsupported"
+            ):
+                selected_analyzers.append("Graphify")
+                reasons["Graphify"] = (
+                    "CodeGraphContext is unavailable; Graphify provides a compatible "
+                    "experimental Java fallback."
+                )
+                scopes["Graphify"] = {"languages": ["java"], "scope": "whole_repository"}
+                expected_outputs.append("graphify-out/graph.json")
+                limitations.append(
+                    "Graphify Java support is experimental; validate symbol and relationship coverage."
+                )
             else:
                 unavailable_map["CodeGraphContext"] = availabilities["CodeGraphContext"].reason
 
-            skipped_analyzers["Graphify"] = "Graphify has no verified support for Java."
+            if "Graphify" not in selected_analyzers:
+                skipped_analyzers["Graphify"] = (
+                    "Graphify has no verified support for Java and is unavailable as a fallback."
+                )
             skipped_analyzers["LSP"] = "Not required by the selected routing policy."
 
         # Case 2: Mixed Python/JS/TS + Java repository
@@ -343,7 +405,10 @@ def create_routing_plan(
                 skipped_analyzers["CodeGraphContext"] = (
                     "Not required by the selected routing policy; Graphify already satisfies the required capabilities."
                 )
-            elif availabilities["CodeGraphContext"].is_available:
+            elif availabilities["CodeGraphContext"].is_available and any(
+                reg.supports_language("CodeGraphContext", l) in ("verified", "partial")
+                for l in active_langs
+            ):
                 selected_analyzers.append("CodeGraphContext")
                 reasons["CodeGraphContext"] = (
                     "Graphify is unavailable; CodeGraphContext satisfies the required capabilities."
@@ -353,7 +418,11 @@ def create_routing_plan(
                 skipped_analyzers["Graphify"] = availabilities["Graphify"].reason
             else:
                 skipped_analyzers["Graphify"] = availabilities["Graphify"].reason
-                skipped_analyzers["CodeGraphContext"] = availabilities["CodeGraphContext"].reason
+                skipped_analyzers["CodeGraphContext"] = (
+                    "Detected languages are handled by dedicated extractors; CodeGraphContext not required."
+                    if availabilities["CodeGraphContext"].is_available
+                    else availabilities["CodeGraphContext"].reason
+                )
 
             # Check if LSP is specifically required for diagnostics or explicitly requested
             if (lsp_enabled or "diagnostics" in req_caps) and availabilities["LSP"].is_available:
@@ -367,6 +436,15 @@ def create_routing_plan(
                 )
 
     # Clean up skipped map so selected analyzers are not in skipped
+    if lsp_enabled and detected_langs and norm_policy != RoutingPolicy.GRAPHIFY_ONLY:
+        if "LSP" not in selected_analyzers:
+            selected_analyzers.append("LSP")
+        reasons["LSP"] = (
+            "LSP was enabled for this analysis; installed servers will run and missing "
+            "or unsupported language servers will be reported."
+        )
+        scopes["LSP"] = {"languages": list(detected_langs), "scope": "file_level"}
+
     for sel in selected_analyzers:
         skipped_analyzers.pop(sel, None)
 

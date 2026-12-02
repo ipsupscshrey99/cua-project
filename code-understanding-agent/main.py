@@ -170,11 +170,20 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
         action="store_true",
         help="Open the generated artifact index in your default browser",
     )
-    parser.add_argument(
+    lsp_group = parser.add_mutually_exclusive_group()
+    lsp_group.add_argument(
         "--lsp",
         action="store_true",
-        help="Enable optional language-server analysis before shared-graph merging",
+        dest="lsp",
+        help="Enable language-server analysis (enabled by default)",
     )
+    lsp_group.add_argument(
+        "--no-lsp",
+        action="store_false",
+        dest="lsp",
+        help="Disable language-server analysis",
+    )
+    parser.set_defaults(lsp=True)
     parser.add_argument(
         "--lsp-server",
         action="append",

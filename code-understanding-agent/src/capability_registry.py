@@ -5,7 +5,9 @@ import shutil
 import sys
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Any, Dict, List, Mapping, Optional, Set
+from typing import Any, Dict, List, Mapping, Optional, Set, Tuple
+
+from .language_support import IBM_ZOPENEDITOR_LANGUAGES
 
 
 @dataclass
@@ -18,6 +20,8 @@ class AnalyzerCapability:
     required_packages: List[str]
     known_limitations: List[str]
     expected_output_format: str
+    supported_relationship_types: List[str] = field(default_factory=list)
+    fallback_analyzers: List[str] = field(default_factory=list)
 
     def to_dict(self) -> Dict[str, Any]:
         return {
@@ -29,6 +33,8 @@ class AnalyzerCapability:
             "required_packages": self.required_packages,
             "known_limitations": self.known_limitations,
             "expected_output_format": self.expected_output_format,
+            "supported_relationship_types": self.supported_relationship_types,
+            "fallback_analyzers": self.fallback_analyzers,
         }
 
 
@@ -62,6 +68,14 @@ DEFAULT_CAPABILITIES: Dict[str, AnalyzerCapability] = {
             "java": "experimental",
             "cobol": "experimental",
             "jcl": "experimental",
+            "pl1": "unsupported",
+            "hlasm": "unsupported",
+            "rexx": "unsupported",
+            "rpg": "unsupported",
+            "natural": "unsupported",
+            "easytrieve": "unsupported",
+            "fortran": "unsupported",
+            "vb6": "unsupported",
         },
         supported_operations={
             "symbol_extraction": True,
@@ -98,6 +112,14 @@ DEFAULT_CAPABILITIES: Dict[str, AnalyzerCapability] = {
             "rust": "partial",
             "cobol": "unsupported",
             "jcl": "unsupported",
+            "pl1": "unsupported",
+            "hlasm": "unsupported",
+            "rexx": "unsupported",
+            "rpg": "unsupported",
+            "natural": "unsupported",
+            "easytrieve": "unsupported",
+            "fortran": "unsupported",
+            "vb6": "unsupported",
         },
         supported_operations={
             "symbol_extraction": True,
@@ -130,8 +152,16 @@ DEFAULT_CAPABILITIES: Dict[str, AnalyzerCapability] = {
             "java": "verified",
             "c": "verified",
             "cpp": "verified",
-            "cobol": "unsupported",
-            "jcl": "unsupported",
+            "cobol": "experimental",
+            "jcl": "experimental",
+            "pl1": "experimental",
+            "hlasm": "experimental",
+            "rexx": "experimental",
+            "rpg": "unsupported",
+            "natural": "unsupported",
+            "easytrieve": "unsupported",
+            "fortran": "partial",
+            "vb6": "unsupported",
         },
         supported_operations={
             "symbol_extraction": True,
@@ -146,16 +176,210 @@ DEFAULT_CAPABILITIES: Dict[str, AnalyzerCapability] = {
             "community_detection": False,
         },
         scope="file_level",
-        required_executables=["pyright-langserver", "typescript-language-server", "clangd", "jdtls"],
+        required_executables=["pyright-langserver", "typescript-language-server", "clangd", "jdtls", "fortls"],
         required_packages=[],
         known_limitations=[
             "Requires language server executable installed on the host system for each target language",
             "Does not construct whole-repository community clustering or high-level architecture graph",
-            "COBOL/JCL LSP requires IBM Z Open Editor extension assets and a compatible Java runtime",
+            "IBM z/OS language servers require IBM Z Open Editor extension assets and Java 21 or later",
         ],
         expected_output_format="Language-specific symbol and call/reference edges merged into shared graph",
+        supported_relationship_types=["CALLS", "REFERENCES"],
+        fallback_analyzers=["CodeGraphContext", "Graphify"],
+    ),
+    "SQLParser": AnalyzerCapability(
+        name="SQLParser",
+        supported_languages={
+            "sql": "verified",
+        },
+        supported_operations={
+            "symbol_extraction": True,
+            "definitions": True,
+            "references": True,
+            "call_relationships": True,
+            "dependency_analysis": True,
+            "diagnostics": True,
+            "call_hierarchy": False,
+            "entry_point_detection": False,
+            "graph_generation": True,
+            "community_detection": False,
+        },
+        scope="file_level",
+        required_executables=[],
+        required_packages=["sqlglot"],
+        known_limitations=[
+            "Uses sqlglot when installed; otherwise falls back to deterministic built-in SQL DDL/DML/CALL syntax extractor",
+        ],
+        expected_output_format="Normalized SQL table, view, procedure, call, and source_fact records",
+        supported_relationship_types=["REFERENCES_TABLE", "DEPENDS_ON_VIEW", "CALLS", "DEFINES_OBJECT"],
+        fallback_analyzers=["SQLRegexExtractor"],
+    ),
+    "ProLeapANTLR": AnalyzerCapability(
+        name="ProLeapANTLR",
+        supported_languages={"cobol": "partial"},
+        supported_operations={
+            "symbol_extraction": True,
+            "definitions": True,
+            "references": True,
+            "call_relationships": True,
+            "dependency_analysis": True,
+            "diagnostics": True,
+            "call_hierarchy": False,
+            "entry_point_detection": False,
+            "graph_generation": False,
+            "community_detection": False,
+        },
+        scope="file_level",
+        required_executables=["java"],
+        required_packages=["ProLeap COBOL parser 4.0.0"],
+        known_limitations=[
+            "Requires the optional Java runner built from legacy-antlr/pom.xml.",
+            "Embedded SQL and CICS blocks are extracted as text by ProLeap, not semantically parsed there.",
+        ],
+        expected_output_format="ANTLR-derived COBOL program, data, CALL, and PERFORM source facts",
+        supported_relationship_types=["CALLS", "PERFORMS", "INCLUDES"],
+        fallback_analyzers=["LegacyDependencyResolver"],
+    ),
+    "MAPAJCLANTLR": AnalyzerCapability(
+        name="MAPAJCLANTLR",
+        supported_languages={"jcl": "partial"},
+        supported_operations={
+            "symbol_extraction": True,
+            "definitions": True,
+            "references": True,
+            "call_relationships": True,
+            "dependency_analysis": True,
+            "diagnostics": True,
+            "call_hierarchy": False,
+            "entry_point_detection": False,
+            "graph_generation": False,
+            "community_detection": False,
+        },
+        scope="file_level",
+        required_executables=["java"],
+        required_packages=["MAPA JCLParser.jar"],
+        known_limitations=[
+            "Requires MAPA's JCLParser.jar configured with MAPA_JCL_PARSER_JAR.",
+            "The MAPA project describes the JCL analyzer as work in progress, not a validator.",
+        ],
+        expected_output_format="MAPA parser diagnostics and normalized JCL source facts",
+        supported_relationship_types=["EXECUTES", "USES_PROC", "INCLUDES", "USES_DATASET"],
+        fallback_analyzers=["LegacyDependencyResolver"],
+    ),
+    "LegacyDependencyResolver": AnalyzerCapability(
+        name="LegacyDependencyResolver",
+        supported_languages={
+            "cobol": "partial",
+            "jcl": "partial",
+            "pl1": "partial",
+            "hlasm": "partial",
+            "rexx": "partial",
+        },
+        supported_operations={
+            "symbol_extraction": True,
+            "definitions": True,
+            "references": True,
+            "call_relationships": True,
+            "dependency_analysis": True,
+            "diagnostics": True,
+            "call_hierarchy": False,
+            "entry_point_detection": False,
+            "graph_generation": True,
+            "community_detection": False,
+        },
+        scope="file_level",
+        required_executables=[],
+        required_packages=[],
+        known_limitations=[
+            "Syntax-derived extraction; not a full grammar or compiler-confirmed",
+        ],
+        expected_output_format="Normalized legacy cross-reference edges and source_facts",
+        supported_relationship_types=[
+            "INCLUDES", "CALLS", "PERFORMS", "EXECUTES", "USES_PROC",
+            "USES_DATASET", "USES_CICS_RESOURCE", "REFERENCES_TABLE",
+            "DEPENDS_ON_VIEW",
+        ],
+        fallback_analyzers=[],
+    ),
+    "RepositoryImportResolver": AnalyzerCapability(
+        name="RepositoryImportResolver",
+        supported_languages={
+            "python": "verified",
+            "java": "verified",
+            "javascript": "verified",
+            "typescript": "verified",
+        },
+        supported_operations={
+            "symbol_extraction": False,
+            "definitions": False,
+            "references": True,
+            "call_relationships": False,
+            "dependency_analysis": True,
+            "diagnostics": False,
+            "call_hierarchy": False,
+            "entry_point_detection": False,
+            "graph_generation": False,
+            "community_detection": False,
+        },
+        scope="file_level",
+        required_executables=[],
+        required_packages=[],
+        known_limitations=["Extracts static imports only; does not parse function calls."],
+        expected_output_format="Normalized static import references",
+        supported_relationship_types=["IMPORTS"],
+        fallback_analyzers=[],
+    ),
+    "ConfigAndDocExtractor": AnalyzerCapability(
+        name="ConfigAndDocExtractor",
+        supported_languages={
+            "yaml": "verified",
+            "json": "verified",
+            "xml": "verified",
+            "markdown": "verified",
+            "text": "partial",
+        },
+        supported_operations={
+            "symbol_extraction": True,
+            "definitions": False,
+            "references": True,
+            "call_relationships": False,
+            "dependency_analysis": True,
+            "diagnostics": True,
+            "call_hierarchy": False,
+            "entry_point_detection": False,
+            "graph_generation": True,
+            "community_detection": False,
+        },
+        scope="file_level",
+        required_executables=[],
+        required_packages=["yaml"],
+        known_limitations=[
+            "Extracts structural configuration dependencies, file links, and key facts",
+        ],
+        expected_output_format="Normalized configuration/document dependency edges and source_facts",
+        supported_relationship_types=["CONFIG_DEPENDS_ON", "REFERENCES_FILE", "LINKS_TO", "INCLUDES"],
+        fallback_analyzers=[],
     ),
 }
+
+DEFAULT_LANGUAGE_ANALYZERS: Dict[str, str] = {
+    "python": "RepositoryImportResolver",
+    "java": "RepositoryImportResolver",
+    "javascript": "RepositoryImportResolver",
+    "typescript": "RepositoryImportResolver",
+    "sql": "SQLParser",
+    "cobol": "ProLeapANTLR",
+    "jcl": "MAPAJCLANTLR",
+    "pl1": "LegacyDependencyResolver",
+    "hlasm": "LegacyDependencyResolver",
+    "rexx": "LegacyDependencyResolver",
+    "yaml": "ConfigAndDocExtractor",
+    "json": "ConfigAndDocExtractor",
+    "xml": "ConfigAndDocExtractor",
+    "markdown": "ConfigAndDocExtractor",
+    "text": "ConfigAndDocExtractor",
+}
+
 
 DEFAULT_LSP_SERVERS: Dict[str, str] = {
     "python": "pyright-langserver",
@@ -164,8 +388,8 @@ DEFAULT_LSP_SERVERS: Dict[str, str] = {
     "java": "jdtls",
     "c": "clangd",
     "cpp": "clangd",
-    "cobol": "ibm-zopeneditor-cobol",
-    "jcl": "ibm-zopeneditor-jcl",
+    "fortran": "fortls",
+    **{language: f"ibm-zopeneditor-{language}" for language in IBM_ZOPENEDITOR_LANGUAGES},
 }
 
 
@@ -305,11 +529,121 @@ class CapabilityRegistry:
                 },
             )
 
+        if analyzer_name == "SQLParser":
+            has_sqlglot = importlib.util.find_spec("sqlglot") is not None
+            return AnalyzerAvailability(
+                name="SQLParser",
+                is_available=True,
+                reason=(
+                    "SQLGlot AST parser and built-in SQL extractor are available."
+                    if has_sqlglot
+                    else "Built-in deterministic SQL DDL/DML/CALL extractor active (optional 'sqlglot' package not installed)."
+                ),
+                details={"sqlglot_installed": has_sqlglot, "fallback": "SQLRegexExtractor"},
+            )
+
+        if analyzer_name in {"ProLeapANTLR", "MAPAJCLANTLR"}:
+            from .antlr_engine import mapa_jcl_jar_path, proleap_jar_path
+
+            jar = proleap_jar_path() if analyzer_name == "ProLeapANTLR" else mapa_jcl_jar_path()
+            java = shutil.which("java")
+            if not java:
+                reason = "Java runtime was not found on PATH."
+            elif not jar:
+                env_name = (
+                    "PROLEAP_ANALYZER_JAR"
+                    if analyzer_name == "ProLeapANTLR" else "MAPA_JCL_PARSER_JAR"
+                )
+                reason = f"Parser JAR is unavailable; configure {env_name} or build its optional parser."
+            else:
+                return AnalyzerAvailability(
+                    name=analyzer_name,
+                    is_available=True,
+                    reason=f"{analyzer_name} and Java runtime are available.",
+                    details={"executable": java, "jar": str(jar)},
+                )
+            return AnalyzerAvailability(
+                name=analyzer_name,
+                is_available=False,
+                reason=reason,
+                details={"java_available": bool(java), "jar": str(jar) if jar else None},
+            )
+
+        if analyzer_name == "LegacyDependencyResolver":
+            return AnalyzerAvailability(
+                name="LegacyDependencyResolver",
+                is_available=True,
+                reason="Built-in syntax resolvers available for COBOL, JCL, PL/I, HLASM, and REXX.",
+            )
+
+        if analyzer_name == "ConfigAndDocExtractor":
+            has_yaml = importlib.util.find_spec("yaml") is not None
+            return AnalyzerAvailability(
+                name="ConfigAndDocExtractor",
+                is_available=True,
+                reason="Built-in extractors available for YAML, JSON, XML, and Markdown.",
+                details={"pyyaml_installed": has_yaml},
+            )
+
+        if analyzer_name == "RepositoryImportResolver":
+            return AnalyzerAvailability(
+                name=analyzer_name,
+                is_available=True,
+                reason="Built-in static import resolver is available.",
+            )
+
         return AnalyzerAvailability(
             name=analyzer_name,
             is_available=False,
             reason=f"Unknown analyzer: {analyzer_name}",
         )
+
+    def get_parser_for_language(self, language: Optional[str]) -> Tuple[str, str, str]:
+        """Return (analyzer_name, parser_label, support_level) for a classified language."""
+        if not language or language == "unknown":
+            return "unknown", "unsupported", "unknown"
+        lang = language.casefold()
+        analyzer_name = DEFAULT_LANGUAGE_ANALYZERS.get(lang)
+        if analyzer_name is None:
+            return "unsupported", f"no extractor registered for {lang}", "unsupported"
+        preferred = self.get_capabilities(analyzer_name)
+        if preferred is None:
+            return "unsupported", f"no capability registered for {lang}", "unsupported"
+        candidates = [analyzer_name] + preferred.fallback_analyzers
+        preferred_unavailable = None
+        for candidate_name in candidates:
+            capability = self.get_capabilities(candidate_name)
+            support_level = self.supports_language(candidate_name, lang)
+            if capability is None or support_level == "unsupported":
+                continue
+            availability = self.check_availability(candidate_name)
+            if not availability.is_available:
+                if candidate_name == analyzer_name:
+                    preferred_unavailable = availability.reason
+                continue
+            if lang == "text":
+                return candidate_name, "not applicable", "skipped"
+            if candidate_name == "SQLParser":
+                label = (
+                    "SQLGlot AST parser"
+                    if availability.details.get("sqlglot_installed")
+                    else "SQL syntax extractor"
+                )
+            elif candidate_name in {"LegacyDependencyResolver", "ProLeapANTLR", "MAPAJCLANTLR"}:
+                label = (
+                    "ProLeap/ANTLR4 parser" if candidate_name == "ProLeapANTLR"
+                    else "MAPA JCL/ANTLR parser" if candidate_name == "MAPAJCLANTLR"
+                    else f"{lang.upper()} syntax extractor"
+                )
+            elif candidate_name == "RepositoryImportResolver":
+                label = "static import resolver"
+            else:
+                label = f"{lang.upper()} structured extractor"
+            if candidate_name != analyzer_name and preferred_unavailable:
+                label = f"{label} fallback ({preferred_unavailable})"
+            return candidate_name, label, support_level
+        reason = preferred_unavailable or f"No available parser capability is registered for {lang}."
+        return analyzer_name, f"parser unavailable: {reason}", "unsupported"
 
     def check_all_availabilities(
         self,
@@ -320,3 +654,8 @@ class CapabilityRegistry:
             name: self.check_availability(name, detected_languages, lsp_servers_override)
             for name in self._capabilities
         }
+
+
+def resolve_language_parser(language: Optional[str]) -> Tuple[str, str, str]:
+    """Centralized helper returning (analyzer_name, parser_label, support_level)."""
+    return CapabilityRegistry().get_parser_for_language(language)

@@ -5,8 +5,10 @@ from pathlib import Path
 from unittest.mock import AsyncMock, patch
 
 import main
-from main import GitHubRepository, clone_github_repository, parse_github_url
+from main import GitHubRepository, clone_github_repository, parse_args, parse_github_url
 from src.codegraph_client import _mermaid_diagram, analyze_repository
+from src.language_detector import detect_repository_languages
+from src.routing_engine import RoutingPlan, create_routing_plan
 from src.visualizer import (
     build_visualization_data,
     render_diagram_visualization,
@@ -15,6 +17,109 @@ from src.visualizer import (
 
 
 class TestAnalyzeRepository(unittest.TestCase):
+    def test_lsp_is_enabled_by_default_and_can_be_disabled(self):
+        self.assertTrue(parse_args(["repository", "--scope", "."]).lsp)
+        self.assertFalse(parse_args(["repository", "--scope", ".", "--no-lsp"]).lsp)
+
+    def test_default_routing_runs_lsp_to_report_unavailable_legacy_provider(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            repository = Path(temp_dir)
+            (repository / "program.rpgle").write_text("", encoding="utf-8")
+            detection = detect_repository_languages(repository, force_fallback=True)
+
+            plan = create_routing_plan(repository, detection)
+
+        self.assertIn("LSP", plan.selected_analyzers)
+        self.assertIn("LSP", plan.unavailable_analyzers)
+        self.assertNotIn("CodeGraphContext", plan.selected_analyzers)
+
+    def test_full_repository_merge_integrates_legacy_edges_and_source_facts(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir) / "sample-repo"
+            root.mkdir()
+            (root / "MAIN.cbl").write_text(
+                "       IDENTIFICATION DIVISION.\n"
+                "       PROGRAM-ID. MAIN.\n"
+                "       PROCEDURE DIVISION.\n"
+                "           CALL 'SUB'.\n"
+                "           COPY COMMON.\n",
+                encoding="utf-8",
+            )
+            (root / "SUB.cbl").write_text(
+                "       IDENTIFICATION DIVISION.\n"
+                "       PROGRAM-ID. SUB.\n",
+                encoding="utf-8",
+            )
+            (root / "COMMON.cpy").write_text(
+                "       01 COMMON-RECORD PIC X.\n",
+                encoding="utf-8",
+            )
+            output = Path(temp_dir) / "artifacts"
+            detection = detect_repository_languages(root, force_fallback=True)
+            plan = RoutingPlan(
+                repository=str(root),
+                policy="selective",
+                detected_languages=detection.to_dict(),
+                required_capabilities=[],
+                available_analyzers={},
+                selected_analyzers=[],
+                reasons={},
+                scopes={},
+                skipped_analyzers={},
+                unavailable_analyzers={},
+                unsupported_capabilities=[],
+                expected_outputs=[],
+                limitations=[],
+            )
+
+            generated = analyze_repository(
+                root, output, routing_plan=plan, lsp_enabled=False
+            )
+
+            graph = __import__("json").loads(
+                (output / "shared_graph.json").read_text(encoding="utf-8")
+            )
+            manifest = __import__("json").loads(
+                (output / "analysis_manifest.json").read_text(encoding="utf-8")
+            )
+            legacy = __import__("json").loads(
+                (output / "legacy_analysis.json").read_text(encoding="utf-8")
+            )
+            facts = __import__("json").loads(
+                (output / "source_facts.json").read_text(encoding="utf-8")
+            )
+
+            edge_types = {edge["type"] for edge in graph["edges"]}
+            self.assertIn("CALLS", edge_types)
+            self.assertIn("INCLUDES", edge_types)
+            nodes_by_id = {node["id"]: node for node in graph["nodes"]}
+            call_edge = next(edge for edge in graph["edges"] if edge["type"] == "CALLS")
+            self.assertEqual(call_edge["sources"], ["LegacyDependencyResolver"])
+            self.assertEqual(nodes_by_id[call_edge["source"]]["file_path"], "MAIN.cbl")
+            self.assertEqual(nodes_by_id[call_edge["target"]]["file_path"], "SUB.cbl")
+            self.assertEqual(
+                call_edge["properties"]["LegacyDependencyResolver"]["references"][0]["line"],
+                4,
+            )
+            include_edge = next(
+                edge for edge in graph["edges"] if edge["type"] == "INCLUDES"
+            )
+            self.assertEqual(nodes_by_id[include_edge["target"]]["file_path"], "COMMON.cpy")
+            self.assertTrue(any(
+                fact["property"] == "cobol_program_id"
+                and fact["file_path"] == "MAIN.cbl"
+                for fact in facts["source_facts"]
+            ))
+            self.assertEqual(legacy["summary"]["status"], "success")
+            self.assertEqual(legacy["summary"]["call_edge_count"], 1)
+            self.assertEqual(legacy["summary"]["resolved_relationship_count"], 2)
+            self.assertEqual(
+                legacy["summary"]["source_fact_count"], len(facts["source_facts"])
+            )
+            self.assertTrue(manifest["tool_status"]["LegacyDependencyResolver"]["success"])
+            self.assertTrue(Path(manifest["artifacts"]["legacy_analysis"]).is_file())
+            self.assertIn((output / "legacy_analysis.json").resolve(), generated)
+
     def test_writes_graph_artifacts_and_manifest(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
@@ -444,6 +549,7 @@ class TestVisualization(unittest.TestCase):
         self.assertIn("[REDACTED]", page)
         self.assertIn("__main__ guard", page)
         self.assertNotIn("do-not-export", page)
+        self.assertIn("No relationship edges were generated", page)
 
     def test_node_labels_keep_full_type_names(self):
         data = build_visualization_data(

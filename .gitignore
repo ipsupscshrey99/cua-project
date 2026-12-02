@@ -28,6 +28,7 @@ htmlcov/
 *.log
 
 # Local web-app state and generated analysis outputs
+/code-understanding-agent/data/analysis_cache/
 /code-understanding-agent/data/sessions/
 /code-understanding-agent/repositories/
 /code-understanding-agent/artifacts/

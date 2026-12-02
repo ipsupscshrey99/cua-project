@@ -10,23 +10,23 @@ against the same local repository. It preserves both native outputs, normalizes 
 nodes and relationships into a versioned shared graph, and runs independently of VS Code's MCP
 connection.
 
-An optional LSP stage can add language-server document symbols, definitions, references,
-diagnostics, and call-hierarchy relationships to the same shared graph. It is disabled by default;
-CGC and Graphify remain the primary analyzers.
+The LSP stage runs by default during confirmed-scope analysis and adds available language-server
+symbols, definitions, references, diagnostics, and call relationships to the shared graph. Use
+`--no-lsp` to disable it; CGC and Graphify remain responsible for repository-level graph analysis.
 
 ## Architecture
 
 ```
 Code Repository
         │
-  ┌──────┴──────┐
-  ▼             ▼
-CGC MCP stdio  Graphify CLI
-  └──────┬──────┘
-       ▼
- Normalization + merge
-       ▼
- artifacts/<repo>/shared_graph.json
+  ┌───────────────┼────────────────┐
+  ▼               ▼                ▼
+CGC MCP stdio  Graphify CLI   LSP servers
+  └───────────────┼────────────────┘
+                  ▼
+          Normalization + merge
+                  ▼
+       artifacts/<repo>/shared_graph.json
 ```
 
 ## Setup
@@ -67,7 +67,9 @@ select a session, enter a local repository path or GitHub HTTPS URL, select a di
 review the language/scope confirmation, and explicitly confirm before analysis begins. Repository
 and session state is stored in `repositories/`, `data/sessions/`, and `artifacts/` under this
 project. After analysis, use **Open interactive graph** to explore the selected scope's generated
-graph in the browser. The web server binds only to localhost.
+graph in the browser. To analyze a different file or folder in the same repository, choose
+**Choose another file or folder**, select the next scope, and confirm the analysis again. The web
+server binds only to localhost.
 
 The CLI also supports discovery-only and confirmed-scope workflows:
 
@@ -87,13 +89,22 @@ python main.py https://github.com/owner/repository/tree/main --scope src/module-
 python main.py https://github.com/owner/repository --branch release/next --scope src/module-a
 ```
 
-For follow-up questions in the browser app, configure an OpenAI-compatible provider. Copy
-`.env.example` to `.env` and set `LLM_PROVIDER`, `LLM_MODEL`, and `LLM_API_KEY`. For a local
-Ollama instance, set `LLM_PROVIDER=ollama`, the model name, and its OpenAI-compatible base URL;
-an API key is not required. The app does not send source code to an LLM until a user asks a
-question; retrieved evidence is bounded to the selected scope and its generated graph/references.
-If the provider is not configured, Q&A reports that explicitly and analysis/artifact generation
-remain available.
+For repository-aware conversations, edit `.env` (or copy `.env.example` if it is missing) and
+configure `LLM_PROVIDER`, `LLM_MODEL`, and (for hosted providers) `LLM_API_KEY`. OpenAI, custom OpenAI-compatible endpoints,
+Gemini's OpenAI-compatible endpoint, and local Ollama are supported. Set `LLM_BASE_URL` when using
+a custom endpoint. `LLM_TEMPERATURE`, `LLM_MAX_TOKENS`, and `LLM_TIMEOUT` control generation limits.
+The app never returns API keys to the browser. It retrieves bounded graph, dependency, source-code,
+and documentation evidence before sending a question to the model; analysis is not rerun per
+message. If no provider is configured, chat reports the specific setup problem while repository
+analysis and artifact generation remain available.
+
+The browser UI uses the existing analysis-session APIs for conversations: `GET/POST /api/sessions`,
+`POST /api/sessions/{id}/ask`, `GET /api/sessions/{id}/messages`, and `DELETE /api/sessions/{id}`.
+Conversation history is retained with its repository session and capped before being sent back to
+the model. Active analysis can be stopped with `POST /api/sessions/{id}/cancel` or the UI's
+Cancel analysis button. Cancellation is cooperative for Python extraction and LSP work, and
+terminates active Graphify, ProLeap, or MAPA subprocesses; an in-flight LSP request can take up to
+its configured timeout to return.
 
 CodeGraphContext can take longer on large repositories. Indexing has a 2-hour default limit;
 adjust it with `--cgc-timeout SECONDS`, for example `--cgc-timeout 10800` for three hours.
@@ -101,45 +112,47 @@ The limit allows a long-running index job to finish; it does not speed up indexi
 On Windows, the launcher also applies a LadybugDB 0.19 compatibility workaround that prepares
 multi-row numeric batches afresh to avoid cached integer-width mismatches in large call graphs.
 
-Enable the optional Python LSP analysis after installing Pyright in the active environment:
+LSP analysis runs by default during confirmed-scope analysis when source files are detected.
+Disable it with `--no-lsp`. Servers are selected by detected language; override an existing
+server, or provide a stdio server for a detected language without a built-in provider, with
+repeatable `--lsp-server LANGUAGE=EXECUTABLE` options. New server executables must accept LSP over
+stdio and use the detected language ID. Set the per-request timeout with `--lsp-timeout`.
 
 ```powershell
-python -m pip install pyright
-python main.py ../sample-python-repository --scope . --lsp
+python -m pip install pyright fortls
+python main.py ../sample-python-repository --scope .
 ```
 
-The LSP stage is disabled unless `--lsp` is supplied. Registered servers are selected by detected
-source language; override a server executable with repeatable `--lsp-server LANGUAGE=EXECUTABLE`
-options and set per-request timeout with `--lsp-timeout SECONDS`. For example:
-
-```powershell
-python main.py ../sample-python-repository --scope . --lsp `
-  --lsp-server python=pyright-langserver --lsp-timeout 60
-```
-
-Python uses Pyright (`pyright-langserver --stdio`). JavaScript and TypeScript are registered for
+Python uses Pyright (`pyright-langserver --stdio`). JavaScript and TypeScript use
 `typescript-language-server --stdio`; install it with Node.js/npm using
-`npm install --global typescript typescript-language-server`. The language server must be available
-on `PATH` or in the active Python environment's scripts directory. A missing or failed server is
-recorded in `merge_report.json`; it does not prevent CGC + Graphify output from being saved. The
-implementation reports the capabilities actually advertised by each server and does not treat a
-registered language as verified support until its server successfully runs.
+`npm install --global typescript typescript-language-server`. C/C++ use `clangd`, Java uses `jdtls`,
+and Fortran can use `fortls` when those executables are installed. A missing or failed server is
+reported in `merge_report.json`; it does not prevent other analyzers from producing artifacts.
+RPG, Natural, and Easytrieve can use a locally installed compatible server through an override:
+`python main.py <repository> --scope . --lsp-server rpg=<stdio-server>`. Unsupported providers are
+reported rather than silently treated as analyzed.
 
-COBOL and JCL use the IBM Z Open Editor language servers. Run the repository setup script to
+```powershell
+python main.py ../sample-python-repository --scope . --no-lsp
+```
+
+COBOL, JCL, PL/I, HLASM, and REXX use the IBM Z Open Editor language servers. Run the repository
+setup script to
 download Java 21 and install the extension into the ignored, repo-local `.tools` folder. The setup
 requires internet access and the VS Code `code` CLI on `PATH`:
 
 ```powershell
 .\scripts\setup-legacy-lsp.ps1
-python main.py <legacy-repository> --scope . --lsp --lsp-timeout 60
+python main.py <legacy-repository> --scope . --lsp-timeout 60
 ```
 
-The analyzer locates the repo-local extension and launches its bundled server directly. COBOL
-files (`.cbl`, `.cob`, `.cobol`, `.cpy`) and JCL files (`.jcl`, `.cntl`, `.prc`, `.proc`, `.job`) are
-then included when `--lsp` is enabled. If the server assets or Java runtime are missing, the LSP
-status records the failure and the primary CGC + Graphify analysis still completes. IBM's servers
-support z/OS dialects; include-file/copybook resolution may need ZAPP configuration and local
-copybooks. See [IBM Z Open Editor setup](https://ibm.github.io/zopeneditor-about/Docs/getting_started.html).
+The analyzer locates the repo-local extension and launches its bundled servers directly. PL/I,
+HLASM, and REXX files are now included alongside COBOL and JCL. The same setup requirements apply:
+Java 21 or later, the IBM extension, and—where needed—ZAPP configuration and local copybooks or
+include files. RPG, Natural, Easytrieve, and VB6 files are detected and reported, but need a
+separately installed compatible server (or parser) to produce language-specific analysis. IDMS is
+typically embedded in COBOL and may need dialect/project configuration. See
+[IBM Z Open Editor setup](https://ibm.github.io/zopeneditor-about/Docs/getting_started.html).
 
 CLI Git runs perform a shallow clone into a temporary directory; the clone is removed after
 analysis. The browser app clones GitHub repositories persistently under `repositories/` so
@@ -152,6 +165,71 @@ Scoped runs include an `analysis_manifest.json`, `merge_report.json`, `CGC_REPOR
 `internal_dependencies.json`, language analysis, a scoped dependency graph, and any native/shared
 graphs successfully produced by available analyzers. Failed/partial tools are recorded in the
 manifest and report rather than represented as successful analysis.
+The progress UI marks optional or unselected analyzer work as not applicable, reports compatible
+fallback attempts, and validates generated JSON artifacts before completing a run. Analyzer
+availability for unrelated languages does not make the selected scope fail; required analyzer
+failures and incomplete extraction remain visible in the final status.
+
+Dependency discovery searches source files across the repository even when detailed analysis is
+limited to one folder or file. The scoped resolver recognizes COBOL `COPY`, `CALL`, and paragraph
+`PERFORM`, plus JCL `EXEC PGM`, `EXEC PROC`, `INCLUDE MEMBER`, and `DD DSN` references. Local
+copybook and include library paths in a relevant `zapp.yaml`/`zapp.json` are used when available.
+REXX compiler directives of the form `/*%INCLUDE member */` and
+`/*%INCLUDE library(member) */` are resolved against indexed REXX files and configured local
+libraries.
+Unique in-repository matches are persisted with source-line evidence; duplicate names are marked
+ambiguous, and missing targets remain unresolved. JCL data set names are listed as external
+resources, not resolved to local files. These matches are syntax-based, not compiler-confirmed;
+generic incoming type-name matches remain candidates, and remote libraries or other legacy
+dependency forms may remain unresolved.
+
+COBOL and JCL files also produce syntax-derived source facts, including COBOL program IDs,
+data items, divisions, paragraphs, embedded SQL table references, embedded CICS commands/resources,
+and JCL jobs, steps, program executions, and datasets. Embedded SQL goes through the SQL extractor;
+CICS resources remain explicitly external unless resolved by a configured semantic index. Per-file
+parser statuses and `parser_route` distinguish ANTLR execution, deterministic fallback, malformed
+input, unsupported syntax, and empty files.
+SQL extraction uses SQLGlot from `requirements.txt` when available, with the deterministic built-in
+extractor retained as a fallback.
+
+ANTLR adapters are optional. ProLeap COBOL parsing requires Java 17 and Maven; build its shaded
+runner with `mvn -f legacy-antlr/pom.xml package`. The generated
+`legacy-antlr/target/proleap-antlr-runner-1.0.0.jar` is discovered automatically, or set
+`PROLEAP_ANALYZER_JAR` to its location. ProLeap uses the MIT-licensed ANTLR4 COBOL grammar and
+preprocessor; it supports fixed and free/Tandem formats, `COPY`/`REPLACE`, and extracts embedded
+SQL/CICS blocks as text rather than analyzing their semantics. If Java or the runner JAR is absent,
+the registry explicitly routes to the partial syntax-based COBOL resolver.
+
+MAPA's optional JCL adapter requires its separately built `JCLParser.jar` and Java; configure
+`MAPA_JCL_PARSER_JAR` to enable it. MAPA is MIT-licensed and its JCL analyzer is documented as
+work-in-progress rather than a validating parser. Without the JAR, deterministic JCL extraction
+continues and the parser route records the fallback. `grammars-v4` has a COBOL-85 grammar (MIT
+notice in that grammar) but no JCL grammar; its COBOL-85 dialect is not substituted for the
+ProLeap COBOL implementation.
+
+Scoped analysis sends only selected COBOL/JCL files to the optional ANTLR adapters, while indexing
+repository files as needed to resolve references. Native selected-file extraction and parser outputs
+use a persistent SQLite cache keyed by file content, analyzer version, and relevant dependency or
+index context. Changed inputs invalidate their affected cache entries. Graphify, CodeGraphContext,
+and LSP results are not skipped by this cache, and the repository symbol/file index is still rebuilt
+for reference resolution. Parsing can use a bounded thread pool (1–8 workers) via
+`CUA_ANALYSIS_MAX_WORKERS`; it defaults to one because parallelism is workload-dependent.
+
+Run the scoped native-pipeline benchmark with
+`python scripts/benchmark_analysis.py <repository> --scope <path> --workers 4`. It compares serial
+cold-cache, bounded-parallel cold-cache, and serial warm-cache runs and rejects differences in
+relationships or source facts. On the included 42-file z/OS sample, the measured runs produced the
+same 284 relationships and 862 source facts: serial cold took 3.86 s (10.88 files/s), four-worker
+cold took 3.02 s (13.92 files/s), and warm serial took 1.72 s (24.45 files/s). The warm run reused
+23 parser results and reanalyzed 15 files because their effective parser context changed; peak
+Python memory was about 1.6 MB. This benchmark excludes Graphify, CodeGraphContext, and LSP, so it
+does not represent full end-to-end repository-analysis latency.
+Full-repository runs also merge syntax-derived legacy relationships and source facts into the
+canonical shared graph when legacy languages are detected. They emit `legacy_analysis.json`,
+`source_facts.json`, `external_references.json`, `unresolved_references.json`,
+`control_flow_graph.json`, and `data_lineage_graph.json`. COBOL/JCL have structured fallback
+extraction; other legacy formats are reported as partial or unsupported when only limited
+relationship-pattern extraction is available.
 
 The pipeline runs both analyzers on the same repository. CGC uses its isolated temporary database;
 Graphify runs in code-only, forced-fresh mode and does not need an LLM key. Outputs are written under
@@ -174,6 +252,11 @@ Graphify runs in code-only, forced-fresh mode and does not need an LLM key. Outp
 - `merge_report.json`: raw/normalized/final counts, duplicate/unmatched/invalid/conflicting records,
   entry-point findings, stage durations, warnings, and shared-graph persistence status
 - `analysis_manifest.json`: repository identity, tool execution statuses, timings, and artifact paths
+- `legacy_analysis.json`, `source_facts.json`, `external_references.json`, and
+  `unresolved_references.json`: syntax-derived legacy relationships, provenance, and per-file
+  analyzer statuses (when legacy files are detected)
+- `control_flow_graph.json` and `data_lineage_graph.json`: supported legacy control-flow and
+  direction-specific data relationships, with explicit reasons when empty
 
 Node identity uses normalized file path and type, plus qualified name when present and function line
 when available. Relationship identity also includes normalized relationship type. Source-specific

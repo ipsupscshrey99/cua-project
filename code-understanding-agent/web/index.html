@@ -30,10 +30,15 @@
     .button:hover { border-color: var(--accent); }
     .button.primary { background: var(--accent); color: #10251c; border-color: var(--accent); font-weight: 700; }
     .button.ghost { background: transparent; }
+    .nav-item { width: 100%; text-align: left; }
+    .nav-item.active { border-color: var(--accent); color: var(--accent-2); }
     .side-label, .eyebrow { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .12em; }
     .session-list { display: grid; gap: 5px; overflow-y: auto; max-height: 45vh; }
+    .session-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px; }
     .session-item { display: block; width: 100%; text-align: left; border: 0; border-radius: 8px; padding: 9px 10px; color: var(--muted); background: transparent; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .session-item.active, .session-item:hover { color: var(--text); background: var(--panel-2); }
+    .session-delete { border: 0; color: var(--muted); background: transparent; border-radius: 7px; padding: 0 8px; }
+    .session-delete:hover { color: var(--danger); background: var(--panel-2); }
     .sidebar-footer { margin-top: auto; display: grid; gap: 9px; }
     .connection { font-size: 12px; color: var(--muted); padding: 8px; }
     .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #e39b69; margin-right: 7px; }
@@ -59,7 +64,28 @@
     .message.user { margin-left: 9%; background: #1b2b25; }
     .message.assistant { margin-right: 5%; }
     .message-role { color: var(--accent-2); font-size: 12px; font-weight: 700; margin-bottom: 7px; }
-    .message-body { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.6; }
+    .message-body { overflow-wrap: anywhere; line-height: 1.6; }
+    .message-body p { margin: 0 0 10px; }
+    .message-body p:last-child { margin-bottom: 0; }
+    .message-body h2, .message-body h3 { margin: 14px 0 7px; }
+    .message-body ul { margin: 4px 0 10px; padding-left: 22px; }
+    .message-body code { color: #b6e3ff; background: #0e1718; border-radius: 4px; padding: 2px 4px; }
+    .code-block { position: relative; margin: 10px 0; border: 1px solid var(--border); border-radius: 8px; background: #0d1312; overflow: hidden; }
+    .code-block pre { margin: 0; padding: 32px 12px 12px; overflow-x: auto; }
+    .code-block code { color: #d7e4dc; background: transparent; padding: 0; white-space: pre; }
+    .code-copy { position: absolute; top: 5px; right: 6px; border: 1px solid var(--border); border-radius: 5px; padding: 3px 7px; color: var(--muted); background: var(--panel-2); font-size: 11px; }
+    .syntax-keyword { color: #c792ea; }
+    .syntax-string { color: #c3e88d; }
+    .syntax-comment { color: #77877e; }
+    .syntax-number { color: #f78c6c; }
+    .evidence-list { display: grid; gap: 8px; }
+    .evidence-list details { border: 1px solid var(--border); border-radius: 8px; padding: 8px; background: var(--panel); }
+    .evidence-list summary { cursor: pointer; color: var(--accent-2); font-size: 12px; }
+    .evidence-list pre { max-height: 320px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 11px; line-height: 1.5; }
+    .evidence-item { font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
+    .loading-indicator { color: var(--muted); font-style: italic; }
+    .loading-indicator::after { content: " "; animation: dots 1.2s steps(4, end) infinite; }
+    @keyframes dots { 0% { content: ""; } 25% { content: "."; } 50% { content: ".."; } 75%, 100% { content: "..."; } }
     .composer { padding: 13px clamp(18px, 5vw, 72px) 20px; }
     .composer-inner { max-width: 850px; margin: auto; display: flex; gap: 9px; align-items: end; border: 1px solid var(--border); border-radius: 12px; background: var(--panel); padding: 8px; }
     .composer textarea { border: 0; background: transparent; resize: vertical; flex: 1; min-height: 42px; max-height: 180px; }
@@ -74,7 +100,12 @@
     .scope-card { border: 1px solid #477f68; background: #17251f; border-radius: 10px; padding: 13px; margin: 14px 0; }
     .scope-card strong { color: var(--accent-2); }
     .stage { display: flex; justify-content: space-between; gap: 8px; font-size: 11px; color: var(--muted); }
-    .stage .done { color: var(--accent); }
+    .stage .done, .stage .completed { color: var(--accent); }
+    .stage .partial_success { color: #e9c36e; }
+    .stage .recovering { color: #64b5f6; }
+    .stage .not_applicable, .stage .unsupported { color: #9aa8a2; }
+    .stage .failed { color: #ef7777; }
+    .stage .skipped, .stage .cancelled { color: var(--muted); }
     .stage .failed { color: var(--danger); }
     .stage .running { color: #e9c36e; }
     .suggestions { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 12px; }
@@ -110,8 +141,9 @@
   <div class="layout">
     <aside>
       <div class="brand"><span class="logo">CU</span><span>Code Understanding<br>Assistant</span></div>
-      <button id="newAnalysis" class="button primary">＋ New analysis</button>
-      <div class="side-label">Recent analyses</div>
+      <button id="assistantNav" class="button ghost nav-item active" aria-current="page">AI Code Assistant</button>
+      <button id="newAnalysis" class="button primary">＋ New conversation</button>
+      <div class="side-label">Conversations</div>
       <div id="sessionList" class="session-list"></div>
       <div class="sidebar-footer">
         <button id="settingsButton" class="button ghost">Settings</button>
@@ -127,6 +159,7 @@
         <section class="chat-column">
           <div id="chat" class="chat"></div>
           <form id="composer" class="composer" hidden>
+            <div id="suggestions" class="suggestions" hidden></div>
             <div class="composer-inner">
               <textarea id="question" placeholder="Ask anything about your selected codebase…" aria-label="Ask a question"></textarea>
               <button class="button primary" type="submit">Send</button>
@@ -153,16 +186,23 @@
               <div class="context-value" style="margin-top:8px">Only this selected folder or file will be analyzed. Related external references are searched selectively.</div>
             </div>
             <button id="confirmAnalysis" class="button primary" style="width:100%">Confirm and analyse</button>
-            <button id="changeScope" class="button ghost" style="width:100%;margin-top:6px">Change selection</button>
+          </section>
+          <section id="scopeNavigation" class="context-section" hidden>
+            <button id="changeScope" class="button ghost" style="width:100%">Change selection</button>
           </section>
           <section id="stagesSection" class="context-section" hidden>
             <h3>Analysis progress</h3>
             <div id="stageList" class="stage-list"></div>
+            <button id="cancelAnalysis" class="button ghost" style="width:100%;margin-top:10px" hidden>Cancel analysis</button>
           </section>
           <section id="artifactsSection" class="context-section" hidden>
             <h3>Generated artifacts</h3>
             <button id="graphVisualization" class="button primary" style="width:100%;margin-bottom:8px" hidden>Open interactive graph</button>
             <div id="artifactList" class="artifact-list"></div>
+          </section>
+          <section id="evidencePanel" class="context-section" hidden>
+            <h3>Answer evidence</h3>
+            <div id="evidenceList" class="evidence-list"></div>
           </section>
           <section id="setupNotice" class="context-section"></section>
         </aside>
@@ -184,19 +224,39 @@
       analyzer_execution: "Run selected analyzer",
       analyzer_fallback: "Try analyzer fallback",
       cross_boundary_references: "Find cross-module references",
-      artifact_generation: "Generate scoped artifacts"
+      artifact_generation: "Generate scoped artifacts",
+      final_validation: "Validate final analysis"
+    };
+    const STAGE_STATUS_LABELS = {
+      completed: "Completed successfully",
+      success: "Completed successfully",
+      running: "Running",
+      recovering: "Recovering",
+      not_applicable: "Not applicable",
+      unsupported: "Unsupported",
+      failed: "Failed",
+      cancelled: "Cancelled",
+      partial_success: "Partial success",
+      pending: "Pending"
     };
     const ARTIFACT_TITLES = {
       "CGC_REPORT.md": "Analysis report",
       "analysis_manifest.json": "Analysis manifest",
       "graph.json": "Scoped graph",
       "dependency_graph.json": "Dependency graph",
+      "dependency_diagnostics.json": "Dependency diagnostics",
       "call_graph.json": "Call graph",
       "symbols.json": "Symbols",
       "external_dependencies.json": "External references",
       "internal_dependencies.json": "Internal dependencies",
       "language_analysis.json": "Language analysis",
       "evidence.json": "Evidence",
+      "legacy_analysis.json": "Legacy analysis",
+      "source_facts.json": "Source facts",
+      "external_references.json": "External references",
+      "unresolved_references.json": "Unresolved references",
+      "control_flow_graph.json": "Control-flow graph",
+      "data_lineage_graph.json": "Data-lineage graph",
       "shared_graph.json": "Shared graph",
       "merge_report.json": "Tool report",
       "shared_graph.html": "Interactive graph view",
@@ -223,7 +283,171 @@
       $("chat").appendChild(notice);
       notice.scrollIntoView({ block: "nearest" });
     }
-    function addMessage(role, text) {
+    function appendInlineMarkdown(container, text) {
+      const pattern = /(`[^`]+`|\*\*[^*]+\*\*)/g;
+      let offset = 0;
+      for (const match of text.matchAll(pattern)) {
+        container.appendChild(document.createTextNode(text.slice(offset, match.index)));
+        const element = match[0].startsWith("`")
+          ? document.createElement("code")
+          : document.createElement("strong");
+        element.textContent = match[0].startsWith("`")
+          ? match[0].slice(1, -1)
+          : match[0].slice(2, -2);
+        container.appendChild(element);
+        offset = match.index + match[0].length;
+      }
+      container.appendChild(document.createTextNode(text.slice(offset)));
+    }
+    function appendHighlightedCode(codeElement, source) {
+      const keywords = new Set([
+        "async", "await", "break", "case", "class", "const", "def", "else", "elif",
+        "export", "extends", "false", "for", "from", "function", "if", "import",
+        "in", "interface", "let", "new", "null", "public", "private", "return",
+        "static", "this", "throw", "true", "try", "var", "while", "with",
+      ]);
+      const tokenPattern = /"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|`(?:\\.|[^`\\])*`|\/\/[^\n]*|#[^\n]*|\b\d+(?:\.\d+)?\b|\b[A-Za-z_$][\w$]*\b/g;
+      let offset = 0;
+      for (const match of source.matchAll(tokenPattern)) {
+        codeElement.appendChild(document.createTextNode(source.slice(offset, match.index)));
+        const token = match[0];
+        const span = document.createElement("span");
+        if (/^["'`]/.test(token)) span.className = "syntax-string";
+        else if (/^(\/\/|#)/.test(token)) span.className = "syntax-comment";
+        else if (/^\d/.test(token)) span.className = "syntax-number";
+        else if (keywords.has(token)) span.className = "syntax-keyword";
+        span.textContent = token;
+        codeElement.appendChild(span);
+        offset = match.index + token.length;
+      }
+      codeElement.appendChild(document.createTextNode(source.slice(offset)));
+    }
+    function renderCodeBlock(parent, source, language = "") {
+      const wrapper = document.createElement("div");
+      wrapper.className = "code-block";
+      const copy = document.createElement("button");
+      copy.className = "code-copy";
+      copy.type = "button";
+      copy.textContent = "Copy";
+      copy.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(source);
+          copy.textContent = "Copied";
+          setTimeout(() => { copy.textContent = "Copy"; }, 1200);
+        } catch (error) {
+          showError("Could not copy the code block to the clipboard.");
+        }
+      });
+      const pre = document.createElement("pre");
+      const code = document.createElement("code");
+      if (language) code.className = `language-${language}`;
+      appendHighlightedCode(code, source);
+      pre.appendChild(code);
+      wrapper.append(copy, pre);
+      parent.appendChild(wrapper);
+    }
+    function renderMarkdown(container, text) {
+      const blocks = text.split(/```([\w.+-]*)\n([\s\S]*?)```/g);
+      for (let index = 0; index < blocks.length; index += 1) {
+        if (index % 3 === 1) {
+          renderCodeBlock(container, blocks[index + 1], blocks[index]);
+          index += 1;
+          continue;
+        }
+        let list = null;
+        for (const line of blocks[index].split("\n")) {
+          const item = line.match(/^\s*[-*]\s+(.+)$/);
+          const heading = line.match(/^(#{1,3})\s+(.+)$/);
+          if (!line.trim()) {
+            list = null;
+          } else if (item) {
+            if (!list) {
+              list = document.createElement("ul");
+              container.appendChild(list);
+            }
+            const listItem = document.createElement("li");
+            appendInlineMarkdown(listItem, item[1]);
+            list.appendChild(listItem);
+          } else if (heading) {
+            list = null;
+            const title = document.createElement(heading[1].length === 1 ? "h2" : "h3");
+            appendInlineMarkdown(title, heading[2]);
+            container.appendChild(title);
+          } else {
+            list = null;
+            const paragraph = document.createElement("p");
+            appendInlineMarkdown(paragraph, line);
+            container.appendChild(paragraph);
+          }
+        }
+      }
+    }
+    function renderEvidence(evidence) {
+      const panel = $("evidencePanel");
+      const list = $("evidenceList");
+      list.replaceChildren();
+      panel.hidden = !evidence;
+      if (!evidence) return;
+      if (!evidence.has_evidence) {
+        const empty = document.createElement("div");
+        empty.className = "evidence-item";
+        empty.textContent = "No matching graph, source, or documentation evidence was found for this question.";
+        list.appendChild(empty);
+      }
+      (evidence.matching_symbols || []).forEach((symbol) => {
+        const item = document.createElement("div");
+        item.className = "evidence-item";
+        item.textContent = `${symbol.type || "symbol"} ${symbol.name || symbol.id || "unknown"} · ${symbol.file_path || "path unavailable"}${symbol.line_number ? `:${symbol.line_number}` : ""}`;
+        list.appendChild(item);
+      });
+      (evidence.graph_relationships || []).forEach((relationship) => {
+        const item = document.createElement("div");
+        item.className = "evidence-item";
+        item.textContent = `${relationship.source_name || relationship.source || "?"} —${relationship.type || "related to"}→ ${relationship.target_name || relationship.target || "?"}${relationship.source_file ? ` · ${relationship.source_file}${relationship.source_line ? `:${relationship.source_line}` : ""}` : ""}`;
+        list.appendChild(item);
+      });
+      (evidence.external_references || []).forEach((reference) => {
+        const item = document.createElement("div");
+        item.className = "evidence-item";
+        const relationship = reference.type || reference.reference_type || "reference";
+        const confidence = reference.confidence === undefined ? "" : `, confidence ${reference.confidence}`;
+        item.textContent = `${relationship} ${reference.symbol || "Reference"} · ${reference.source_file || "source unavailable"}${reference.source_line ? `:${reference.source_line}` : ""} → ${reference.target_file || "unresolved target"} (${reference.resolution_status || "candidate"}${confidence})`;
+        list.appendChild(item);
+      });
+      (evidence.source_excerpts || []).forEach((snippet) => {
+        const details = document.createElement("details");
+        const summary = document.createElement("summary");
+        summary.textContent = `${snippet.path}:${snippet.start_line}-${snippet.end_line}`;
+        const pre = document.createElement("pre");
+        const code = document.createElement("code");
+        appendHighlightedCode(code, snippet.content || "");
+        pre.appendChild(code);
+        details.append(summary, pre);
+        list.appendChild(details);
+      });
+      (evidence.documentation || []).forEach((documentEvidence) => {
+        const details = document.createElement("details");
+        const summary = document.createElement("summary");
+        summary.textContent = documentEvidence.path || "Documentation";
+        const content = document.createElement("pre");
+        content.textContent = documentEvidence.content || "";
+        details.append(summary, content);
+        list.appendChild(details);
+      });
+      if (evidence.retrieved_artifacts && evidence.retrieved_artifacts.length) {
+        const item = document.createElement("div");
+        item.className = "evidence-item";
+        item.textContent = `Artifacts: ${evidence.retrieved_artifacts.join(", ")}`;
+        list.appendChild(item);
+      }
+      (evidence.limitations || []).forEach((limitation) => {
+        const item = document.createElement("div");
+        item.className = "hint";
+        item.textContent = limitation;
+        list.appendChild(item);
+      });
+    }
+    function addMessage(role, text, evidence = null) {
       const card = document.createElement("article");
       card.className = `message ${role}`;
       const label = document.createElement("div");
@@ -231,10 +455,20 @@
       label.textContent = role === "user" ? "You" : "Code Understanding Assistant";
       const body = document.createElement("div");
       body.className = "message-body";
-      body.textContent = text;
+      renderMarkdown(body, text);
       card.append(label, body);
+      if (role === "assistant" && evidence) {
+        const evidenceButton = document.createElement("button");
+        evidenceButton.className = "button ghost";
+        evidenceButton.type = "button";
+        evidenceButton.textContent = "View evidence";
+        evidenceButton.addEventListener("click", () => renderEvidence(evidence));
+        card.appendChild(evidenceButton);
+        renderEvidence(evidence);
+      }
       $("chat").appendChild(card);
       card.scrollIntoView({ block: "nearest" });
+      return card;
     }
     function showWelcome() {
       $("chat").replaceChildren();
@@ -242,7 +476,7 @@
       box.className = "welcome";
       const eyebrow = document.createElement("div");
       eyebrow.className = "eyebrow";
-      eyebrow.textContent = "Selective code intelligence";
+      eyebrow.textContent = "AI Code Assistant";
       const title = document.createElement("h1");
       title.textContent = "Understand the code that matters.";
       const text = document.createElement("p");
@@ -269,11 +503,14 @@
       $("chat").appendChild(box);
       $("composer").hidden = true;
       $("moduleSection").hidden = true;
+      $("scopeConfirmation").hidden = true;
+      $("scopeNavigation").hidden = true;
       $("stagesSection").hidden = true;
       $("artifactsSection").hidden = true;
       $("repoContext").textContent = "No repository selected";
-      $("headerTitle").textContent = "New analysis";
+      $("headerTitle").textContent = "New conversation";
       $("headerContext").textContent = "Discovery is lightweight; analysis requires module confirmation";
+      renderEvidence(null);
     }
     async function newAnalysis() {
       try {
@@ -289,12 +526,34 @@
         const data = await api("/api/sessions");
         $("sessionList").replaceChildren();
         data.sessions.forEach((session) => {
+          const row = document.createElement("div");
+          row.className = "session-row";
           const button = document.createElement("button");
           button.className = `session-item ${activeSession && session.id === activeSession.id ? "active" : ""}`;
-          button.textContent = session.selected_path || (session.discovery && session.discovery.repository) || "New analysis";
+          button.textContent = session.selected_path || (session.discovery && session.discovery.repository) || "New conversation";
           button.title = button.textContent;
           button.addEventListener("click", () => loadSession(session.id));
-          $("sessionList").appendChild(button);
+          const remove = document.createElement("button");
+          remove.className = "session-delete";
+          remove.type = "button";
+          remove.title = "Delete conversation";
+          remove.setAttribute("aria-label", "Delete conversation");
+          remove.textContent = "×";
+          remove.addEventListener("click", async (event) => {
+            event.stopPropagation();
+            if (!window.confirm("Delete this conversation? Generated repository artifacts will be kept.")) return;
+            try {
+              await api(`/api/sessions/${session.id}`, { method: "DELETE", body: "{}" });
+              if (activeSession && activeSession.id === session.id) {
+                activeSession = null;
+                await newAnalysis();
+              } else {
+                await refreshSessions();
+              }
+            } catch (error) { showError(error.message); }
+          });
+          row.append(button, remove);
+          $("sessionList").appendChild(row);
         });
       } catch (error) { showError(error.message); }
     }
@@ -303,9 +562,10 @@
         activeSession = await api(`/api/sessions/${id}`);
         discovery = activeSession.discovery;
         $("chat").replaceChildren();
+        renderEvidence(null);
         const history = activeSession.history || [];
         if (history.length) {
-          history.forEach((item) => addMessage(item.role, item.content));
+          history.forEach((item) => addMessage(item.role, item.content, item.evidence));
         } else {
           addMessage(
             "assistant",
@@ -318,7 +578,7 @@
         }
         renderSession();
         await refreshSessions();
-        if (["queued", "running"].includes(activeSession.status)) startPolling();
+        if (["queued", "running", "cancelling"].includes(activeSession.status)) startPolling();
       } catch (error) { showError(error.message); }
     }
     async function discoverRepository(repository) {
@@ -366,6 +626,7 @@
         activeSession = await api(`/api/sessions/${activeSession.id}/select`, {
           method: "POST", body: JSON.stringify({ selection })
         });
+        renderEvidence(null);
         renderSession();
         addMessage("assistant", `Selected scope: ${activeSession.selected_path}\nDetected languages: ${Object.keys(activeSession.selected_languages || {}).join(", ") || "none detected"}.\n\nAnalysis will process only this folder or file. Cross-module reference checks are limited to imports and selected type names. Confirm below to start.`);
       } catch (error) { showError(error.message); }
@@ -382,6 +643,15 @@
         startPolling();
       } catch (error) { showError(error.message); }
     }
+    async function cancelAnalysis() {
+      if (!activeSession || !["queued", "running", "cancelling"].includes(activeSession.status)) return;
+      try {
+        activeSession = await api(`/api/sessions/${activeSession.id}/cancel`, {
+          method: "POST", body: JSON.stringify({})
+        });
+        renderSession();
+      } catch (error) { showError(error.message); }
+    }
     function startPolling() {
       if (pollTimer) clearInterval(pollTimer);
       pollTimer = setInterval(async () => {
@@ -389,7 +659,7 @@
         try {
           activeSession = await api(`/api/sessions/${activeSession.id}`);
           renderSession();
-          if (!["queued", "running"].includes(activeSession.status)) {
+          if (!["queued", "running", "cancelling"].includes(activeSession.status)) {
             clearInterval(pollTimer);
             pollTimer = null;
             await refreshSessions();
@@ -404,7 +674,10 @@
     function renderStages() {
       const section = $("stagesSection");
       const stages = activeSession && activeSession.stages;
-      section.hidden = !stages || !["queued", "running", "success", "partial", "failed"].includes(activeSession.status);
+      section.hidden = !stages || !["queued", "running", "cancelling", "success", "partial", "failed", "cancelled"].includes(activeSession.status);
+      $("cancelAnalysis").hidden = !["queued", "running", "cancelling"].includes(activeSession.status);
+      $("cancelAnalysis").disabled = activeSession.status === "cancelling";
+      $("cancelAnalysis").textContent = activeSession.status === "cancelling" ? "Cancelling…" : "Cancel analysis";
       const list = $("stageList");
       list.replaceChildren();
       if (!stages) return;
@@ -416,10 +689,45 @@
         name.textContent = title;
         const status = document.createElement("span");
         status.className = stage.status;
-        status.textContent = stage.status;
+        status.textContent = STAGE_STATUS_LABELS[stage.status] || stage.status;
         row.append(name, status);
         list.appendChild(row);
-        if (stage.tool) {
+        const metrics = [
+          ["primary_analyzer", "Primary"],
+          ["fallback_analyzer", "Fallback"],
+          ["files_processed", "Files"],
+          ["files_failed", "Files failed"],
+          ["symbols_extracted", "Symbols"],
+          ["relationships_extracted", "Relationships"],
+          ["resolved_references", "Resolved references"],
+          ["unresolved_references", "Unresolved references"],
+          ["execution_time_seconds", "Seconds"]
+        ].filter(([key]) => stage[key] !== undefined);
+        if (metrics.length) {
+          const detail = document.createElement("div");
+          detail.className = "hint";
+          detail.textContent = metrics
+            .map(([key, label]) => `${label}: ${stage[key]}`)
+            .join(" · ");
+          list.appendChild(detail);
+        }
+        if (stage.analyzers && typeof stage.analyzers === "object") {
+          const detail = document.createElement("div");
+          detail.className = "hint";
+          detail.textContent = Object.entries(stage.analyzers)
+            .map(([toolName, info]) => {
+              const status = (info && info.status) || "unknown";
+              const unsupported = info && Array.isArray(info.unsupported_capabilities)
+                ? ` (not applicable: ${info.unsupported_capabilities.join(", ")})`
+                : "";
+              const errors = info && Array.isArray(info.feature_errors)
+                ? ` (errors: ${info.feature_errors.join(", ")})`
+                : "";
+              return `${toolName}: ${status}${unsupported}${errors}`;
+            })
+            .join(" · ");
+          list.appendChild(detail);
+        } else if (stage.tool) {
           const detail = document.createElement("div");
           detail.className = "hint";
           detail.textContent = `${stage.tool}${stage.success === false ? " failed" : ""}`;
@@ -465,14 +773,35 @@
         $("artifactView").classList.add("open");
       } catch (error) { showError(error.message); }
     }
+    function renderSuggestions() {
+      const container = $("suggestions");
+      container.replaceChildren();
+      const questions = activeSession && activeSession.suggested_questions;
+      container.hidden = $("composer").hidden || !Array.isArray(questions) || !questions.length;
+      if (container.hidden) return;
+      questions.forEach((question) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = question;
+        button.addEventListener("click", () => askQuestion(question));
+        container.appendChild(button);
+      });
+    }
     function renderSession() {
       if (!activeSession) return showWelcome();
       const repo = activeSession.discovery && activeSession.discovery.repository;
       $("headerTitle").textContent = activeSession.selected_path || repo || "New analysis";
-      $("headerContext").textContent = activeSession.status === "running" ? "Analysis in progress" : activeSession.status;
+      $("headerContext").textContent = ["queued", "running"].includes(activeSession.status)
+        ? "Analysis in progress"
+        : activeSession.status === "cancelling" ? "Stopping analysis" : activeSession.status;
       $("repoContext").textContent = activeSession.repository || "No repository selected";
       $("moduleSection").hidden = !activeSession.discovery || Boolean(activeSession.selected_path);
       $("scopeConfirmation").hidden = !activeSession.selected_path || activeSession.status !== "scope_selected";
+      const analysisInProgress = ["queued", "running", "cancelling"].includes(activeSession.status);
+      $("scopeNavigation").hidden = !activeSession.selected_path || analysisInProgress;
+      $("changeScope").textContent = ["success", "partial", "failed", "cancelled"].includes(activeSession.status)
+        ? "Choose another file or folder"
+        : "Change selection";
       if (activeSession.selected_path) {
         $("selectedScope").textContent = activeSession.selected_path;
         const languages = activeSession.selected_languages || {};
@@ -482,25 +811,55 @@
       renderStages();
       renderArtifacts();
       $("composer").hidden = !["success", "partial"].includes(activeSession.status);
+      renderSuggestions();
       if (activeSession.error) showError(activeSession.error);
       if (activeSession.status === "success" || activeSession.status === "partial") {
         $("headerContext").textContent = `${activeSession.status} · ${activeSession.analysis_duration_seconds || 0}s`;
       }
     }
     async function askQuestion(question) {
-      if (!activeSession || !question.trim()) return;
+      if (!activeSession || !question.trim() || sendingMessage) return;
+      sendingMessage = true;
       addMessage("user", question);
       $("question").value = "";
+      const sendButton = $("composer").querySelector("button[type='submit']");
+      sendButton.disabled = true;
+      $("question").disabled = true;
+      const pending = addMessage("assistant", "Searching repository evidence…");
+      pending.querySelector(".message-body").classList.add("loading-indicator");
       try {
         const result = await api(`/api/sessions/${activeSession.id}/ask`, {
           method: "POST", body: JSON.stringify({ question })
         });
-        addMessage("assistant", result.answer);
-      } catch (error) { showError(error.message); }
+        pending.remove();
+        addMessage("assistant", result.answer, result.evidence);
+        activeSession.history = [
+          ...(activeSession.history || []),
+          { role: "user", content: question },
+          { role: "assistant", content: result.answer, evidence: result.evidence },
+        ];
+      } catch (error) {
+        pending.remove();
+        showError(error.message);
+      } finally {
+        sendingMessage = false;
+        sendButton.disabled = false;
+        $("question").disabled = false;
+        $("question").focus();
+      }
     }
+    let sendingMessage = false;
     $("newAnalysis").addEventListener("click", newAnalysis);
+    $("assistantNav").addEventListener("click", () => {
+      if (!$("composer").hidden) $("question").focus();
+      else {
+        const repositoryInput = $("repositoryInput");
+        if (repositoryInput) repositoryInput.focus();
+      }
+    });
     $("resolveModule").addEventListener("click", () => selectScope($("moduleSearch").value));
     $("confirmAnalysis").addEventListener("click", startAnalysis);
+    $("cancelAnalysis").addEventListener("click", cancelAnalysis);
     $("graphVisualization").addEventListener("click", () => viewArtifact("shared_graph.html"));
     $("changeScope").addEventListener("click", async () => {
       if (!activeSession) return;
@@ -508,7 +867,10 @@
         activeSession = await api(`/api/sessions/${activeSession.id}/clear-selection`, {
           method: "POST", body: "{}"
         });
+        $("moduleSearch").value = "";
+        renderEvidence(null);
         renderSession();
+        await refreshSessions();
       } catch (error) { showError(error.message); }
     });
     $("moduleSearch").addEventListener("input", () => renderModules($("moduleSearch").value));
@@ -521,8 +883,8 @@
         const status = document.createElement("div");
         status.className = data.llm.configured ? "context-value" : "notice";
         status.textContent = data.llm.configured
-          ? `${data.llm.provider} · ${data.llm.model}`
-          : data.setup_instructions;
+          ? `${data.llm.provider} configured · ${data.llm.model}`
+          : data.llm.configuration_error || data.setup_instructions;
         panel.append(title, status);
       }).catch((error) => { panel.textContent = error.message; });
     });
@@ -554,11 +916,11 @@
         const dot = document.createElement("span");
         dot.className = `dot ${llmReady ? "online" : ""}`;
         $("connection").append(dot, document.createTextNode(llmReady
-          ? `${config.llm.provider} connected`
-          : "LLM not configured"));
+          ? `${config.llm.provider} configured`
+          : config.llm.configuration_error || "LLM not configured"));
         if (!llmReady) {
           $("setupNotice").className = "notice";
-          $("setupNotice").textContent = config.setup_instructions;
+          $("setupNotice").textContent = config.llm.configuration_error || config.setup_instructions;
         }
       } catch (error) { $("connection").textContent = error.message; }
       await refreshSessions();

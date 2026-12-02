@@ -1,9 +1,13 @@
 """Local browser app and session API for selective code understanding."""
 
+import copy
+import errno
 import json
+import logging
 import mimetypes
 import os
 import re
+import tempfile
 import threading
 import time
 import uuid
@@ -15,6 +19,7 @@ from typing import Any, Dict, List, Optional
 from urllib.parse import parse_qs, unquote, urlparse
 
 from .code_retrieval import format_evidence_context, retrieve_evidence
+from .analysis_runtime import AnalysisCancelled
 from .llm_provider import complete_chat, llm_setup_instructions, load_llm_config
 from .language_detector import LANGUAGE_EXTENSIONS, detect_repository_languages
 from .repository_discovery import ScopeResolutionError, discover_repository, resolve_scope
@@ -32,16 +37,37 @@ STAGES = (
     "analyzer_fallback",
     "cross_boundary_references",
     "artifact_generation",
+    "final_validation",
+)
+MAX_HISTORY_MESSAGES = 20
+CODE_ASSISTANT_SYSTEM_PROMPT = (
+    "You are the Code Understanding Assistant, an expert software engineer. Answer repository "
+    "questions only from the supplied retrieved evidence and conversation context. Prefer source "
+    "code and structured graph facts. Cite exact repository-relative file paths and line numbers "
+    "when available. Explain execution and dependency flows clearly, and distinguish verified facts "
+    "from analyzer candidates or your own inference. Never invent files, symbols, calls, database "
+    "facts, or execution results. If retrieval is empty or insufficient, say so plainly and ask a "
+    "clarifying question when the request is ambiguous. Do not claim to execute code or reanalyze "
+    "the repository unless the application actually did so."
 )
 ARTIFACT_NAMES = {
     "analysis_manifest.json", "graph.json", "dependency_graph.json",
     "call_graph.json", "symbols.json", "external_dependencies.json",
+    "dependency_diagnostics.json",
     "internal_dependencies.json", "language_analysis.json", "evidence.json",
+    "legacy_analysis.json", "source_facts.json", "external_references.json",
+    "unresolved_references.json", "control_flow_graph.json", "data_lineage_graph.json",
     "CGC_REPORT.md", "shared_graph.json", "merge_report.json",
     "shared_graph.html", "index.html",
 }
 SESSIONS: Dict[str, Dict[str, Any]] = {}
 LOCK = threading.RLock()
+SESSION_LOCKS: Dict[str, Any] = {}
+ANALYSIS_CANCELLATIONS: Dict[str, threading.Event] = {}
+LOGGER = logging.getLogger(__name__)
+SESSION_REPLACE_ATTEMPTS = 4
+SESSION_REPLACE_RETRY_DELAY_SECONDS = 0.05
+_MISSING = object()
 
 
 def _now() -> str:
@@ -56,12 +82,89 @@ def _session_file(session_id: str) -> Path:
     return SESSION_ROOT / f"{normalized}.json"
 
 
+def _session_lock(session_id: str) -> Any:
+    normalized = str(uuid.UUID(session_id))
+    with LOCK:
+        return SESSION_LOCKS.setdefault(normalized, threading.RLock())
+
+
+def _replace_session_file(temporary: Path, target: Path, session_id: str) -> None:
+    transient_errnos = {errno.EACCES, errno.EBUSY}
+    if hasattr(errno, "ETXTBSY"):
+        transient_errnos.add(errno.ETXTBSY)
+
+    for attempt in range(1, SESSION_REPLACE_ATTEMPTS + 1):
+        try:
+            os.replace(temporary, target)
+            return
+        except OSError as error:
+            transient = (
+                isinstance(error, PermissionError)
+                or getattr(error, "winerror", None) in {5, 32, 33}
+                or error.errno in transient_errnos
+            )
+            if not transient or attempt == SESSION_REPLACE_ATTEMPTS:
+                raise
+            LOGGER.warning(
+                "Transient session replace failure: session_id=%s operation=os.replace "
+                "attempt=%s/%s error=%s",
+                session_id,
+                attempt,
+                SESSION_REPLACE_ATTEMPTS,
+                error,
+                exc_info=True,
+            )
+            time.sleep(SESSION_REPLACE_RETRY_DELAY_SECONDS * attempt)
+
+
 def _save_session(session: Dict[str, Any]) -> None:
-    SESSION_ROOT.mkdir(parents=True, exist_ok=True)
-    target = _session_file(session["id"])
-    temporary = target.with_suffix(".tmp")
-    temporary.write_text(json.dumps(session, ensure_ascii=False, indent=2), encoding="utf-8")
-    temporary.replace(target)
+    session_id = str(session["id"])
+    target = _session_file(session_id)
+    temporary_path: Optional[Path] = None
+    operation = "create_session_directory"
+    with _session_lock(session_id):
+        try:
+            SESSION_ROOT.mkdir(parents=True, exist_ok=True)
+            operation = "create_temporary_file"
+            with tempfile.NamedTemporaryFile(
+                mode="w",
+                encoding="utf-8",
+                prefix=f".{target.stem}.",
+                suffix=".tmp",
+                dir=SESSION_ROOT,
+                delete=False,
+            ) as temporary_file:
+                temporary_path = Path(temporary_file.name)
+                operation = "serialize_session"
+                json.dump(session, temporary_file, ensure_ascii=False, indent=2)
+                operation = "flush_temporary_file"
+                temporary_file.flush()
+                os.fsync(temporary_file.fileno())
+                operation = "close_temporary_file"
+
+            operation = "replace_session_file"
+            _replace_session_file(temporary_path, target, session_id)
+            temporary_path = None
+        except (OSError, TypeError, ValueError, RecursionError):
+            LOGGER.exception(
+                "Session persistence failed: session_id=%s operation=%s",
+                session_id,
+                operation,
+            )
+            raise
+        finally:
+            if temporary_path is not None:
+                try:
+                    temporary_path.unlink()
+                except FileNotFoundError:
+                    pass
+                except OSError:
+                    LOGGER.exception(
+                        "Session temporary-file cleanup failed: session_id=%s "
+                        "operation=unlink_temporary_file path=%s",
+                        session_id,
+                        temporary_path,
+                    )
 
 
 def _load_sessions() -> None:
@@ -91,12 +194,14 @@ def _new_session() -> Dict[str, Any]:
         "error": None,
         "warnings": [],
         "history": [],
+        "suggested_questions": [],
         "analysis_started_at": None,
         "analysis_duration_seconds": None,
     }
-    with LOCK:
-        SESSIONS[session["id"]] = session
+    with _session_lock(session["id"]):
         _save_session(session)
+        with LOCK:
+            SESSIONS[session["id"]] = session
     return session
 
 
@@ -110,8 +215,10 @@ def _get_session(session_id: str) -> Dict[str, Any]:
 
 
 def _public_session(session: Dict[str, Any]) -> Dict[str, Any]:
+    with _session_lock(session["id"]):
+        snapshot = copy.deepcopy(session)
     return {
-        key: value for key, value in session.items()
+        key: value for key, value in snapshot.items()
         if key not in {"output_dir", "analysis_manifest"}
     }
 
@@ -124,22 +231,84 @@ def _safe_artifact_dir(repository: Path, session_id: str, selected_path: str) ->
     return base
 
 
+def _suggested_questions(output_dir: Path, selected_path: str) -> List[str]:
+    try:
+        graph = json.loads((output_dir / "graph.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        graph = {}
+    nodes = graph.get("nodes", []) if isinstance(graph, dict) else []
+    symbols = [
+        node for node in nodes
+        if isinstance(node, dict)
+        and node.get("name")
+        and node.get("type") in {"function", "class", "method"}
+    ]
+    edges = graph.get("edges", []) if isinstance(graph, dict) else []
+    if not isinstance(edges, list):
+        edges = []
+    questions = [f"Summarize the selected scope `{selected_path}`."]
+    if symbols:
+        questions.extend(
+            f"Explain `{node['name']}` in `{node.get('file_path') or selected_path}`."
+            for node in symbols[:4]
+        )
+    if any(
+        isinstance(edge, dict) and str(edge.get("type", "")).casefold() in {"calls", "call"}
+        for edge in edges
+    ):
+        questions.append(f"Explain the main call flow in `{selected_path}`.")
+    return list(dict.fromkeys(questions))[:6]
+
+
 def _persist_update(session: Dict[str, Any], **updates: Any) -> None:
-    with LOCK:
+    with _session_lock(session["id"]):
+        previous_values = {
+            key: session.get(key, _MISSING) for key in updates
+        }
+        previous_updated_at = session.get("updated_at", _MISSING)
         session.update(updates)
         session["updated_at"] = _now()
-        _save_session(session)
+        try:
+            _save_session(session)
+        except (OSError, TypeError, ValueError, RecursionError):
+            for key, value in previous_values.items():
+                if value is _MISSING:
+                    session.pop(key, None)
+                else:
+                    session[key] = value
+            if previous_updated_at is _MISSING:
+                session.pop("updated_at", None)
+            else:
+                session["updated_at"] = previous_updated_at
+            raise
 
 
 def _set_stage(session: Dict[str, Any], name: str, state: str, **details: Any) -> None:
-    with LOCK:
-        session.setdefault("stages", {})[name] = {
+    with _session_lock(session["id"]):
+        had_stages = "stages" in session
+        stages = session.setdefault("stages", {})
+        previous_stage = stages.get(name, _MISSING)
+        previous_updated_at = session.get("updated_at", _MISSING)
+        stages[name] = {
             "status": state,
             "updated_at": _now(),
             **details,
         }
         session["updated_at"] = _now()
-        _save_session(session)
+        try:
+            _save_session(session)
+        except (OSError, TypeError, ValueError, RecursionError):
+            if previous_stage is _MISSING:
+                stages.pop(name, None)
+            else:
+                stages[name] = previous_stage
+            if not had_stages:
+                session.pop("stages", None)
+            if previous_updated_at is _MISSING:
+                session.pop("updated_at", None)
+            else:
+                session["updated_at"] = previous_updated_at
+            raise
 
 
 def _discover(repository_input: str) -> Path:
@@ -167,7 +336,9 @@ def _discover(repository_input: str) -> Path:
 
 
 def _analysis_worker(session_id: str, repository: Path, scope: Path,
-                     output_dir: Path) -> None:
+                     output_dir: Path,
+                     cancel_event: Optional[threading.Event] = None) -> None:
+    cancel_event = cancel_event or threading.Event()
     session = _get_session(session_id)
     started = time.monotonic()
     _persist_update(
@@ -187,9 +358,31 @@ def _analysis_worker(session_id: str, repository: Path, scope: Path,
             scope=scope,
             output_dir=output_dir,
             progress=report,
+            cancel_event=cancel_event,
         )
         status = result["status"]
         warnings = result["merge_report"].get("warnings", [])
+        incomplete_stages = [
+            stage_name
+            for stage_name in STAGES
+            if session.get("stages", {}).get(stage_name, {}).get("status")
+            in {"pending", "running", "recovering"}
+        ]
+        if incomplete_stages:
+            for stage_name in incomplete_stages:
+                _set_stage(
+                    session,
+                    stage_name,
+                    "failed",
+                    error="Analysis returned before this stage reached a terminal state.",
+                )
+            if status == "success":
+                status = "failed"
+            warnings = [
+                *warnings,
+                "Analysis stopped with non-terminal progress stages: "
+                + ", ".join(incomplete_stages),
+            ]
         artifacts = {
             name: str(output_dir / name)
             for name in ARTIFACT_NAMES
@@ -200,18 +393,46 @@ def _analysis_worker(session_id: str, repository: Path, scope: Path,
             status=status,
             output_dir=str(output_dir),
             artifacts=artifacts,
+            suggested_questions=_suggested_questions(output_dir, session.get("selected_path", "")),
             warnings=warnings,
-            error=None if status != "failed" else "No analysis tool completed successfully.",
+            error=(
+                result.get("error")
+                or ("No required analysis stage completed successfully." if status == "failed" else None)
+            ),
             analysis_duration_seconds=round(time.monotonic() - started, 3),
             analysis_manifest=result["manifest"],
         )
+    except AnalysisCancelled as error:
+        for stage_name in STAGES:
+            stage_status = session.get("stages", {}).get(stage_name, {}).get("status")
+            if stage_status in {"pending", "running", "recovering"}:
+                _set_stage(session, stage_name, "cancelled", error=str(error))
+        _persist_update(
+            session,
+            status="cancelled",
+            error=str(error),
+            analysis_duration_seconds=round(time.monotonic() - started, 3),
+        )
     except Exception as error:
+        for stage_name in STAGES:
+            stage_status = session.get("stages", {}).get(stage_name, {}).get("status")
+            if stage_status in {"pending", "running", "recovering"}:
+                _set_stage(
+                    session,
+                    stage_name,
+                    "failed",
+                    error=str(error),
+                )
         _persist_update(
             session,
             status="failed",
             error=str(error),
             analysis_duration_seconds=round(time.monotonic() - started, 3),
         )
+    finally:
+        with LOCK:
+            if ANALYSIS_CANCELLATIONS.get(session_id) is cancel_event:
+                ANALYSIS_CANCELLATIONS.pop(session_id, None)
 
 
 class CodeUnderstandingHandler(BaseHTTPRequestHandler):
@@ -279,16 +500,28 @@ class CodeUnderstandingHandler(BaseHTTPRequestHandler):
                 return
             if path == "/api/sessions":
                 with LOCK:
-                    sessions = sorted(SESSIONS.values(), key=lambda item: item["updated_at"], reverse=True)
-                self._send_json(200, {"sessions": [_public_session(item) for item in sessions]})
+                    sessions = list(SESSIONS.values())
+                public_sessions = [_public_session(item) for item in sessions]
+                public_sessions.sort(
+                    key=lambda item: item["updated_at"], reverse=True
+                )
+                self._send_json(200, {"sessions": public_sessions})
                 return
             parts = [part for part in path.split("/") if part]
             if len(parts) == 3 and parts[:2] == ["api", "sessions"]:
                 self._send_json(200, _public_session(_get_session(parts[2])))
                 return
+            if len(parts) == 4 and parts[:2] == ["api", "sessions"] and parts[3] == "messages":
+                session = _get_session(parts[2])
+                with _session_lock(session["id"]):
+                    messages = copy.deepcopy(session.get("history", []))
+                self._send_json(200, {"messages": messages})
+                return
             if len(parts) == 4 and parts[:2] == ["api", "sessions"] and parts[3] == "artifacts":
                 session = _get_session(parts[2])
-                self._send_json(200, {"artifacts": session.get("artifacts", {})})
+                with _session_lock(session["id"]):
+                    artifacts = copy.deepcopy(session.get("artifacts", {}))
+                self._send_json(200, {"artifacts": artifacts})
                 return
             if len(parts) == 5 and parts[:2] == ["api", "sessions"] and parts[3] == "artifacts":
                 session = _get_session(parts[2])
@@ -323,7 +556,7 @@ class CodeUnderstandingHandler(BaseHTTPRequestHandler):
             parts = [part for part in path.split("/") if part]
             if len(parts) == 4 and parts[:2] == ["api", "sessions"] and parts[3] == "discover":
                 session = _get_session(parts[2])
-                if session.get("status") in {"queued", "running"}:
+                if session.get("status") in {"queued", "running", "cancelling"}:
                     raise ValueError("Wait for the current analysis to finish before changing repositories.")
                 repository = _discover(str(body.get("repository", "")))
                 discovery = discover_repository(repository).to_dict()
@@ -336,6 +569,8 @@ class CodeUnderstandingHandler(BaseHTTPRequestHandler):
                     status="discovered",
                     output_dir=None,
                     artifacts={},
+                    history=[],
+                    suggested_questions=[],
                     error=None,
                     stages={stage: {"status": "pending"} for stage in STAGES},
                 )
@@ -343,7 +578,7 @@ class CodeUnderstandingHandler(BaseHTTPRequestHandler):
                 return
             if len(parts) == 4 and parts[:2] == ["api", "sessions"] and parts[3] == "select":
                 session = _get_session(parts[2])
-                if session.get("status") in {"queued", "running"}:
+                if session.get("status") in {"queued", "running", "cancelling"}:
                     raise ValueError("Wait for the current analysis to finish before changing scope.")
                 repository = Path(session.get("repository") or "").resolve(strict=True)
                 selection = str(body.get("selection", ""))
@@ -363,6 +598,7 @@ class CodeUnderstandingHandler(BaseHTTPRequestHandler):
                     status="scope_selected",
                     output_dir=None,
                     artifacts={},
+                    suggested_questions=[],
                     error=None,
                     stages={stage: {"status": "pending"} for stage in STAGES},
                 )
@@ -378,7 +614,7 @@ class CodeUnderstandingHandler(BaseHTTPRequestHandler):
                 return
             if len(parts) == 4 and parts[:2] == ["api", "sessions"] and parts[3] == "clear-selection":
                 session = _get_session(parts[2])
-                if session.get("status") in {"queued", "running"}:
+                if session.get("status") in {"queued", "running", "cancelling"}:
                     raise ValueError("Wait for the current analysis to finish before changing scope.")
                 _persist_update(
                     session,
@@ -387,10 +623,24 @@ class CodeUnderstandingHandler(BaseHTTPRequestHandler):
                     status="discovered",
                     output_dir=None,
                     artifacts={},
+                    suggested_questions=[],
                     error=None,
                     stages={stage: {"status": "pending"} for stage in STAGES},
                 )
                 self._send_json(200, _public_session(session))
+                return
+            if len(parts) == 4 and parts[:2] == ["api", "sessions"] and parts[3] == "cancel":
+                session = _get_session(parts[2])
+                with _session_lock(session["id"]):
+                    if session.get("status") not in {"queued", "running", "cancelling"}:
+                        raise ValueError("There is no active analysis to cancel.")
+                    with LOCK:
+                        cancel_event = ANALYSIS_CANCELLATIONS.get(session["id"])
+                    if cancel_event is None:
+                        raise ValueError("The active analysis worker is unavailable.")
+                    cancel_event.set()
+                    _persist_update(session, status="cancelling")
+                self._send_json(202, _public_session(session))
                 return
             if len(parts) == 4 and parts[:2] == ["api", "sessions"] and parts[3] == "analyze":
                 session = _get_session(parts[2])
@@ -401,13 +651,16 @@ class CodeUnderstandingHandler(BaseHTTPRequestHandler):
                 repository = Path(session["repository"]).resolve(strict=True)
                 scope = resolve_scope(repository, session["selected_path"])
                 output_dir = _safe_artifact_dir(repository, session["id"], session["selected_path"])
-                with LOCK:
-                    if session.get("status") in {"queued", "running"}:
+                with _session_lock(session["id"]):
+                    if session.get("status") in {"queued", "running", "cancelling"}:
                         raise ValueError("Analysis is already running for this session.")
+                    cancel_event = threading.Event()
+                    with LOCK:
+                        ANALYSIS_CANCELLATIONS[session["id"]] = cancel_event
                     _persist_update(session, status="queued", error=None)
                 worker = threading.Thread(
                     target=_analysis_worker,
-                    args=(session["id"], repository, scope, output_dir),
+                    args=(session["id"], repository, scope, output_dir, cancel_event),
                     name=f"analysis-{session['id'][:8]}",
                     daemon=True,
                 )
@@ -422,35 +675,63 @@ class CodeUnderstandingHandler(BaseHTTPRequestHandler):
                 if not question or len(question) > 4000:
                     raise ValueError("Enter a question up to 4,000 characters.")
                 config = load_llm_config(APP_ROOT)
-                if not config.public_status()["configured"]:
-                    raise ValueError(
-                        f"LLM is not configured. {llm_setup_instructions()}"
-                    )
+                configuration_error = config.configuration_error()
+                if configuration_error:
+                    raise ValueError(configuration_error)
+                with _session_lock(session["id"]):
+                    history_snapshot = copy.deepcopy(session.get("history", []))
                 repository = Path(session["repository"])
                 scope = resolve_scope(repository, session["selected_path"])
                 context = retrieve_evidence(
-                    question, repository, scope, Path(session["output_dir"])
+                    question,
+                    repository,
+                    scope,
+                    Path(session["output_dir"]),
+                    history_snapshot,
                 )
                 answer = complete_chat(
                     config,
-                    (
-                        "You are a code-understanding assistant. Use only the supplied repository "
-                        "evidence. Cite exact file paths and line numbers when available. Clearly "
-                        "separate verified facts from candidates or uncertainty. If evidence is "
-                        "insufficient, say so. Never invent symbols, calls, dependencies, or execution."
-                    ),
+                    CODE_ASSISTANT_SYSTEM_PROMPT,
                     f"Question:\n{question}\n\nRetrieved repository evidence:\n{format_evidence_context(context)}",
-                    session.get("history", []),
+                    history_snapshot,
                 )
-                history = list(session.get("history", []))
-                history.extend([
-                    {"role": "user", "content": question, "created_at": _now()},
-                    {"role": "assistant", "content": answer, "created_at": _now()},
-                ])
-                _persist_update(session, history=history)
+                with _session_lock(session["id"]):
+                    history = list(session.get("history", []))
+                    history.extend([
+                        {"role": "user", "content": question, "created_at": _now()},
+                        {
+                            "role": "assistant",
+                            "content": answer,
+                            "evidence": context,
+                            "created_at": _now(),
+                        },
+                    ])
+                    _persist_update(session, history=history[-MAX_HISTORY_MESSAGES:])
                 self._send_json(200, {"answer": answer, "evidence": context})
                 return
             self._send_json(404, {"error": "Not found."})
+        except Exception as error:
+            self._route_error(error)
+
+    def do_DELETE(self) -> None:
+        path = unquote(urlparse(self.path).path)
+        try:
+            parts = [part for part in path.split("/") if part]
+            if len(parts) != 3 or parts[:2] != ["api", "sessions"]:
+                self._send_json(404, {"error": "Not found."})
+                return
+            session = _get_session(parts[2])
+            with _session_lock(session["id"]):
+                if session.get("status") in {"queued", "running", "cancelling"}:
+                    raise ValueError("Wait for the current analysis before deleting this conversation.")
+                session_path = _session_file(session["id"])
+                try:
+                    session_path.unlink()
+                except FileNotFoundError:
+                    pass
+                with LOCK:
+                    SESSIONS.pop(session["id"], None)
+            self._send_json(200, {"deleted": True, "id": session["id"]})
         except Exception as error:
             self._route_error(error)
 

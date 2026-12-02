@@ -7,3 +7,5 @@ graphifyy>=0.9.86
 networkx>=3.0
 pyvis>=0.3.2
 python-pptx>=1.0.0
+PyYAML>=6.0
+sqlglot>=26.0,<31.0
